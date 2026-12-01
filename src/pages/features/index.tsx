@@ -1,6 +1,7 @@
 import type {ReactNode} from 'react';
 import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
+import {PageMetadata} from '@docusaurus/theme-common';
 import Heading from '@theme/Heading';
 
 const PAGES = [
@@ -16,6 +17,7 @@ const PAGES = [
 export default function Features(): ReactNode {
   return (
     <Layout title="Features" description="What KashCal can do on Android: add events in plain language, sync iCloud and CalDAV, eight views, on-device insights, event cards, and TalkBack support.">
+      <PageMetadata image="/img/social/pages/features.png" />
       <main className="kc-section">
         <div className="container">
           <div className="kc-section__head">

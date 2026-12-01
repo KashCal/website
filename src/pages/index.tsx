@@ -189,8 +189,8 @@ function Latest(): ReactNode {
 export default function Home(): ReactNode {
   return (
     <Layout
-      title="A private calendar for Android with iCloud and CalDAV sync"
-      description="Free, open-source calendar for Android. Sync iCloud, CalDAV, holidays, and birthdays. Smart event add, Insights, widgets. Private by default, no account needed.">
+      title="Private Android calendar for iCloud and CalDAV"
+      description="Free, open-source Android calendar for your iCloud, CalDAV, Google, and Outlook calendars, holidays, and birthdays. Private by default, no account needed.">
       <Hero />
       <main>
         <Privacy />

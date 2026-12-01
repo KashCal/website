@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
-title: Smart event add (natural language)
+title: "Smart event add: create events in plain language"
+sidebar_label: "Smart event add (natural language)"
 description: "Type an event the way you'd say it, and KashCal's natural-language smart event add parses the title, date, time, recurrence, location, and #tags."
 image: /img/social/docs/events-smart-event-add.png
 ---
@@ -9,8 +10,6 @@ import QuickAddDiagram from '@site/src/components/QuickAddDiagram';
 import Screenshot from '@site/src/components/Screenshot';
 
 # Smart event add
-
-<Screenshot src="/img/screenshots/quick-add.webp" alt="Typing a natural-language event in KashCal" align="right" caption="KashCal reads what you type." />
 
 Type an event the way you'd say it, and KashCal fills in the details. As you type, a
 preview shows what it understood: the title, date, time, and more. Check it, then save.
@@ -51,6 +50,8 @@ becomes the title, the first link becomes the location, and the whole text goes 
 note.
 
 ## What you can type
+
+<Screenshot src="/img/screenshots/quick-add.webp" alt="Typing a natural-language event in KashCal" align="right" caption="KashCal reads what you type." />
 
 Smart event add reads English words only, whatever language KashCal shows. Numeric
 dates and times, such as `2027-01-15` and `15:30`, work in any language. Words it

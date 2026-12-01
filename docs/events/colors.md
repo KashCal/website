@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
-title: Event colors
+title: "Event colors: color-code your calendar"
+sidebar_label: "Event colors"
 description: Give individual events their own color in KashCal, blue for work, green for personal, red for deadlines, so your week reads at a glance.
 image: /img/social/docs/events-colors.png
 ---
@@ -9,13 +10,13 @@ import Screenshot from '@site/src/components/Screenshot';
 
 # Event colors
 
-<Screenshot src="/img/screenshots/event-colors.webp" alt="KashCal event color picker" align="right" caption="The quick palette, plus a full color browser." />
-
 An event takes its calendar's color unless you give it its own. Use colors to
 sort your week by type, for example blue for work, green for personal, and red for
 deadlines.
 
 ## Choosing a color
+
+<Screenshot src="/img/screenshots/event-colors.webp" alt="KashCal event color picker" align="right" caption="The quick palette, plus a full color browser." />
 
 In the event form, tap the **Event color** row. A grid opens below the row, inside the
 form, and any other open picker closes:
@@ -49,10 +50,8 @@ KashCal picks.
 
 ## How colors sync
 
-KashCal sends an event's color to your CalDAV server as a standard web color
-name, or as a hex code for a color outside the 92. It reads the same values back
-from the server. If the server doesn't store event colors, KashCal keeps the color
-you set on your phone.
+Event colors sync with your CalDAV server when it stores them. If it doesn't, the color
+stays on this phone.
 
 ## Related
 

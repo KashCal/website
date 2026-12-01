@@ -1,7 +1,8 @@
 ---
 sidebar_position: 3
-title: Troubleshooting
-description: Fixes for common problems in KashCal, from sync and reminders to accounts and missing events.
+title: "Troubleshooting sync, reminders, and events"
+sidebar_label: "Troubleshooting"
+description: "Fix common KashCal problems on Android: sync that stops, missing events, reminders that don't fire, invitations not sent, stuck feeds, events lost on reinstall."
 image: /img/social/docs/help-troubleshooting.png
 ---
 
@@ -71,7 +72,6 @@ not yet synced.
 - Reminders are exact alarms and arrive on the minute. On Android 12 and 12L, check
   that "Alarms & reminders" is on for KashCal in Android's app settings; with it off,
   KashCal uses inexact alarms, which Android can deliver late while the phone is idle.
-- After a restart, KashCal schedules your reminders again on its own.
 
 See [Reminders](../events/reminders.md).
 

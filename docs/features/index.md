@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
-title: KashCal features
+title: "KashCal features: everything the app does"
+sidebar_label: "KashCal features"
 slug: /features
 description: "Everything KashCal does: eight calendar views, iCloud and CalDAV sync, smart event add, reminders, widgets, search, insights, birthdays, and more."
 image: /img/social/docs/features-index.png

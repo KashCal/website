@@ -9,11 +9,11 @@ import Cards from '@site/src/components/Cards';
 import FaqSchema from '@site/src/components/FaqSchema';
 
 <FaqSchema items={[
-  {question: 'Can KashCal show my Google Calendar on Android?', answer: "Yes. Add your Google account in Android's system settings and let it sync. Then open KashCal Settings, tap Device calendars, turn on Show device calendars, allow calendar access, and turn on the calendars you want. Your Google events show up alongside everything else, in the colors set in Google Calendar."},
-  {question: 'Does KashCal sync with Outlook?', answer: "Through your phone. Microsoft doesn't offer CalDAV. Install Outlook for Android and turn on Sync calendars in its settings, then turn on those calendars under Device calendars in KashCal Settings. You can also subscribe to an Outlook .ics share link as a calendar feed."},
-  {question: 'What is the difference between CalDAV, calendar feeds, and device calendars?', answer: "CalDAV is two-way sync over an open standard. A calendar feed is a one-way subscription to a calendar's web address that refreshes on a schedule. Device calendars are accounts already set up on your Android phone, like Google or Outlook. Android keeps them in sync, and KashCal shows the ones you turn on."},
-  {question: 'Will calendars from different sources show up together?', answer: 'Yes. iCloud, CalDAV, feed, device, offline, and birthday events appear in the same views. Uncheck any calendar in the navigation drawer to hide it.'},
-  {question: 'Where do birthdays and anniversaries come from?', answer: 'From your phone\'s contacts. Open Settings, tap Birthdays & anniversaries, turn on Contact Birthdays or Contact Anniversaries, and allow contacts access. KashCal turns each date into a yearly all-day event on its own calendar.'},
+  {question: "Can KashCal show my Google Calendar on Android?", answer: "Yes. Add your Google account in Android's system settings and let it sync. Then open KashCal Settings, tap Device calendars, turn on Show device calendars, allow calendar access, and turn on the calendars you want. Your Google events show up alongside everything else, in the colors set in Google Calendar."},
+  {question: "Does KashCal sync with Outlook?", answer: "Through your phone. Microsoft doesn't offer CalDAV. Install Outlook for Android and turn on Sync calendars in its settings, then turn on those calendars under Device calendars in KashCal Settings. You can also subscribe to an Outlook .ics share link as a calendar feed."},
+  {question: "What is the difference between CalDAV, calendar feeds, and device calendars?", answer: "CalDAV is two-way sync over an open standard. A calendar feed is a one-way subscription to a calendar's web address that refreshes on a schedule. Device calendars are accounts already set up on your Android phone, like Google or Outlook. Android keeps them in sync, and KashCal shows the ones you turn on."},
+  {question: "Will calendars from different sources show up together?", answer: "Yes. iCloud, CalDAV, feed, device, offline, and birthday events appear in the same views. Uncheck any calendar in the navigation drawer to hide it."},
+  {question: "Where do birthdays and anniversaries come from?", answer: "From your phone's contacts. Open Settings, tap Birthdays & anniversaries, turn on Contact Birthdays or Contact Anniversaries, and allow contacts access. KashCal turns each date into a yearly all-day event on its own calendar."},
 ]} />
 
 # All your calendars on Android
@@ -48,7 +48,7 @@ For Nextcloud, Fastmail, Radicale, and the rest, open **Settings**, tap **Calend
 
 ## Google and Outlook come in through your phone
 
-Microsoft doesn't offer CalDAV, and Google points apps to its own API. Building a separate connection for each would mean OAuth, token refresh, and each vendor's policies. Android already keeps those accounts in sync, so KashCal reads them from there. These are device calendars.
+Microsoft doesn't offer CalDAV, and Google points apps to its own API. Android already keeps those accounts in sync, so KashCal reads them from there. These are device calendars.
 
 - Google: calendar sync is on for your Google account in Android's account settings.
 - Outlook or Microsoft 365: install Outlook for Android and turn on **Sync calendars**.
@@ -79,8 +79,6 @@ A calendar feed is one-way. You paste its address, and KashCal refreshes it once
 - Public holidays: open **Calendar feeds (ICS)** in Settings, tap **Add holiday calendar**, and pick your country. No address needed.
 - Feeds you already have: if you subscribed to feeds in another app, they may be saved on your iCloud or CalDAV account. Tap **Add from account** to see them and turn on the ones you want.
 - A `webcal://` link opened with KashCal offers to subscribe. An `.ics` file or attachment opens as an import, and other apps' **Add to calendar** requests land in KashCal.
-
-Repeating events with one-off changes, such as a cancelled or moved occurrence, come through, including the feeds Microsoft Exchange produces.
 
 ## Offline calendars
 

@@ -1,6 +1,7 @@
 ---
 sidebar_position: 4
-title: Search
+title: "Search events by title, place, notes, or tag"
+sidebar_label: "Search"
 description: Search your KashCal events by title, location, notes, guests, or tag, in upcoming and past lists, and narrow them to dates.
 image: /img/social/docs/features-search.png
 ---
@@ -24,7 +25,7 @@ included. Results appear as you type, once a word has two characters or you type
   "Team meeting" but not "Meeting with the team".
 
 Matched words are highlighted. When the title doesn't explain a result, it shows where
-the match is, after **Location:**, **Notes:**, or **Guest:**. Each result also says how far
+the match is, after **Location:**, **Notes:**, or **Guest:**. A [meeting link](../events/event-form.md#meeting-links) in the location shows as the service's name. Each result also says how far
 away it is, such as "in 3 weeks" or "2 months ago".
 
 ## Search by tag

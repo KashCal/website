@@ -1,6 +1,7 @@
 ---
 sidebar_position: 11
-title: Share availability
+title: "Share your availability as free times"
+sidebar_label: "Share availability"
 description: Send someone your free times as plain text. Pick a window and your working hours, and KashCal works out the gaps from your visible calendars.
 keywords: [share availability, free times, when are you free, scheduling, free busy]
 image: /img/social/docs/features-share-availability.png

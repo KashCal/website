@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
-title: Navigation & shortcuts
+title: "Navigation, shortcuts, and the account hub"
+sidebar_label: "Navigation & shortcuts"
 description: Get around KashCal with the navigation drawer, the account hub, home-screen shortcuts, the Add event tile, search, and pull to sync.
 image: /img/social/docs/calendar-navigation.png
 ---
@@ -65,23 +66,19 @@ The hub has these parts:
     **Automatic** (the default) follows your device's Material You wallpaper colors.
     You can also pick **KashCal Teal**, KashCal's own color, or one of 11 other
     swatches. **More colors** opens wheels with 92 named colors. KashCal Teal is also
-    the fallback when Material You isn't available. The hub avatar, the **Accounts &
-    Settings** button and today's date in the calendar grid keep a thin outline, so
-    they stay visible with a pale or dark accent.
+    the fallback when Material You isn't available.
   - **App Icon:** keep **Default**, pick **Kash**, the KashCal mascot, or switch to the
     **Supporter** icon, a gold card with a heart, to show you've chipped in (or
     [would like to](https://kashcal.onekash.org/donate/)). **Default**, **Kash**, and
     **Supporter** keep the name KashCal on your home screen. **Supporter, labeled
     Calendar** shows the name Calendar. **Today's date** shows the day of the month on the
     home-screen icon, also named Calendar.
-    KashCal moves it to the current day at midnight, after a clock or time zone change,
-    after the phone restarts, after KashCal updates, and a few seconds after you leave
-    KashCal. The move waits while KashCal is on screen or the phone is locked with
-    KashCal open. It also waits while another app's screen you opened from KashCal (a
-    share, for example) is open. If you leave from that screen, the icon moves at the
-    next midnight, clock change, restart, or update. If you opened KashCal from its icon and left it in your recent apps, it
-    drops out of recent apps when the icon moves. With themed icons on, it shows the day's
-    number on an outlined calendar card. Changing the icon can restart the app.
+    The icon changes to the new date after midnight, once you've left KashCal. If you
+    leave from another app's screen you opened from KashCal, such as a share, the icon
+    waits until the next midnight, clock change, or phone restart. If you opened KashCal
+    from the icon and left it in your recent apps, it drops out of them when the icon
+    changes. With themed icons on, the date icon shows the day's number on
+    an outlined calendar card. Changing the icon can restart the app.
     Notifications always use the default icon and name. On some launchers, such as
     Pear Launcher, the date icon drops off the home screen each day; see
     [Known limitations](../help/known-limitations.md#the-date-icon-is-a-different-icon-each-day).

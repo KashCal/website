@@ -1,6 +1,7 @@
 import type {ReactNode} from 'react';
 import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
+import {PageMetadata} from '@docusaurus/theme-common';
 import Heading from '@theme/Heading';
 import styles from './styles.module.css';
 
@@ -241,7 +242,8 @@ export default function Community(): ReactNode {
   return (
     <Layout
       title="Community"
-      description="Community-made add-ons for KashCal and the CalDAV servers real users have tested. Join the KashCal community.">
+      description="Community-made add-ons for KashCal, the private Android calendar, and the CalDAV servers that real users have tested with it. Join the KashCal community.">
+      <PageMetadata image="/img/social/pages/community.png" />
       <Hero />
       <main>
         <Addons />

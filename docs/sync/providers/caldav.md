@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
-title: CalDAV (Nextcloud, Fastmail & more)
+title: "Connect a CalDAV server: Nextcloud, Fastmail, more"
+sidebar_label: "CalDAV (Nextcloud, Fastmail & more)"
 description: "Connect a CalDAV server to KashCal on Android: Nextcloud, Fastmail, Radicale, Baikal, Zoho, and more. Enter the server address and KashCal finds your calendars."
 image: /img/social/docs/sync-providers-caldav.png
 ---
@@ -9,13 +10,14 @@ import Screenshot from '@site/src/components/Screenshot';
 
 # Connecting a CalDAV server
 
-<Screenshot src="/img/screenshots/caldav-sign-in.webp" alt="KashCal CalDAV account sign-in screen" align="right" caption="Server address, username, and password." />
-
-Use this path for any CalDAV calendar service other than iCloud. That includes
-Nextcloud, Fastmail, Radicale, Baikal, Zoho, mailbox.org, Stalwart, SOGo, Infomaniak,
-Davis, and Purelymail. For iCloud, see [Connecting iCloud](./icloud.md).
+Use this path for any CalDAV calendar service. That includes Nextcloud, Fastmail,
+Radicale, Baikal, Zoho, mailbox.org, Stalwart, SOGo, Infomaniak, Davis, and Purelymail.
+For your first iCloud account, use **Add iCloud** instead; see
+[Connecting iCloud](./icloud.md).
 
 ## Add the account
+
+<Screenshot src="/img/screenshots/caldav-sign-in.webp" alt="KashCal CalDAV account sign-in screen" align="right" caption="Server address, username, and password." />
 
 1. Open **Settings**, tap **Calendar accounts**, then tap **Add CalDAV**.
 2. Fill in the fields:
@@ -39,12 +41,8 @@ password. Look in your provider's security settings to create one.
 
 ## How KashCal finds your calendars
 
-Enter the main server address. KashCal asks the server for its CalDAV location at the
-standard `.well-known/caldav` address. If that doesn't lead to your account, it tries
-the paths that Nextcloud, Baikal, Zoho, mailbox.org, Stalwart, Davis, and other servers
-use.
-
-If your provider gives you a full CalDAV URL, you can enter that instead.
+Enter the main server address and KashCal finds your calendars. If it doesn't, enter the
+full CalDAV URL from your provider.
 
 ## Self-hosted servers (HTTP or self-signed certificates)
 
@@ -72,10 +70,11 @@ the banner appears after a failed connection instead.
 
 ## Provider tips
 
+- iCloud: add your first Apple ID with **Add iCloud**. Add more Apple IDs here, with the server address `caldav.icloud.com`; see [More than one iCloud account](./icloud.md#more-than-one-icloud-account).
 - Nextcloud: create an app password under *Settings → Security → Devices & sessions*. The server address is your Nextcloud domain.
 - Fastmail: create an app password with CalDAV access in your Fastmail settings.
 - Baikal and Radicale: for a self-hosted server on plain HTTP or with a self-signed certificate, see [Self-hosted servers](#self-hosted-servers-http-or-self-signed-certificates). Baikal servers that use Digest authentication work too.
-- Zoho, mailbox.org, Stalwart, and SOGo: enter the server address and your username and password. KashCal tries the usual CalDAV paths of Zoho, mailbox.org, and Stalwart, and works around known quirks of all four.
+- Zoho, mailbox.org, Stalwart, and SOGo: enter the server address and your username and password. KashCal tries the usual CalDAV paths of Zoho, mailbox.org, and Stalwart.
 
 ## Managing or removing the account
 

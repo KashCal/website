@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
-title: Troubleshooting tools
+title: "Troubleshooting tools and debug reports"
+sidebar_label: "Troubleshooting tools"
 description: Use the Troubleshooting section in Settings to view sync history, force a full sync, or export a debug report for a bug report.
 keywords: [troubleshooting, debug report, sync history, force full sync, sync logs, bug report]
 image: /img/social/docs/help-advanced-options.png
@@ -30,11 +31,6 @@ The **Sync History** sheet has two icon buttons at the top:
 - The copy button (two overlapping pages) copies the history as text. The text includes
   your calendar names, so check it before you share it.
 - The trash can button clears all sessions right away, with no confirmation.
-
-:::note[Sync frequency]
-How often background sync runs is set in Settings, under **Sync**, with the
-**Sync frequency** row. See [Settings](../features/settings.md#sync).
-:::
 
 ## Force full sync
 

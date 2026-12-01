@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
-title: Sync & accounts
+title: "Sync and calendar accounts"
+sidebar_label: "Sync & accounts"
 slug: /sync
 description: Connect KashCal to the calendar servers you already use. It speaks CalDAV, the open standard behind iCloud, Nextcloud, Fastmail, and most services.
 image: /img/social/docs/sync-index.png

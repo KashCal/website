@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
-title: Settings
+title: "Settings: what each KashCal option does"
+sidebar_label: "Settings"
 description: Where to change KashCal's appearance, event defaults, sync and backup options, find troubleshooting tools, and what each setting does.
 image: /img/social/docs/features-settings.png
 ---
@@ -55,16 +56,8 @@ Theme, accent color, app icon, and widget colors live in the account hub, not he
 **Default calendar** and both alert rows show once you have at least one calendar.
 
 :::note[Setting a custom alert]
-Both alert rows offer a list of presets plus **Custom**, which swaps in a scrolling
-duration wheel with a **Back** control to return to the presets.
-
-The wheel commits only when you tap **Done**, so scrolling it doesn't close the sheet
-or change anything on its own. If you open **Custom** and tap **Done** without
-scrolling, your existing alert stays as it was, including a value synced from
-another app that doesn't line up with the wheel's steps.
-
-For all-day events, the wheel sets a time before the start of the event's day, so a
-custom all-day alert can fire at a time other than 9 AM.
+Both alert rows offer presets plus **Custom**, a duration wheel you confirm with **Done**.
+A custom all-day alert can fire at a time other than 9 AM.
 :::
 
 ## Sync

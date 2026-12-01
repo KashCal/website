@@ -1,6 +1,7 @@
 import type {ReactNode} from 'react';
 import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
+import {PageMetadata} from '@docusaurus/theme-common';
 import Heading from '@theme/Heading';
 import styles from './donate.module.css';
 
@@ -55,7 +56,8 @@ export default function Donate(): ReactNode {
   return (
     <Layout
       title="Donate"
-      description="KashCal is free, open source, and private. Donations keep it that way.">
+      description="KashCal is a free, open-source, private calendar for Android with no ads. Donations through GitHub Sponsors or Ko-fi keep it that way.">
+      <PageMetadata image="/img/social/pages/donate.png" />
       <main className={styles.wrap}>
         <Heading as="h1" className={styles.title}>
           A calendar for you, not your data.

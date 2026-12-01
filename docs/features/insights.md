@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
-title: Insights
+title: "Insights: where your calendar time goes"
+sidebar_label: "Insights"
 description: KashCal Insights shows how many hours your events take, split by calendar and by day, with up to 5 cards. It's computed on your phone.
 image: /img/social/docs/features-insights.png
 ---
@@ -9,11 +10,9 @@ import Screenshot from '@site/src/components/Screenshot';
 
 # Insights
 
-<Screenshot src="/img/screenshots/insights-week.webp" alt="KashCal Insights screen with weekly time breakdown" align="right" caption="A week of your time, computed on-device." />
-
 Insights shows how much time your events take and where it goes. KashCal works it all
-out on your phone and sends nothing anywhere. Open **Insights** from the navigation
-drawer.
+out on your phone and sends nothing anywhere; see KashCal's
+[privacy approach](../privacy/overview.md). Open **Insights** from the navigation drawer.
 
 ## Pick a period
 
@@ -24,6 +23,8 @@ Tap a chip at the top:
 - **Month**: the whole calendar month, including the days still ahead.
 
 ## The summary
+
+<Screenshot src="/img/screenshots/insights-week.webp" alt="KashCal Insights screen with weekly time breakdown" align="right" caption="A week of your time, computed on-device." />
 
 The top of the screen shows:
 
@@ -59,11 +60,6 @@ When the period still has days ahead, you can also get:
 - Heaviest upcoming day: the fullest day still ahead.
 - Next free block: the longest gap of 30 minutes or more between 8 AM and 8 PM, from
   today on.
-
-## Private by design
-
-Insights reads only the events already on your phone. It never uploads your schedule or
-sends analytics. See KashCal's [privacy approach](../privacy/overview.md).
 
 ## Related
 

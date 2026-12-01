@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
-title: Recurring events
+title: "Recurring events: repeat, edit, and delete"
+sidebar_label: "Recurring events"
 description: Set daily, weekly, monthly, yearly, or custom repeats in KashCal, and change or delete one occurrence, this and future, or the whole series.
 image: /img/social/docs/events-recurring.png
 ---
@@ -103,19 +104,6 @@ are dropped; those occurrences follow the series again.
 
 This applies to offline calendars and to calendars you sync through an account in KashCal,
 not to device calendars.
-
-:::note[How a single-occurrence change is stored]
-When you change one occurrence of a repeating event, KashCal stores it as an exception
-linked to the series. The rest of the series stays as it was and keeps syncing.
-
-The change stays a single change. KashCal sends it to your server as a change to that
-one occurrence, tagged with the date and time of the occurrence it replaces. It doesn't
-turn into a duplicate or a separate event on the next sync.
-
-The reverse works too. If you delete that changed occurrence from another app or
-device, the next sync removes KashCal's copy, once the server marks the occurrence as
-excluded from the series.
-:::
 
 ## Related
 

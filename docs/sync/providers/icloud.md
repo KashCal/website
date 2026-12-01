@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
-title: iCloud
+title: "Connect iCloud Calendar to Android"
+sidebar_label: "iCloud"
 description: Connect your iCloud calendars to KashCal on Android. Two-way sync with your Apple ID and an app-specific password, shared calendars included.
 image: /img/social/docs/sync-providers-icloud.png
 ---
@@ -9,11 +10,9 @@ import Screenshot from '@site/src/components/Screenshot';
 
 # Connecting iCloud
 
-<Screenshot src="/img/screenshots/icloud-sign-in.webp" alt="KashCal iCloud sign-in screen" align="right" caption="Sign in with your Apple ID and an app-specific password." />
-
-KashCal connects to iCloud's calendar server directly. You don't need a bridge app.
-
 ## You need an app-specific password
+
+<Screenshot src="/img/screenshots/icloud-sign-in.webp" alt="KashCal iCloud sign-in screen" align="right" caption="Sign in with your Apple ID and an app-specific password." />
 
 iCloud doesn't accept your normal Apple ID password in third-party apps. You need an
 app-specific password, which Apple creates for you. If the Apple ID or password is
@@ -47,12 +46,28 @@ KashCal finds all your calendars, including calendars others share with you, and
 starts the first sync. A calendar shared with you as view-only is read-only in
 KashCal.
 
-You can connect one iCloud account. Once it's connected, **Add iCloud** no longer
-shows.
+You can connect one iCloud account this way. Once it's connected, **Add iCloud** no
+longer shows. To add another Apple ID, see
+[More than one iCloud account](#more-than-one-icloud-account).
 
-Apple assigns each account to a regional server. KashCal stores the main iCloud
-address, so sync keeps working when Apple moves your account to another server. You
-never enter a server address.
+## More than one iCloud account
+
+Add each further Apple ID as a CalDAV account:
+
+1. Create an app-specific password for that Apple ID, as described above.
+2. Open **Settings**, tap **Calendar accounts**, then tap **Add CalDAV**.
+3. Enter `caldav.icloud.com` as the **Server URL**. `icloud.com` and `www.icloud.com`
+   don't work.
+4. Enter the Apple ID's email address as the **Username** and its app-specific password
+   as the **Password**.
+5. KashCal fills in the **Display Name** from the username, such as
+   `anna@icloud.com@iCloud`. Keep it or change it; no two accounts can share a name.
+6. Tap **Connect**.
+
+KashCal finds the Apple ID's calendars and adds all of them. To sync its contacts too,
+turn on the account's **Contacts** switch (see [Contact sync](../contacts.md)); they
+come from iCloud's contacts server. Add each Apple ID once, either with **Add iCloud**
+or with **Add CalDAV**.
 
 ## Managing or removing the account
 

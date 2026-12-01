@@ -1,7 +1,8 @@
 ---
 sidebar_position: 8
-title: App lock
-description: App lock hides your KashCal events until you confirm it's you with your fingerprint, face, or screen lock.
+title: "App lock: fingerprint, face, or screen lock"
+sidebar_label: "App lock"
+description: "Lock KashCal on Android with your fingerprint, face, or screen lock. Your events stay hidden each time the app starts and after 30 seconds in the background."
 image: /img/social/docs/features-app-lock.png
 ---
 
@@ -14,7 +15,7 @@ phone while it's open sees a lock screen instead of your events.
 
 ## What it does
 
-<Screenshot src="/img/screenshots/app-lock.webp" alt="KashCal's Locked screen with an Unlock button" align="right" caption="The Locked screen." />
+<Screenshot src="/img/screenshots/app-lock.webp" alt="KashCal's Locked screen, where you confirm it's you with your fingerprint, face, or screen lock" align="right" caption="The Locked screen." />
 
 When App lock is on, KashCal opens to a **Locked** screen that covers all your events.
 Android's lock prompt appears right away. If you close the prompt, tap the button on

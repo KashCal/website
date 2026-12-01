@@ -55,52 +55,6 @@ KashCal shows an error instead of the preview when:
 If you have no calendar you can write to, the preview shows "No writable calendars
 available" and **Import** stays disabled.
 
-### Repeating events and files from other apps
-
-A repeating event arrives as one linked series. Occurrences that were changed on their
-own land as exceptions attached to the series, the same way they would if you'd edited
-them in KashCal.
-
-Some apps export events with a missing or empty unique ID. KashCal gives each of those
-events its own ID, so they import as separate events and aren't folded into one series.
-
-### Invitations and files you import again
-
-KashCal matches each event in the file with the calendar you import into, by the
-event's unique ID:
-
-- An event the calendar doesn't have yet is added, unless the file marks it cancelled.
-  If another calendar of the same account already holds it, a plain file adds a copy
-  under a new ID, and an invitation is skipped. All offline calendars count as one account.
-- In an [offline calendar](./offline-calendars.md), a newer version of an event it holds (by the file's
-  sequence number, then its timestamp) from the same organizer updates it. The same or
-  an older version changes nothing.
-- In an iCloud or CalDAV calendar, a newer invitation from the same organizer, compared
-  the same way, updates the event and KashCal uploads the change. If the invitation
-  changes the meeting's time or how it repeats, your reply is cleared and the event goes
-  back on [Invites](../events/invites.md). Otherwise your reply is kept.
-- The iCloud or CalDAV calendar keeps its copy, and the preview says why, when the file
-  is a plain file and not an invitation, when you organize the meeting (change it from
-  the event), or when the event has a change waiting to sync (import again after it
-  syncs).
-- In a device calendar, an event it already holds stays as the calendar has it.
-
-Importing the same file twice doesn't add a second copy.
-
-An invitation file, one an organizer sends, keeps its organizer and guests, so you can
-[reply to it](../events/invites.md) like an invitation that arrived by sync. A
-cancellation file cancels the meeting, or the one occurrence it names, when the calendar
-holds it. On an iCloud or CalDAV calendar, a cancellation of a meeting you organize is skipped:
-cancel it from the event instead. A reply to an invitation adds nothing.
-
-The preview lists what the import will change before you tap **Import**, for example
-"This updates Team lunch" or "This cancels Team lunch, organized by alex@example.com",
-how many events are already up to date, and what it skips and why. When you import an
-invitation into a calendar that syncs, a note warns that the sender of the file can't be
-verified. Other notes say when answering may notify the organizer, or when you're the
-organizer and guests may get the invitation again. Offline calendars and device
-calendars that stay on the phone get no notes, because nothing is sent from them.
-
 ## Export to .ics
 
 To export a whole calendar:
@@ -134,12 +88,8 @@ for device calendar events too.
 
 ### What an exported file holds
 
-Each event goes into the file with its repeat rule, its changed and deleted
-occurrences, its reminders, and its guests. An invitation keeps its organizer, each guest,
-and each guest's answer, yours included, on the series and on every changed occurrence,
-so importing the file again brings them back. Event details KashCal doesn't show, such
-as a structured location or meeting data from the app that made the event, are written
-back as KashCal received them from the server or the file. Device calendar events export without guests.
+Each event goes into the file with its repeat rule, changed and deleted occurrences,
+reminders, and guests. Device calendar events export without guests.
 
 ## Import vs. subscribe
 

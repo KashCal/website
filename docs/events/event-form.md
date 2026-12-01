@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
-title: Creating & editing events
+title: "Creating and editing events on Android"
+sidebar_label: "Creating & editing events"
 description: "Set every detail of an event in KashCal on one screen: title, location, time zone, repeat, color, tags, reminders, availability, and attendees."
 image: /img/social/docs/events-event-form.png
 ---
@@ -27,7 +28,7 @@ leaves it open, so you can select and edit text.
 ## What you can set
 
 - Title. A long title wraps onto up to four lines, then scrolls inside the field. As you type, KashCal suggests titles you've used before (see [Title suggestions](#title-suggestions)).
-- Location. An address, room, or meeting link. After you type 5 characters, including a letter, KashCal lists up to 5 matching addresses from Android's address lookup. Phones without an address lookup service show no suggestions.
+- Location. An address, room, or meeting link. After you type 5 characters, including a letter, KashCal lists up to 5 matching addresses from Android's address lookup. Phones without an address lookup service show no suggestions. When the field holds a [meeting link](#meeting-links), a line under it says how the event will show, such as "Shows as Zoom, with a Join button".
 - Notes. Free-form details for the event.
 - Calendar. Which calendar the event belongs to. New events go to your **Default calendar** unless you pick another. The list ends with the **Offline** group and **New offline calendar**, which opens a sheet to create an offline calendar and puts the event in it. While you edit a device-calendar event, the list shows only device calendars. See [Offline calendars](../sync/offline-calendars.md#create-a-calendar).
 - Start and end. Tap either one to open the date and time sheet (see [Setting the date and time](#setting-the-date-and-time)), or switch on **All day**. A new event lasts your **Default event length**, 30 minutes unless you change it in [Settings](../features/settings.md#event-preferences).
@@ -44,8 +45,6 @@ its length. If you set an end time before the start time on the same day, the en
 time shows this error and the save button stays off until you fix it:
 
 > End time must be after start time
-
-KashCal doesn't correct the end time for you.
 
 ## Setting the date and time
 
@@ -101,9 +100,9 @@ or offset.
 
 **Suggest event titles** is on by default. Turn it off in
 [Settings](../features/settings.md#event-preferences). After you type 3
-characters, the title field lists up to 5 titles that start with what you typed and
-that you've used at least twice between 90 days ago and a week ahead, ranked by how often and how recently you used them. Titles from
-visible device calendars count too. Tap one to fill in the title.
+characters, the title field lists up to 5 titles you've used more than once recently that
+start with what you typed. Titles from visible device calendars count too. Tap one to fill
+in the title.
 
 ## Leaving without saving
 
@@ -125,13 +124,29 @@ full screen. Long details scroll, and the buttons stay at the bottom. From there
 - Tap the edit button (a pencil) to change it. For an event someone else organizes, the same button opens the form, where you can change only your alerts and your reply.
 - Tap the delete button (a trash can). For a single event, or an occurrence changed on its own, tap **Confirm** to finish. For a repeating series, KashCal asks which occurrences to delete.
 - Open the three-dot menu for **Duplicate**, **Share as text**, and **Export as .ics**. **Duplicate** on a repeating event opens the form on the occurrence you tapped, with **Repeat** filled in from the series, so saving creates a separate series. Occurrences you deleted from the original show again in the copy. An occurrence changed on its own, or a date the series adds outside its repeat rule, duplicates as a single event.
-- Tap the location to open it in your maps app. If the location contains a link, the tap opens the link.
+- Tap the location to open it in your maps app. If the location holds another link, such as a web address, a `mailto:` address, or a US phone number, the tap opens the first one instead. A web address shows as its domain, such as example.com. A meeting link isn't part of the location here; it has its own row (see [Meeting links](#meeting-links)).
 - Tap a tag to [search](../features/search.md#search-by-tag) for every event with that tag.
 
 Events in read-only calendars, such as holiday feeds, show only a duplicate button and a share button.
 
 On an event from a device calendar, these buttons show words in place of icons:
 **Edit**, **Delete**, and **Share**.
+
+## Meeting links
+
+KashCal finds a Zoom, Microsoft Teams, Google Meet, Webex, GoToMeeting, Whereby, Jitsi
+Meet, FaceTime, or Zoho Meeting link in an event's location, the web link it came with, a
+join link in its notes, or the meeting details of the invitation it came from. On a
+device-calendar event it looks in the location and notes only. Where KashCal shows the
+event's location, it shows the service's name in place of the link: on cards, in the
+day and week views, in search, on invitations, in printouts and share cards, and in
+reminders. Any other web link in the location shows there as its domain.
+
+The event's details show a row with the service, the link's domain, such as zoom.us, a copy
+button, and **Join**. **Join** opens the meeting. From 10 minutes before the start until the end it's
+highlighted, except on all-day, declined and cancelled events. In the same window, cards
+in the agenda, the month view's list and a day's list show a **Join** button. Reminders
+offer **Join** whenever they fire (see [Reminders](./reminders.md)).
 
 ## Editing recurring events
 

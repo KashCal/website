@@ -1,6 +1,7 @@
 ---
 sidebar_position: 6
-title: Tags
+title: "Event tags: label and find events"
+sidebar_label: "Tags"
 description: "Label events with colored tag chips in KashCal. Add them in the form or with #tag, and rename, recolor, or remove them in one place."
 image: /img/social/docs/events-tags.png
 ---
@@ -65,28 +66,23 @@ Events in your [device calendars](../sync/device-calendars.md) can carry tags to
 and remove them in the event form, and see them as chips on the event and in the
 quick view.
 
-KashCal stores these tags in a field of the Android calendar that CalDAV sync apps on
-your phone read as the event's categories. On a calendar synced by such an app, the
-tags reach your server. Other device calendars, such as Google calendars, keep the
-tags on your phone only, and some don't keep them at all.
+On a calendar synced by a CalDAV sync app, the tags reach your server. Other device
+calendars, such as Google calendars, keep the tags on this phone only, and some don't
+keep them at all.
 
 A tag on a device-calendar event joins **Manage tags** only when you add it in KashCal
 and save the event. Tags that arrive from another app or your server show on their
-events but aren't listed. KashCal reads device calendars from the phone's calendar
-storage and keeps no copy of their events.
+events but aren't listed.
 
 If the account offers CalDAV, connect it [directly](../sync/providers/caldav.md). Then
 the tags on its synced events are listed in **Manage tags**, and you can rename and
 merge them.
 
-## How tags are matched and stored
+## Tag names
 
-- Case doesn't matter. `Work` and `work` are the same tag. KashCal keeps the
-  spelling you used first, so your list doesn't fill up with near-duplicates.
-- Length and characters. A tag can be up to 64 characters and can't contain a
-  comma.
-- Standard format. On iCloud and CalDAV accounts, tags are stored as the event's
-  calendar categories, so they sync with the event.
+Case doesn't matter: `Work` and `work` are one tag, spelled as you first typed it. A tag
+can be up to 64 characters and can't contain a comma. On iCloud and CalDAV accounts, tags
+sync with the event.
 
 ## Related
 

@@ -1,7 +1,8 @@
 ---
 sidebar_position: 7
-title: Scheduling & invitations
-description: Invite people, send meeting invitations, RSVP, and use CalDAV scheduling in KashCal.
+title: "Invite guests and send meeting invitations"
+sidebar_label: "Scheduling & invitations"
+description: "Add guests to an event in KashCal for Android, see who's coming, and reply to invitations. Save & notify sends the invitation through your calendar account."
 keywords: [scheduling, meeting invitations, attendees, RSVP, iTIP, invite]
 image: /img/social/docs/events-attendees.png
 ---

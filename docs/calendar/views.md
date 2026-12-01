@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
-title: Calendar views
+title: "Month, week, day, agenda, and year views"
+sidebar_label: "Calendar views"
 description: "KashCal's eight Android calendar views: month, agenda, day, 3-day, week, planner, full-month, and year, with pinch-to-zoom and drag-to-reschedule."
 image: /img/social/docs/calendar-views.png
 ---
@@ -61,7 +62,7 @@ Events you declined aren't listed. In the current week only today and later days
 
 In Day, 3 Days, and Week:
 
-- An event's title wraps over as many lines as its block has room for, and is cut at the last line, without "…". The location takes the lines left below it. The time comes next when a line is still left and the whole time range fits on one line. Week uses smaller text so more of each title fits.
+- An event's title wraps over as many lines as its block has room for, and is cut at the last line, without "…". The location takes the lines left below it, with a [meeting link](../events/event-form.md#meeting-links) shown as the service's name. The time comes next when a line is still left and the whole time range fits on one line. Week uses smaller text so more of each title fits.
 - When an event starts while earlier ones are still on, and each of them shows at least its first title line above it, the later event is drawn on top of it, indented a quarter of the column, up to two levels deep. The earlier event's text stops where the later one begins. Otherwise the events sit side by side: up to two in 3 Days and Week, up to five in Day.
 - Events fade once they end, along with declined and cancelled events. All-day events fade after their day.
 - At the default zoom and closer, a faint dashed line marks each half hour.
@@ -71,8 +72,8 @@ In Day, 3 Days, and Week:
 The timeline views (Day, 3 Days, Week) respond to these gestures:
 
 - Pinch up and down to zoom. Spread or close two fingers vertically to make the hours taller or shorter. KashCal remembers the zoom level.
-- Pinch sideways to change views. Spread two fingers sideways over a day: Week opens 3 Days starting on that day, and 3 Days opens that day in Day. Close them to go back: Day opens 3 Days starting on its day, and 3 Days opens the week that holds the day under your fingers. The columns stretch or squeeze by up to a tenth as you pinch. If you let go before your fingers have spread or closed far enough, the view stays as it was. The view you land in is the one KashCal opens in next time.
-- Drag to reschedule. Press and hold a timed event, then drag it to a new time, or sideways to another day. A short vibration tells you the drag has started. All-day events and read-only events, such as holiday feed events, can't be dragged. When you drop an occurrence of a repeating event, KashCal asks what to move: **This event**, **This and all future**, or **All events**. **This and all future** is greyed out on the first occurrence, and the series choices are greyed out while KashCal checks the move and when it can't move the series that way (see [Recurring events](../events/recurring.md#change-or-delete-one-occurrence-or-the-whole-series)). Device-calendar events offer only the first two. An occurrence you changed on its own moves without asking. After the drop, or after your choice in that sheet, the event moves at once and an "Event rescheduled" message shows with **Undo**. Tap **Undo** to put it back; nothing is saved. Drag the moved event again to move it further, under a fresh message. KashCal saves the move when the message closes, when another message replaces it, when you drag another event, when you tap an event, when you switch to a view other than Day, 3 Days, or Week, when you open Settings, or when KashCal goes to the background or the screen turns off. Tapping the moved event saves it without opening it. If the event's time or repeat rule changed somewhere else in the meantime, KashCal keeps that change and shows that the event wasn't moved. For a device-calendar event, a change to its title, notes, location, color, or busy status counts too. If the save fails, tap **Retry** on the message. If the event was deleted in the meantime, the message says KashCal couldn't move it.
+- Pinch sideways to change views. Spread two fingers sideways over a day: Week opens 3 Days starting on that day, and 3 Days opens that day in Day. Close them to go back: Day opens 3 Days starting on its day, and 3 Days opens the week that holds the day under your fingers. If you let go before your fingers have spread or closed far enough, the view stays as it was. The view you land in is the one KashCal opens in next time.
+- Drag to reschedule. Press and hold a timed event, then drag it to a new time, or sideways to another day. A short vibration tells you the drag has started. All-day events and read-only events, such as holiday feed events, can't be dragged. When you drop an occurrence of a repeating event, KashCal asks what to move: **This event**, **This and all future**, or **All events** (see [Recurring events](../events/recurring.md#change-or-delete-one-occurrence-or-the-whole-series)). An occurrence you changed on its own moves without asking. After the drop, or after your choice in that sheet, the event moves at once and an "Event rescheduled" message shows with **Undo**. Tap **Undo** to put it back; nothing is saved. Drag the moved event again to move it further, under a fresh message. KashCal saves the move once the message closes or you move on to something else. Tapping the moved event saves the move without opening the event. If the event's time or repeat rule changed somewhere else in the meantime, KashCal keeps that change and shows that the event wasn't moved. For a device-calendar event, a change to its title, notes, location, color, or busy status counts too. If the save fails, tap **Retry** on the message. If the event was deleted in the meantime, the message says KashCal couldn't move it.
 - Tap an empty slot to start a new event there. The start time snaps to the nearest 15 minutes.
 - Swipe left or right to move through time. In Day and 3 Days a swipe moves one day. In Week it moves a whole week.
 - Tap a "+N more" badge (+N in Week) to see the full list. It shows when more events overlap than fit side by side.
@@ -103,8 +104,7 @@ The Agenda list doesn't show tag chips.
 
 Month shows the grid and the day's events side by side in landscape. The timeline
 views show the same number of day columns in any orientation. On a phone, the Planner
-shows its boxes in four columns in landscape instead of two. If you rotate while
-filling in an event, KashCal keeps what you've typed.
+shows its boxes in four columns in landscape instead of two.
 
 ## Print your week
 
@@ -130,7 +130,7 @@ week back or ahead. Then pick what to print:
 
 Tap **Print** to open Android's print screen, set to landscape paper. **Print** is
 greyed out until at least one page and one calendar are ticked. The details page shows
-each event's time, title, calendar, and location, and whether it repeats. The printout
+each event's time, title, calendar, and location (a meeting link as the service's name), and whether it repeats. The printout
 never shows an event's notes. Declined events follow **Show declined events** in
 [Settings > Appearance](../features/settings.md#appearance). Times are in your phone's
 time zone, which the week calendar page names at the bottom. If printing fails,

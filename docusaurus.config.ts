@@ -86,9 +86,13 @@ const config: Config = {
         '@type': 'SoftwareApplication',
         name: 'KashCal',
         operatingSystem: 'Android',
+        // The app's minSdk is 31.
+        softwareRequirements: 'Android 12 or later',
+        // The public release the site documents; /docs-update sets it on every release.
+        softwareVersion: '2026.12.01',
         applicationCategory: 'BusinessApplication',
         description:
-          'Free, open-source calendar for Android. Sync iCloud, CalDAV, holidays, and birthdays. Private by default, no account required.',
+          'Free, open-source calendar for Android. Sync iCloud and CalDAV, show the Google and Outlook calendars on your phone, and add holidays and birthdays. Private by default, no account required.',
         screenshot: [
           'https://kashcal.onekash.org/img/screenshots/event-form.webp',
           'https://kashcal.onekash.org/img/screenshots/insights-week.webp',
@@ -254,7 +258,7 @@ const config: Config = {
       {
         name: 'description',
         content:
-          'Free, open-source calendar for Android. Sync iCloud, CalDAV, holidays, and birthdays. Smart event add, Insights, widgets. Private, no account required.',
+          'Free, open-source Android calendar for your iCloud, CalDAV, Google, and Outlook calendars, holidays, and birthdays. Private by default, no account needed.',
       },
       {property: 'og:site_name', content: 'KashCal'},
       {name: 'apple-mobile-web-app-title', content: 'KashCal'},

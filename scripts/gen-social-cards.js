@@ -9,6 +9,8 @@
 // how the hand-made feature cards are committed. Run this whenever a post is
 // added or its title changes:  node scripts/gen-social-cards.js
 //
+// Site pages listed in PAGES get one in static/img/social/pages/; each page points at its card.
+//
 // Docs pages get one too, with their sidebar section where a post shows its date,
 // written to static/img/social/docs/<path>.png (sync/offline-calendars.md becomes
 // sync-offline-calendars.png).
@@ -261,9 +263,32 @@ function main() {
     }
   }
 
+  // Site pages without their own card: [card name, card title, footer]. Each page points at
+  // /img/social/pages/<name>.png itself (`image:` front matter on .mdx, PageMetadata on .tsx).
+  // The other feature pages keep their hand-made cards in static/img/social/.
+  const PAGES = [
+    ['natural-language-add-event-calendar', 'Add events in plain language', 'Features'],
+    ['features', 'What KashCal can do on Android', 'Features'],
+    ['community', 'Community add-ons and tested servers', 'Community'],
+    ['donate', 'Support a free, private Android calendar', 'Donate'],
+    ['work-with-us', 'License KashCal under your own brand', 'Work with us'],
+  ];
+  const pagesOut = path.join(ROOT, 'static', 'img', 'social', 'pages');
+  fs.mkdirSync(pagesOut, {recursive: true});
+  let pagesRendered = 0;
+  for (const [name, title, footer] of PAGES) {
+    if (!rsvg) break;
+    const svgTmp = path.join(pagesOut, `${name}.svg`);
+    fs.writeFileSync(svgTmp, buildSvg(title, footer, iconDataUri));
+    execFileSync('rsvg-convert', [svgTmp, '-w', String(WIDTH), '-h', String(HEIGHT), '-o', path.join(pagesOut, `${name}.png`)]);
+    fs.unlinkSync(svgTmp);
+    pagesRendered++;
+  }
+
   console.log(
     `[gen-social-cards] ${rendered} card(s) rendered, ${rewritten} post(s) re-pointed; ` +
-      `${docsRendered} doc card(s) rendered, ${docsRewritten} doc(s) re-pointed.`,
+      `${docsRendered} doc card(s) rendered, ${docsRewritten} doc(s) re-pointed; ` +
+      `${pagesRendered} page card(s) rendered.`,
   );
 }
 

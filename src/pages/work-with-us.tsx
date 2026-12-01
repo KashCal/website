@@ -1,6 +1,7 @@
 import type {ReactNode} from 'react';
 import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
+import {PageMetadata} from '@docusaurus/theme-common';
 import Heading from '@theme/Heading';
 import styles from './work-with-us.module.css';
 
@@ -71,6 +72,7 @@ export default function WorkWithUs(): ReactNode {
     <Layout
       title="Work with us"
       description="License KashCal and ship a calendar under your own brand, or on your own hardware. Years of engineering, already done.">
+      <PageMetadata image="/img/social/pages/work-with-us.png" />
       <header className="kc-hero">
         <div className="container">
           <p className="kc-eyebrow">For teams</p>

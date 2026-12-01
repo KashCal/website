@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
-title: What is KashCal?
+title: "What is KashCal? A private Android calendar"
+sidebar_label: "What is KashCal?"
 slug: /
 description: KashCal is a free, open-source Android calendar that puts iCloud, CalDAV, holiday, and birthday calendars on one screen. No account, no tracking.
 image: /img/social/docs/getting-started-what-is-kashcal.png

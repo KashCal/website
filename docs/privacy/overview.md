@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
-title: Privacy & Security
+title: "Privacy and security: no account, no tracking"
+sidebar_label: "Privacy & Security"
 slug: /privacy/overview
 description: "How KashCal protects your calendar: no KashCal account, no tracking, no KashCal servers, and passwords encrypted on your device."
 image: /img/social/docs/privacy-overview.png
@@ -86,7 +87,7 @@ Other paths are Android's, not KashCal's own connections:
 - Print your week hands the printout to Android's print system and the printer or service
   you pick there. The printout has event titles, times, locations, and calendar names, not
   notes. The page KashCal prints loads nothing from the network.
-- Tapping a link opens your browser. KashCal's help, privacy, and donate links go to
+- Tapping a link opens your browser. **Join** on a meeting hands its link to Android, which opens it in the meeting service's app or your browser. KashCal's help, privacy, and donate links go to
   kashcal.onekash.org, the license link under the holiday list goes to
   creativecommons.org, and the **Source code** row (account hub, then **About**) and the
   report button on a database error go to GitHub.

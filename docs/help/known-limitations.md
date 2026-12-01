@@ -1,7 +1,8 @@
 ---
 sidebar_position: 4
-title: Known limitations
-description: What KashCal doesn't do, on purpose or because of how a server works, so you know what to expect.
+title: "Known limitations: what KashCal doesn't do"
+sidebar_label: "Known limitations"
+description: "What KashCal for Android doesn't do: no tasks or attachments, Google and Outlook only through your phone, background sync at most every 15 minutes, and more."
 image: /img/social/docs/help-known-limitations.png
 ---
 
@@ -64,26 +65,20 @@ KashCal. They belong to the source feed.
 
 ## Contact sync is two-way (beta); tasks and journals aren't synced
 
-KashCal is an events app first. It reads and writes calendar events (the `VEVENT` part
-of the calendar standard). It also syncs contacts in both directions:
+KashCal is an events app first. It reads and writes calendar events. It also syncs
+contacts in both directions:
 
 - Contacts (CardDAV) sync both ways, in beta. KashCal syncs the contacts on your
   iCloud or CalDAV account with your phone: edits, deletes, and photos go in both
   directions. See [Contact sync](../sync/contacts.md). It's a beta, so report anything
   that looks wrong. Separately, KashCal can read birthdays and anniversaries from your
   phone's contacts. See [Contact birthdays](../features/birthdays.md).
-- Contact sync rides on a calendar account. KashCal finds your address book from the
-  account you added for your calendars. For a CalDAV account other than Zoho's
-  zoho.com service, it looks up your email domain's CardDAV service in DNS (an SRV
-  record), or else starts from your calendar server's address. Then it tries the standard `/.well-known/carddav` path and your
-  account's principal. If your provider keeps contacts on a server that none of these
-  lead to, KashCal won't find your contacts, even when your calendars sync.
-- No tasks or to-dos (VTODO), journals, or attachments. KashCal skips calendars that
-  hold only tasks or journal entries when it syncs, so they don't show up empty. An
-  attachment added in another app to an iCloud or CalDAV event stays on the event when
-  you edit it in KashCal. This holds for events up to about 2 MB, attachments included.
-
-This keeps the app focused and fast.
+- Contact sync uses the calendar account's sign-in. If your provider keeps contacts on a
+  separate server KashCal can't find from that account, contacts won't sync even when
+  calendars do.
+- No tasks or to-dos, journals, or attachments. An attachment added in another app to an
+  iCloud or CalDAV event stays on the event when you edit it in KashCal. This holds for
+  events up to about 2 MB, attachments included.
 
 ## Google and Outlook connect through your phone, not directly
 
@@ -154,9 +149,7 @@ Gregorian calendar only, with no other calendar systems (such as Hijri or lunar)
 
 ## The date icon is a different icon each day
 
-Android doesn't let an app redraw its launcher icon. So **Today's date** keeps 31 icons in
-the app, one per day, and switches to the day's icon at midnight. To your launcher, each switch
-is a different app entry, with side effects that depend on the launcher:
+With the **Today's date** icon, your launcher sees each day's icon as a new app entry, so:
 
 - On some launchers, such as Pear Launcher, the KashCal shortcut drops off the home screen
   when the day changes. Add it

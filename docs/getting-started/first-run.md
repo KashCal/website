@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
-title: Your first few minutes
+title: "Getting started: your first few minutes"
+sidebar_label: "Your first few minutes"
 description: KashCal works the moment you open it, with no setup or sign-up. Find your way around and start with the local calendar on your device.
 image: /img/social/docs/getting-started-first-run.png
 ---

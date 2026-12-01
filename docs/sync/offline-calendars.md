@@ -1,6 +1,7 @@
 ---
 sidebar_position: 7.5
-title: Offline calendars
+title: "Offline calendars that stay on your phone"
+sidebar_label: "Offline calendars"
 description: Calendars that stay on your phone and never sync. Create, rename, recolor, delete, and export them in KashCal, with no account.
 image: /img/social/docs/sync-offline-calendars.png
 ---
@@ -51,13 +52,11 @@ Above the list, a line reads "Swipe a calendar to delete it." Tap the ⓘ next t
 Each offline calendar needs its own name. Case and spaces at either end don't count, so
 "trips" and "Trips " both match "Trips". KashCal then says, with the name you typed, "An
 offline calendar named "trips" already exists" under the field and keeps the
-sheet open. The built-in calendar's name counts in the language your phone shows it in.
+sheet open.
 
-Two names also can't differ only in characters a file name leaves out, because each
-calendar has its own [backup file](../features/backup-restore.md#files-and-copies). KashCal
-keeps letters, numbers, and hyphens and treats spaces as hyphens, so "Work!" and "Work-" both
-clash with "Work". It then says "Too similar to "Work". Choose a different name." with the
-other calendar's name. A name made only of other characters, such as emoji, is allowed.
+Names that differ only in punctuation, emoji, or a space where the other has a hyphen
+also clash, such as "Work!" and "Work". KashCal then says "Too similar to "Work". Choose a
+different name." A name made only of emoji or punctuation is allowed.
 
 You can also create one while you edit an event: tap the calendar row in the event form, then
 **New offline calendar** at the end of the **Offline** group. The new calendar becomes the

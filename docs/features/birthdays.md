@@ -1,6 +1,7 @@
 ---
 sidebar_position: 6
-title: Contact birthdays
+title: "Contact birthdays and anniversaries"
+sidebar_label: "Contact birthdays"
 description: Show the birthdays and anniversaries saved in your phone contacts as yearly all-day events on your KashCal calendar, with a reminder.
 image: /img/social/docs/features-birthdays.png
 ---

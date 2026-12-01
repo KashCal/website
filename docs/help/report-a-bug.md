@@ -1,7 +1,8 @@
 ---
 sidebar_position: 6
-title: Before you file a bug
-description: What to check and what to include so your KashCal bug report can be fixed quickly.
+title: "Report a bug: what to check and include"
+sidebar_label: "Before you file a bug"
+description: "Report a KashCal bug on GitHub: what to check first, what to include, such as a debug report from Settings, and the Bug Report form to use."
 image: /img/social/docs/help-report-a-bug.png
 ---
 

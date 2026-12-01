@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
-title: FAQ
+title: "Frequently asked questions"
+sidebar_label: "FAQ"
 description: Short answers to common KashCal questions, from whether it's free to how sync, accounts, contacts, and privacy work.
 image: /img/social/docs/help-faq.png
 ---
@@ -10,18 +11,19 @@ import FaqSchema from '@site/src/components/FaqSchema';
 # Frequently asked questions
 
 <FaqSchema items={[
-  {question: 'Is KashCal free? Is there a catch?', answer: "Yes, it's free and open source under the Apache-2.0 license. There's no paid tier, no ads, and no account to create. A donation is optional and never required, and nothing in the app is locked behind it."},
-  {question: 'Do I need to create a KashCal account?', answer: 'No. KashCal has no accounts and no servers. You connect your own calendar accounts (like iCloud or Nextcloud), and you can use the app fully offline with offline calendars even without connecting anything.'},
-  {question: 'Does KashCal track me or sell my data?', answer: "No. KashCal has no analytics, no telemetry, and no advertising. KashCal itself sends your events only to the calendar servers you connect. Android's own backup can include KashCal's database."},
-  {question: 'Which calendar services does it work with?', answer: 'iCloud and any CalDAV server: Nextcloud, Fastmail, Radicale, Baikal, Zoho, mailbox.org, Stalwart, SOGo, and more.'},
-  {question: 'Does it work with Google Calendar or Outlook?', answer: 'Yes, through your phone. Google removed third-party CalDAV access and Outlook does not expose CalDAV, so both come in as device calendars: let the Google or Outlook app sync those calendars to your phone, then turn on device calendars in KashCal settings.'},
-  {question: 'Is KashCal on the Google Play Store?', answer: 'Yes. KashCal is on Google Play, and also on F-Droid, IzzyOnDroid, Obtainium, and GitHub Releases. It is the same free, open-source, no-account app on every channel.'},
-  {question: 'Does KashCal support CardDAV, tasks, or attachments?', answer: "CardDAV (contacts): yes, both ways, in beta. Contact sync syncs the contacts on your iCloud or CardDAV account with your phone's address book. For calendars, KashCal handles events only (VEVENT). It doesn't do VTODO tasks, journals, or attachments, and it skips calendars that hold only VTODO or VJOURNAL items during sync."},
-  {question: 'Why will my iCloud password not work?', answer: 'iCloud requires an app-specific password, not your normal Apple password. Create one at account.apple.com and use that to connect.'},
-  {question: 'Can I use KashCal offline?', answer: 'Yes, it is offline-first. You can view and edit events with no connection, and your changes sync when the phone is back online.'},
-  {question: 'Why is background sync not more frequent than 15 minutes?', answer: 'That is an Android system limit for background work. It is the shortest automatic interval the platform allows. You can always pull down to refresh for an immediate sync.'},
-  {question: 'What Android version do I need?', answer: 'Android 12 or newer. KashCal targets Android 17.'},
-  {question: 'How do I move to a new phone?', answer: "Back up your settings and restore them on the new phone. Add your calendar accounts again: the backup doesn't hold accounts or passwords, by design. Your events come back with sync. Export each offline calendar, create the same calendars on the new phone and import each file into its calendar, and select your device calendars again if you use them."},
+  {question: "Is KashCal free? Is there a catch?", answer: "Yes, it's free and open source under the Apache-2.0 license. There's no paid tier, no ads, and no account to create. If you want to chip in, a donation helps keep the releases coming. It's never required, and nothing in the app is locked behind it."},
+  {question: "Do I need to create a KashCal account?", answer: "No. KashCal has no accounts and no servers of its own. You connect your own calendar accounts, such as iCloud or Nextcloud. Or you use offline calendars without connecting anything."},
+  {question: "Does KashCal track me or sell my data?", answer: "No. KashCal has no analytics, no telemetry, and no advertising. KashCal itself sends your events only to the calendar servers you connect. Android's own backup can include KashCal's database. For everything that leaves the phone, see Privacy & Security."},
+  {question: "Which calendar services does it work with?", answer: "iCloud and CalDAV servers: Nextcloud, Fastmail, Radicale, Baikal, Zoho, mailbox.org, Stalwart, SOGo, and others. See Supported servers."},
+  {question: "Does it work with Google Calendar or Outlook?", answer: "Yes, through your phone. KashCal connects directly to iCloud and CalDAV servers. Google removed third-party CalDAV access, and Outlook and Microsoft 365 don't expose CalDAV at all. So both come in as device calendars: Let the Google or Outlook app sync your calendars to the phone. In KashCal, open Settings, then tap Device calendars. Turn on Show device calendars and allow calendar access. Turn on the calendars you want. Device calendars are off until you do this. See Device calendars."},
+  {question: "Is KashCal on the Google Play Store?", answer: "Yes. You can get KashCal on Google Play, and it's also on F-Droid, IzzyOnDroid, Obtainium, and GitHub Releases. It's the same free, open-source, no-account app on every channel, with no ads or trackers added anywhere."},
+  {question: "Does KashCal support CardDAV, tasks, or attachments?", answer: "CardDAV (contacts): yes, both ways, in beta. Contact sync syncs the contacts on your iCloud or CardDAV account with your phone's address book: names, numbers, emails, and photos. Edits and deletions on the phone go back to the account. For calendars, KashCal handles events only: no tasks, journals, or attachments."},
+  {question: "Why won't my iCloud password work?", answer: "iCloud requires an app-specific password, not your normal Apple password. See the iCloud setup guide."},
+  {question: "Can I add more than one iCloud account?", answer: "Yes. Add your first Apple ID with Add iCloud. Add each other Apple ID with Add CalDAV, using the server address caldav.icloud.com and an app-specific password for that Apple ID. KashCal syncs its calendars, and its contacts once you turn on contact sync. See More than one iCloud account."},
+  {question: "Can I use KashCal offline?", answer: "Yes, it's offline-first. You can view and edit events with no connection. Your changes sync when the phone is back online. See How sync works."},
+  {question: "Why isn't my background sync more frequent than 15 minutes?", answer: "Android doesn't run periodic background work more often than every 15 minutes, so that's the shortest automatic interval. Pull down to refresh to sync right away."},
+  {question: "What Android version do I need?", answer: "Android 12 or newer. KashCal targets Android 17. If you self-host, reaching a CalDAV server on your own network needs the local network permission on Android 17."},
+  {question: "How do I move to a new phone?", answer: "Back up your settings and restore them on the new phone. Add your calendar accounts again. The backup doesn't hold accounts or passwords, by design. Your events come back with sync. Export each offline calendar. On the new phone, create the same offline calendars and import each file into its calendar. If you use device calendars, select them again."},
 ]} />
 
 ## Is KashCal free? Is there a catch?
@@ -53,7 +55,7 @@ Stalwart, SOGo, and others. See [Supported servers](../sync/supported-servers.md
 
 Yes, through your phone. KashCal connects directly to iCloud and CalDAV servers.
 Google removed third-party CalDAV access, and Outlook and Microsoft 365 don't expose
-CalDAV at all (they use Exchange ActiveSync and Microsoft Graph). So both come in as
+CalDAV at all. So both come in as
 device calendars:
 
 1. Let the Google or Outlook app sync your calendars to the phone.
@@ -110,9 +112,7 @@ CardDAV (contacts): yes, both ways, in beta. [Contact sync](../sync/contacts.md)
 the contacts on your iCloud or CardDAV account with your phone's address book: names,
 numbers, emails, and photos. Edits and deletions on the phone go back to the account.
 
-For calendars, KashCal handles events only (VEVENT). It doesn't do VTODO tasks,
-journals, or attachments. It skips calendars that hold only VTODO or VJOURNAL items
-during sync.
+For calendars, KashCal handles events only: no tasks, journals, or attachments.
 
 ## Can I use Syncthing instead of a CalDAV server?
 
@@ -124,6 +124,13 @@ which include your ICS feeds, and restore them there. To bring offline calendars
 
 iCloud requires an app-specific password, not your normal Apple password. See the
 [iCloud setup guide](../sync/providers/icloud.md).
+
+## Can I add more than one iCloud account?
+
+Yes. Add your first Apple ID with **Add iCloud**. Add each other Apple ID with
+**Add CalDAV**, using the server address `caldav.icloud.com` and an app-specific password
+for that Apple ID. KashCal syncs its calendars, and its contacts once you turn on contact
+sync. See [More than one iCloud account](../sync/providers/icloud.md#more-than-one-icloud-account).
 
 ## Can I use KashCal offline?
 

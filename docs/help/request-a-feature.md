@@ -1,7 +1,8 @@
 ---
 sidebar_position: 7
-title: Requesting a feature
-description: How to suggest a KashCal feature in a way that's most likely to land.
+title: "Request a feature for KashCal"
+sidebar_label: "Requesting a feature"
+description: "Suggest a feature for KashCal, the private calendar for Android: check what exists first, see what makes a good request, and find where to post it."
 image: /img/social/docs/help-request-a-feature.png
 ---
 

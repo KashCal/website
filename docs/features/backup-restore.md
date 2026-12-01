@@ -1,6 +1,7 @@
 ---
 sidebar_position: 7
-title: Backup & restore
+title: "Back up and restore calendars and settings"
+sidebar_label: "Backup & restore"
 description: Back up your offline calendars to a folder on a schedule, and save your KashCal settings, feeds, and tag colors to a JSON file.
 image: /img/social/docs/features-backup-restore.png
 ---
@@ -64,19 +65,10 @@ is on.
 
 ### Files and copies
 
-Each calendar has its own file, named after the calendar: `Trips.ics` for a calendar named
-Trips. KashCal keeps letters, numbers, and hyphens, turns spaces into hyphens, leaves out
-other characters, and stops at 50 characters, so "Trips 2027!" becomes `Trips-2027.ics`. The
-built-in calendar is always `Local.ics`, in every language. A name with nothing left, such
-as one made only of emoji, becomes `calendar-` followed by a number. When two names would
-give the same file name, ignoring capitals, each gets a hyphen and a number added, such as
-`Work-17.ics`. The built-in calendar keeps `Local.ics`. The sheet lists each offline calendar under
-**Offline calendars** with its file name.
+Each calendar has its own file named after it, such as `Trips.ics`. The sheet lists each
+offline calendar under **Offline calendars** with its file name.
 
-Each backup saves every calendar again, changed or not. Before it overwrites a calendar's
-file, it keeps the previous file as a dated copy, such as `Trips_20271003T091500Z.ics`.
-The date and time are when that file was last written, in UTC, or the time of the backup
-when the folder doesn't say.
+Before a backup overwrites a calendar's file, it keeps the previous file as a dated copy, such as `Trips_20271003T091500Z.ics`.
 
 **Copies to keep** sets how many files each calendar keeps, the newest one included. The
 default is 3, and you can choose from 1 to 30. With 1, KashCal keeps no dated copies. When

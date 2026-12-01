@@ -1,6 +1,7 @@
 ---
 sidebar_position: 4
-title: Reminders
+title: "Event reminders and alert notifications"
+sidebar_label: "Reminders"
 description: Get an alert before an event starts. Add up to five reminders per event in KashCal, with separate timing for all-day events.
 image: /img/social/docs/events-reminders.png
 ---
@@ -36,11 +37,7 @@ disappears once an event has five.
 
 The alerts row sums up the alerts in days, hours, and minutes, such as 15m, 1h 30m, or
 5d 1h 10m, and a whole number of weeks as 1w. Each alert's own row spells it out, such
-as "1 hour 30 min before". Two alerts at the same time are listed once when you open an
-event, and saved once.
-
-An event synced from another app can carry more than five alerts. The form shows the
-five with the shortest lead time, and a line under them says how many aren't shown.
+as "1 hour 30 min before".
 
 ## Alerts on invitations
 
@@ -49,19 +46,20 @@ own alerts. They stay on this phone and aren't sent to the organizer or your ser
 
 ## When a reminder fires
 
-The notification shows the event title, its time, and its location if it has one. For
-an all-day event it shows Today, Tomorrow, or "In 3 days" in place of a time. Tap
-it to open the event. It has two actions:
+The notification shows the event title, its time, its location if it has one, and the
+service's name, such as "Zoom", if it has a
+[meeting link](./event-form.md#meeting-links). For an all-day event it shows Today, Tomorrow, or "In 3 days" in place of a
+time. Tap it to open the event. It has these actions:
 
+- **Join**, first, when the event has a meeting link. It opens the meeting and clears the
+  notification. A snoozed reminder has it again when it comes back.
 - **Snooze** reminds you again in 15 minutes.
 - **Dismiss** clears it.
 
 You can't change the 15-minute snooze. If you turn on notification snoozing in
 Android's notification settings, Android adds its own snooze with other lengths.
 
-KashCal schedules your reminders again after the phone restarts and after the app
-updates. A reminder that fired before a restart is gone: Android clears notifications
-when the phone restarts, and KashCal doesn't show a fired reminder again. To be
+A reminder that has already fired doesn't come back after the phone restarts. To be
 reminded more than once, add more alerts to the event.
 
 ## Default reminders
@@ -112,10 +110,8 @@ The banner shows each time you open KashCal until you tap either button or answe
 Android's prompt anywhere in KashCal. Then it doesn't come back. Once KashCal has had
 the permission, the banner doesn't show, even if you turn notifications off later.
 
-KashCal schedules reminders as exact alarms, so they arrive on the minute. Android
-grants this when you install KashCal. On Android 12 and 12L you can turn it off under
-"Alarms & reminders" in Android's app settings; KashCal then uses inexact alarms, which
-Android can deliver a few minutes late.
+On Android 12 and 12L, if "Alarms & reminders" is off for KashCal in Android's app
+settings, reminders can arrive a few minutes late.
 
 ## Mute a calendar
 
@@ -154,14 +150,7 @@ settings.
 
 If you show calendars from other apps on your phone (see
 [Device calendars](../sync/device-calendars.md)), KashCal also sends reminders for
-their events. Reminders due at the same moment all show. If a reminder arrives late,
-KashCal also shows the others that came due in the meantime.
-
-When a device calendar changes while KashCal isn't running, for example when another app
-or its sync adds an event, Android starts KashCal to set the next reminder. It does so
-within about a minute of the change, as Android schedules it. Turning **Show device
-calendars** off in Settings stops these reminders, and turning it back on sets the next
-one again.
+their events. Turning **Show device calendars** off in Settings stops these reminders.
 
 In **Calendar notifications**, the **Device calendars** heading has its own switch. It
 shows once you've turned on at least one device calendar, and it's on by default. Turn it

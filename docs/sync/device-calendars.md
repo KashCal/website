@@ -1,6 +1,7 @@
 ---
 sidebar_position: 7
-title: Device calendars
+title: "Device calendars: Google, Outlook, and more"
+sidebar_label: "Device calendars"
 description: Show the Google, Outlook, and work calendars already on your phone next to KashCal's own, and create, edit, and delete their events.
 image: /img/social/docs/sync-device-calendars.png
 ---

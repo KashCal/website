@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
-title: Home-screen widgets
+title: "Home-screen calendar widgets for Android"
+sidebar_label: "Home-screen widgets"
 description: KashCal's five home-screen widgets (agenda, week, month, date, and upcoming) show your events without opening the app, with their own theme and accent.
 image: /img/social/docs/features-widgets.png
 ---
@@ -50,8 +51,7 @@ you've turned on in KashCal.
   Tap a day's empty space or its +n marker to open that day in KashCal.
 - In dots mode, tap a day to open that day in KashCal.
 
-The month widget follows **Show week numbers** and **Start week on** in Settings. When
-you change either, the widget updates.
+The month widget follows **Show week numbers** and **Start week on** in Settings.
 
 :::tip[Pick the right widget from the picker]
 On Android 15 and newer, each widget previews as itself in the system widget picker,
@@ -61,14 +61,9 @@ apart before you place one.
 
 ## Keeping widgets current
 
-Widgets redraw:
-
-- when you add, change, or delete an event in one of KashCal's calendars
-- after an account sync that brings changes
-- at midnight
-- when the time zone or the phone's clock changes
-- when you change a widget setting, the app's accent, the time format, or the week settings
-- about every 30 minutes, as Android schedules it
+Widgets update when an event in one of KashCal's calendars changes, in KashCal or by a
+sync, when you change a widget or display setting, at midnight, after a clock or time zone
+change, and about every 30 minutes, as Android schedules it.
 
 ## Colors and theme, together or apart
 

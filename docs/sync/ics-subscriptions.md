@@ -9,8 +9,6 @@ import Screenshot from '@site/src/components/Screenshot';
 
 # Calendar feeds (ICS subscriptions)
 
-<Screenshot src="/img/screenshots/add-feed.webp" alt="Adding a calendar feed subscription in KashCal" align="right" caption="Paste a feed URL, then set how often it refreshes." />
-
 A calendar feed is a calendar someone else keeps up to date: public holidays, your team's
 fixtures, school terms, release dates. Feeds are free, read-only ICS links, not paid
 subscriptions.
@@ -34,6 +32,8 @@ under CC BY-SA 3.0. KashCal points at those feeds. It doesn't host the calendar 
 :::
 
 ## Add any other feed
+
+<Screenshot src="/img/screenshots/add-feed.webp" alt="Adding a calendar feed subscription in KashCal" align="right" caption="Paste a feed URL, then set how often it refreshes." />
 
 For a feed that isn't in the holiday catalog, such as a sports schedule or your school's
 term dates:
@@ -88,16 +88,14 @@ The feed is added with the server's name and color, or a color KashCal picks whe
 server gave none. It starts with a daily refresh and follows the rules on this page.
 KashCal adds it even when the first download fails; the feed's row then shows the error.
 
-A feed's switch is on whenever **Calendar Feeds** has a feed with the same address,
-however you added it. Turning the switch off removes every feed with that address at once, with
-its events; the sheet has no **Undo**.
+Turning a feed's switch off removes every feed with that address, however you added it,
+with its events. The sheet has no **Undo**.
 
 A section shows **No calendar feeds found** when the server lists no feed with a web
 address KashCal can use. It shows **Couldn't load calendar feeds** when the request fails,
-for example when the server can't be reached or refuses the sign-in, or when the server
-doesn't answer within 20 seconds. Tap **Retry** to ask that server again. KashCal asks
-every time you open the sheet. Feeds you add from it don't depend on the account
-afterwards: each one is fetched from its own URL, like any other feed.
+for example when the server can't be reached, doesn't answer, or refuses the sign-in. Tap
+**Retry** to ask that server again. Feeds you add here keep working if you remove the
+account.
 
 ## How often feeds refresh
 
@@ -117,9 +115,7 @@ day suits a shorter interval.
 To refresh your feeds right away, pull down on a calendar view. That refreshes every feed
 that isn't paused, along with your accounts. The pull needs a network connection and a
 connected iCloud or CalDAV account. Without an account, it shows "No sync accounts
-configured" and refreshes nothing. If the feed refresh from an earlier pull is still
-waiting or running, the new pull leaves it to finish instead of starting another. The
-sync when you open KashCal doesn't refresh feeds.
+configured" and refreshes nothing. The sync when you open KashCal doesn't refresh feeds.
 
 ## Feeds are read-only
 
@@ -128,14 +124,11 @@ KashCal, because they belong to the source feed.
 
 ## What a refresh changes
 
-Each refresh makes the feed's calendar match the feed. Events the feed added show up,
-changed ones update, and ones it removed leave your calendar. A feed whose events were
-all removed, or are all cancelled, is cleared on its next refresh.
+Each refresh makes the feed's calendar match the feed.
 
 When KashCal can't save one or more of a feed's events, the refresh keeps the rest, and the
 feed's row says in red how many were left out, for example "3 events weren't saved, including “Team sync”."
-The note clears on a refresh that saves every event, or when the feed's server reports
-that the feed hasn't changed.
+The note clears on the next refresh that saves every event or finds the feed unchanged.
 
 When a refresh fails, the events from the last good refresh stay, and the feed's row
 shows why in red, in the language KashCal uses. For example:
@@ -168,10 +161,7 @@ Each feed is a row on the **Calendar Feeds** screen:
 - Remove a feed: swipe the row left (right in a right-to-left language) to show a red
   **Delete** button, then tap it. KashCal shows "Subscription removed". Tap **Undo** to
   keep the feed. Otherwise, when the message closes, KashCal deletes the feed's calendar
-  and its events. One row stays open at a time. Swiping it back or scrolling the list
-  closes it without deleting. While it's open, tapping a row, a switch, or a refresh
-  button only closes it; an add button closes it and opens its sheet. With TalkBack,
-  **Delete** is an action on the feed's row.
+  and its events. With TalkBack, **Delete** is an action on the feed's row.
 
 ## Where to find feeds
 

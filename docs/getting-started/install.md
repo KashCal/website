@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
-title: Install KashCal
+title: "Install KashCal on Android"
+sidebar_label: "Install KashCal"
 description: Install KashCal on Android from Google Play, F-Droid, IzzyOnDroid, Obtainium, or GitHub Releases. Free, open source, no account required.
 image: /img/social/docs/getting-started-install.png
 ---
