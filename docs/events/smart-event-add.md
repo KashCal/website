@@ -24,7 +24,7 @@ With it on, the + button opens the typing box in every calendar view, including 
 Day, 3 Days, and Week timelines and the Planner. To open the full form at a set time in a timeline, tap an
 empty slot on the grid. In the Planner, tap empty space in a day's box to open the full form on that day.
 
-The box shows a random example as its placeholder, such as "Coffee tomorrow at 3pm" or
+The box shows a sample entry as its placeholder, such as "Coffee tomorrow at 3pm" or
 "Standup every weekday at 9am".
 
 Here's how KashCal breaks down what you type:
@@ -45,19 +45,17 @@ With Smart event add on, these open the typing box too. With it off, they open t
 Sharing text to KashCal from another app opens the typing box with the text filled in,
 whether or not Smart event add is on. The first link in the text becomes the location,
 unless the text gives one with `at`. Editing the text drops the link. Text longer than
-500 characters opens the full form instead: the first line (up to 80 characters)
-becomes the title, the first link becomes the location, and the whole text goes in the
-note.
+500 characters opens the full form instead, with the first line as the title, the first
+link as the location, and the whole text in the note.
 
 ## What you can type
 
 <Screenshot src="/img/screenshots/quick-add.webp" alt="Typing a natural-language event in KashCal" align="right" caption="KashCal reads what you type." />
 
 Smart event add reads English words only, whatever language KashCal shows. Numeric
-dates and times, such as `2027-01-15` and `15:30`, work in any language. Words it
-doesn't recognize as a date, time, repeat, location, tag, or note stay in the title,
-as you typed them: capitals, punctuation, emoji, and number words stay, so
-`Become a morning person Monday 5am` keeps the title "Become a morning person".
+dates and times, such as `2027-01-15` and `15:30`, work in any language. Other words
+stay in the title as you typed them: `Become a morning person Monday 5am` keeps the
+title "Become a morning person".
 Time zone abbreviations such as `EST` or `pst` aren't read: they stay in the title, and
 the time is in your phone's time zone.
 
@@ -145,10 +143,8 @@ date, not a repeat.
 ### Notes
 
 - Everything after a space and `//` becomes the event's note:
-  `Call plumber tomorrow 3pm // ask about the leak under the sink`. KashCal reads only
-  the part before the `//` for the date, time, and location, so words in the note don't
-  move your event. Because the space is required, links such as `https://…` stay
-  whole.
+  `Call plumber tomorrow 3pm // ask about the leak under the sink`. Dates, times, and
+  places in the note don't change the event.
 
 <QuickAddDiagram example={{
   typed: 'Team lunch 2nd Tuesday of the month 12pm at Nios // bring the quarterly deck',
@@ -193,14 +189,10 @@ While you type, the preview shows:
 The preview updates as you type. Tap **Save**, or the keyboard's Done key, to
 create the event. KashCal saves it to your default calendar with your default alert
 and jumps to its date. If your default calendar is a device calendar, **Save** opens the
-full form instead. If your default calendar is gone or you can no longer write to it,
-the event goes to the first KashCal calendar you can write to, not a device calendar.
-For more control, tap **More options** to open the full
+full form instead. For more control, tap **More options** to open the full
 [event form](./event-form.md) with what you typed filled in.
 
-The box starts as one line and grows to three as you type, then scrolls, so a long
-note doesn't push the preview off screen. Entries are capped at 500 characters. A
-counter appears at 450 characters.
+Entries are capped at 500 characters. A counter appears at 450 characters.
 
 ## Related
 

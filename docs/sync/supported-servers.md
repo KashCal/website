@@ -10,8 +10,7 @@ image: /img/social/docs/sync-supported-servers.png
 
 KashCal connects to calendar services that speak CalDAV, the open calendar standard.
 iCloud has its own sign-in screen. Every other CalDAV service connects through the
-[CalDAV setup](./providers/caldav.md), which tries the usual paths of common
-servers.
+[CalDAV setup](./providers/caldav.md).
 
 ## Compatibility at a glance
 
@@ -33,22 +32,21 @@ servers.
 | Any other CalDAV server | [CalDAV guide](./providers/caldav.md) | Server address, username, password |
 
 :::tip[Automatic discovery]
-For most servers, enter the main server address, like `nextcloud.example.com`, and
-KashCal finds your calendars. If it doesn't, enter the full CalDAV URL from your
-provider. If your service offers app passwords, use one instead of your main
-password. You can revoke it without changing your main password.
+Enter the main server address, like `nextcloud.example.com`. If KashCal doesn't find
+your calendars, enter the full CalDAV URL from your provider. If your service offers app
+passwords, use one instead of your main password.
 :::
 
 ## Google and Outlook
 
 KashCal doesn't sign in to Google or Outlook accounts. If the Google or Outlook app on
 your phone syncs those calendars, KashCal shows them next to your other calendars
-through [Device calendars](./device-calendars.md). Device calendars are off until you
-turn them on. You don't sign in again.
+through [Device calendars](./device-calendars.md). Turn on Device calendars first;
+they're off until you do.
 
 ## Meeting invitations
 
-Sending and receiving meeting invitations depends on your server. Offline calendars
+Whether invitations are sent and received depends on your server. Offline calendars
 can't send invitations. Some servers, SOGo and mailbox.org among them, save your guests
 without sending them the invitation. See
 [Known limitations](../help/known-limitations.md#invitations-depend-on-your-calendar-account)

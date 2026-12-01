@@ -8,8 +8,8 @@ image: /img/social/docs/events-recurring.png
 
 # Recurring events
 
-A daily habit, a Friday standup, the second Tuesday of every month: set the pattern
-once and KashCal fills in every occurrence.
+Set a pattern once, such as daily, every Friday, or the second Tuesday of every month,
+and KashCal fills in every occurrence.
 
 ## Set up a repeat
 
@@ -22,11 +22,8 @@ Pick one of the choices:
   354 days is **Custom**, 354, **Day**.
 
 To set **Repeat every**, tap − or + to change it by one, or tap the number and type a new
-one on the number keyboard. Tapping selects the number, so what you type replaces it. If
-you clear the field or type 0, it turns red with "Enter a number from 1 to 999", and the
-repeat keeps its last number. Leave the field or press the keyboard's Done key to bring
-that number back. An event synced with a larger number, such as every 1200 days, keeps
-it; − lowers it and + stays off.
+one. If you clear the field or type 0, it turns red with "Enter a number from 1 to 999",
+and the repeat keeps its last number.
 
 For **Weekly** (or a custom interval in weeks), pick the days under **On days**.
 
@@ -43,8 +40,8 @@ Under **Ends**, choose when the repeat stops:
 - **Never** repeats with no end.
 - **On date** stops after a date you pick.
 - **After** a number of **occurrences** stops after that many. Pick **After**, then tap
-  the number and type up to 999 on the number keyboard. If you leave it empty or at 0, it goes back to the
-  last number.
+  the number and type up to 999. If you leave it empty or at 0, it goes back to the last
+  number.
 
 You can also type a repeating event with [Smart event add](./smart-event-add.md), such
 as *"Standup every weekday at 9am"*.
@@ -58,9 +55,6 @@ KashCal asks which occurrences it applies to. The sheet is titled **Save changes
 - **This event**: only the occurrence you opened.
 - **This and all future**: this occurrence and every later one.
 - **All events**: the whole series. On **Delete** it's shown in red.
-
-So you can move this week's meeting and leave the rest alone, or change the time of
-every future meeting at once.
 
 A choice that doesn't apply stays on the sheet, greyed out:
 
@@ -77,8 +71,7 @@ A choice that doesn't apply stays on the sheet, greyed out:
 - If the repeat rule can't follow a new date, time, or time zone, **All events** and
   **This and all future** are greyed out. On the **Save changes to** sheet, "The repeat
   rule can't follow this change" shows under them. For example, a monthly event on the
-  30th can't move to the 31st once it repeats in a month with 30 days. Device calendars
-  don't get this check in the form.
+  30th can't move to the 31st once it repeats in a month with 30 days.
 - When you drag an occurrence to another day, outside device calendars, **All events** is
   also greyed out if the series has occurrences you changed or deleted, or dates added
   outside its repeat rule. **This and all future** is greyed out if any of those fall on
@@ -96,7 +89,6 @@ the occurrences you changed or deleted go with it:
 - A changed occurrence moves with the series. If you gave it its own time, it keeps that
   time.
 - A deleted occurrence stays deleted.
-- A series with an end date keeps its last occurrence, moved like the rest.
 
 **This and all future** moves the occurrences from the one you opened onward. Deleted
 occurrences in that part stay deleted. Changes you made to single occurrences in that part

@@ -8,8 +8,7 @@ image: /img/social/docs/help-report-a-bug.png
 
 # Before you file a bug
 
-Found something broken? Thanks for reporting it. A clear report gets fixed faster, so
-go through this checklist first.
+A clear report gets fixed faster. Go through this checklist first.
 
 ## Check these first
 
@@ -21,8 +20,6 @@ go through this checklist first.
 
 ## What to include
 
-The more of this you give, the better:
-
 1. What happened, and what you expected instead.
 2. Steps to reproduce: the exact sequence that causes it.
 3. How often it happens: every time, or only sometimes?
@@ -33,14 +30,13 @@ The more of this you give, the better:
 7. For a crash or a sync problem, a debug report from **Export debug report** in
    Settings, and which calendar service is involved (iCloud, Nextcloud, and so on). See
    [Capturing logs for a bug report](./troubleshooting.md#capturing-logs-for-a-bug-report).
-   Never include your password or full email address.
 8. Screenshots, if they help show the problem.
 
 :::warning[Protect your privacy]
 Never put passwords, app-specific passwords, or full account details in a public bug
 report. Describe the provider ("an iCloud account") instead of pasting credentials.
 A debug report includes event titles, calendar names, and contact names, so send it by
-email rather than posting it. The copied sync history includes your calendar names, so check
+email, not in a public post. The copied sync history includes your calendar names, so check
 it before you paste it.
 :::
 
@@ -49,6 +45,3 @@ it before you paste it.
 Open an issue on the
 [KashCal GitHub issue tracker](https://github.com/KashCal/KashCal/issues) and choose
 the Bug Report form.
-
-KashCal is open source, and the issue tracker is the one place where bugs are triaged
-and fixed.

@@ -10,12 +10,10 @@ import Screenshot from '@site/src/components/Screenshot';
 # Calendar feeds (ICS subscriptions)
 
 A calendar feed is a calendar someone else keeps up to date: public holidays, your team's
-fixtures, school terms, release dates. Feeds are free, read-only ICS links, not paid
+fixtures, school terms, release dates. Feeds are read-only ICS links, not paid
 subscriptions.
 
 ## Add a holiday calendar
-
-The holiday catalog saves you hunting for a URL:
 
 1. Open Settings → **Calendar feeds (ICS)**.
 2. Tap **Add holiday calendar**.
@@ -23,12 +21,11 @@ The holiday catalog saves you hunting for a URL:
 
 KashCal checks that the feed can be reached, then subscribes. The catalog has 86 feeds
 for 77 countries, and seven countries come in more than one language. Countries you
-already follow are marked **Added**. Each holiday calendar is a regular feed and follows
-the rules on this page.
+already follow are marked **Added**.
 
 :::note[Where these come from]
-The holiday calendars come from Mozilla Thunderbird's public holiday feeds, licensed
-under CC BY-SA 3.0. KashCal points at those feeds. It doesn't host the calendar data.
+The holiday calendars are Mozilla Thunderbird's public holiday feeds, licensed under
+CC BY-SA 3.0. KashCal fetches them from thunderbird.net and doesn't host them.
 :::
 
 ## Add any other feed
@@ -42,58 +39,52 @@ term dates:
 2. Tap **Add ICS Calendar**.
 3. Paste the feed's address into **Calendar URL**. It starts with `http://`, `https://`,
    `webcal://`, or `webcals://`.
-4. Tap **Fetch Calendar**. KashCal downloads the feed and shows how many events it
-   found, for example "Found: 42 events". If the feed can't be read, it shows the error
-   instead.
+4. Tap **Fetch Calendar**. KashCal shows how many events it found, for example "Found:
+   42 events", or the error if the feed can't be read.
 5. Check the name KashCal filled in from the feed. To change the color, tap **Color:**.
 6. Tap **Add**.
 
-**Add** stays disabled until the fetch succeeds. Every feed starts with a daily
-refresh. To change that, edit the feed after you add it (see [How often feeds refresh](#how-often-feeds-refresh)).
-
-If you already follow the same URL, KashCal doesn't add it again and shows "Already
-subscribed to this URL".
+**Add** stays disabled until the fetch succeeds. Every feed starts with a daily refresh;
+to change it, edit the feed after you add it (see [How often feeds refresh](#how-often-feeds-refresh)).
+If you already follow the URL, KashCal shows "Already subscribed to this URL".
 
 ### webcal:// links
 
 Google Calendar, Apple Calendar, and many holiday and sports sites have a Subscribe or
 Add to Calendar button that hands your phone a `webcal://` link. Tap one and open it
-with KashCal. The add sheet opens with the URL filled in. Tap
-**Fetch Calendar**, then **Add**. A `webcal://` address is the same feed as its
-`https://` version, so pasting either one gives the same events.
+with KashCal. The add sheet opens with the URL filled in. Tap **Fetch Calendar**, then
+**Add**.
 
 ### Feeds on your home network
 
-On Android 17 and newer, apps need your permission to reach devices on your local
-network. When a feed's URL points to an address on your own network, or the fetch fails
-to connect, the add sheet shows a **Local network access needed** banner. Tap **Allow access** to
-grant it, or **Not now** to hide the banner. The banner doesn't block the form. Without
-the permission, KashCal can't reach a feed at an address like `192.168.1.10`.
+On Android 17 and newer, KashCal needs your permission to reach a feed at an address on
+your own network, such as `192.168.1.10`. When a feed's URL points to one, or the fetch
+fails to connect, the add sheet shows a **Local network access needed** banner. Tap
+**Allow access** to grant it, or **Not now** to hide the banner.
 
 ## Add a feed from your account
 
 Your iCloud or CalDAV account can hold calendar feeds you subscribed to in another app.
-KashCal lists them so you can add the ones you want:
+To add them to KashCal:
 
 1. Open Settings → **Calendar feeds (ICS)**.
 2. Tap **Add from account**. The button shows when you have an iCloud or CalDAV account
    in KashCal.
 3. The sheet has a section for each of those accounts, with its name and a shortened
-   email such as `s***@example.com`, and asks each server for its feeds. Each feed
-   shows its color, its name, and the site that hosts it. A feed the server gave no name
-   shows the site instead.
+   email such as `s***@example.com`. Each feed shows its color, its name (or the site
+   when it has none), and the site that hosts it.
 4. Turn on a feed's switch to add it.
 
-The feed is added with the server's name and color, or a color KashCal picks when the
-server gave none. It starts with a daily refresh and follows the rules on this page.
-KashCal adds it even when the first download fails; the feed's row then shows the error.
+The feed gets the server's name and color (KashCal picks a color if the server gave
+none) and starts with a daily refresh. If its first
+download fails, it's still added, and its row shows the error.
 
 Turning a feed's switch off removes every feed with that address, however you added it,
-with its events. The sheet has no **Undo**.
+with its events. There is no **Undo**.
 
 A section shows **No calendar feeds found** when the server lists no feed with a web
-address KashCal can use. It shows **Couldn't load calendar feeds** when the request fails,
-for example when the server can't be reached, doesn't answer, or refuses the sign-in. Tap
+address KashCal can use, and **Couldn't load calendar feeds** when the request fails, for
+example when the server can't be reached, doesn't answer, or refuses the sign-in. Tap
 **Retry** to ask that server again. Feeds you add here keep working if you remove the
 account.
 
@@ -108,30 +99,28 @@ Each feed has its own refresh interval:
 - Weekly
 
 To change it, tap the feed's row, pick an interval under **Sync Interval:**, then tap
-**Save**.
-A holiday calendar rarely changes, so weekly is enough. A feed that changes during the
-day suits a shorter interval.
+**Save**. Weekly is enough for a holiday calendar; a feed that changes during the day
+suits a shorter interval.
 
-To refresh your feeds right away, pull down on a calendar view. That refreshes every feed
-that isn't paused, along with your accounts. The pull needs a network connection and a
-connected iCloud or CalDAV account. Without an account, it shows "No sync accounts
-configured" and refreshes nothing. The sync when you open KashCal doesn't refresh feeds.
+To refresh every feed that isn't paused, pull down on a calendar view. This needs a
+network connection and a connected iCloud or CalDAV account. Without an account, it shows
+"No sync accounts configured" and refreshes nothing. Opening KashCal doesn't refresh
+feeds.
 
 ## Feeds are read-only
 
 Events from a feed show up alongside your other calendars. You can't edit them in
-KashCal, because they belong to the source feed.
+KashCal.
 
 ## What a refresh changes
 
 Each refresh makes the feed's calendar match the feed.
 
-When KashCal can't save one or more of a feed's events, the refresh keeps the rest, and the
-feed's row says in red how many were left out, for example "3 events weren't saved, including “Team sync”."
-The note clears on the next refresh that saves every event or finds the feed unchanged.
+When KashCal can't save one or more of a feed's events, the feed's row says in red how many were
+left out, for example "3 events weren't saved, including “Team sync”."
 
 When a refresh fails, the events from the last good refresh stay, and the feed's row
-shows why in red, in the language KashCal uses. For example:
+shows why in red, in KashCal's language. For example:
 
 - "That URL doesn't look like a calendar feed."
 - "The server didn't send a valid feed."

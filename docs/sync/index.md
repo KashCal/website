@@ -11,9 +11,8 @@ import Screenshot from '@site/src/components/Screenshot';
 
 # Sync & Accounts
 
-KashCal connects to the calendar servers you already use and shows their calendars on
-one screen. It speaks CalDAV, the open standard behind iCloud, Nextcloud, Fastmail,
-and other calendar services.
+KashCal shows the calendars from the servers you already use on one screen. It connects to
+CalDAV, the open standard behind iCloud, Nextcloud, Fastmail, and other calendar services.
 
 ## Ways to bring in calendars
 
@@ -26,9 +25,9 @@ and other calendar services.
 
 ## Before you start
 
-- KashCal is offline-first. You can use it fully before you connect anything.
-- Your password is encrypted on your device and never sent to KashCal. There are no KashCal servers. See [Privacy & Security](../privacy/overview.md).
-- For a CalDAV account you enter a server address, username, and password. KashCal finds the calendars on the server itself. See [CalDAV setup](./providers/caldav.md).
+- You can use KashCal without connecting an account.
+- Your password is encrypted on your phone and never sent to KashCal. There are no KashCal servers. See [Privacy & Security](../privacy/overview.md).
+- For a CalDAV account you enter a server address, username, and password. See [CalDAV setup](./providers/caldav.md).
 
 ## Managing your accounts
 
@@ -51,7 +50,7 @@ sheet:
 - To update your password, tap **Change Password**. If KashCal can no longer read a CalDAV
   account's saved password, the sheet shows **Sign In Again** in its place. See
   [CalDAV setup](./providers/caldav.md#signing-in-again).
-- To remove the account, tap **Sign Out**. KashCal asks first, because signing out removes that account's synced calendars from this device. Your events on the server stay there, and events in your offline calendars stay on the device.
+- To remove the account, tap **Sign Out** and confirm. This removes the account's synced calendars from this device. Your events stay on the server, and your offline calendars stay on the device.
 
 After a failed sync, the sheet shows how many attempts failed and when the last
 successful sync was, or "Never synced".
@@ -61,8 +60,8 @@ Two more settings live outside the account sheet:
 - To choose where new events go, open Settings, and under **Event preferences** tap **Default calendar**.
 - To show or hide a calendar, turn it on or off in the navigation drawer, where calendars are grouped by account.
 
-How far back sync downloads events, and how often it runs, apply to all accounts
-together. Both are in **Settings**, under **Sync** (**Sync lookback** and **Sync frequency**). See [Settings](../features/settings.md#sync) and [How sync works](./how-sync-works.md).
+How far back sync goes and how often it runs apply to all accounts. Set them in
+**Settings**, under **Sync** (**Sync lookback** and **Sync frequency**). See [Settings](../features/settings.md#sync) and [How sync works](./how-sync-works.md).
 
 ## Quick links
 

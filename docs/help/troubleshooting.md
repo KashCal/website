@@ -13,13 +13,12 @@ Fixes for the common problems. If none of these solve yours, see
 
 ## Sync isn't working
 
-Start with a sync right away: pull down on a calendar view. Pull to refresh works when
-you're online and have an iCloud or CalDAV account connected.
+Pull down on a calendar view to sync right away. This works when you're online and
+have an iCloud or CalDAV account connected.
 
 Then check the basics:
 
-- Are you online? KashCal queues your changes while you're offline and sends them when
-  you reconnect.
+- Are you online? Changes you make offline are sent when you reconnect.
 - Is **Sync frequency** set to **Manual only** in Settings? If so, KashCal syncs only
   when you ask.
 
@@ -69,9 +68,9 @@ not yet synced.
   Battery. Samsung, Xiaomi, Oppo, and OnePlus phones cut off background work, which
   stops reminders from firing. [dontkillmyapp.com](https://dontkillmyapp.com) has steps
   for each brand.
-- Reminders are exact alarms and arrive on the minute. On Android 12 and 12L, check
-  that "Alarms & reminders" is on for KashCal in Android's app settings; with it off,
-  KashCal uses inexact alarms, which Android can deliver late while the phone is idle.
+- On Android 12 and 12L, check that "Alarms & reminders" is on for KashCal in Android's
+  app settings. With it off, KashCal
+  can't set exact alarms, and reminders can arrive late.
 
 See [Reminders](../events/reminders.md).
 
@@ -91,7 +90,7 @@ them, save your guests without notifying them. See
 - If the last refresh failed, the row shows the error in red.
 - Tap the refresh button on the feed's row to fetch it right away.
 - Open the feed URL in a browser to check that it still works.
-- Feed events are read-only. Changes have to come from the source.
+- Feed events are read-only. Change them at the source.
 
 See [Calendar feeds](../sync/ics-subscriptions.md).
 

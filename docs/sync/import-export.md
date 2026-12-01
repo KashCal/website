@@ -7,24 +7,23 @@ image: /img/social/docs/sync-import-export.png
 
 # Import & export
 
-KashCal reads and writes standard `.ics` calendar files. Use them to move events in or
-out, or to keep a copy of a calendar.
+KashCal reads and writes `.ics` calendar files, so you can move events in or out or keep
+a copy of a calendar.
 
 ## Import an .ics file
 
 1. Open **Settings**. Under **Backup & restore**, tap **Import events from file**, and
    pick an `.ics` file.
-2. KashCal shows a preview of the events it found, with titles, dates, and locations.
-3. Choose the calendar to import into. The list shows only calendars you can write to.
+2. Check the preview of the events KashCal found, with titles, dates, and locations.
+3. Choose a calendar to import into. Only calendars you can write to are listed.
 4. Tap **Import**. For a file with one event, the sheet is titled **Add Event** and the
    button is **Add**.
 
 When the import finishes, a message counts what happened, for example "3 added, 1
-updated". It also counts events cancelled, already up to date, skipped, or failed, when
-there are any.
+updated", plus any events cancelled, already up to date, skipped, or failed.
 
-Events in the file that have no reminder get your default alerts, the same as events
-you create in KashCal. Reminders set in the file are kept.
+Events with no reminder in the file get your default alerts. Reminders set in the file
+are kept.
 
 ### Open or share a file into KashCal
 
@@ -35,22 +34,18 @@ or share the file to KashCal from another app. The same import preview opens.
 
 The calendar list can also show writable calendars from other apps on your phone:
 
-- From Settings, it shows every writable device calendar once KashCal has calendar
-  permission.
-- From a file you open or share into KashCal, it shows only the device calendars you
-  turned on. See [Device calendars](./device-calendars.md).
+- From Settings, every writable device calendar, once KashCal has calendar permission.
+- From a file you open or share into KashCal, only the device calendars you turned on.
+  See [Device calendars](./device-calendars.md).
 
-A repeating event whose start the file gives in UTC keeps its UTC time in the device
-calendar, as it does in a KashCal calendar. Every occurrence falls at the same UTC time,
-so after a clock change it shows an hour earlier or later on your phone.
+A repeating event whose start the file gives in UTC keeps that UTC time, in a device
+calendar as in a KashCal calendar. After a clock change, it shows an hour earlier or
+later on your phone.
 
 ### When an import doesn't start
 
-KashCal shows an error instead of the preview when:
-
-- the file can't be read,
-- the file isn't a valid calendar file, or
-- the file has no events.
+KashCal shows an error instead of the preview when the file can't be read, isn't a valid
+calendar file, or has no events.
 
 If you have no calendar you can write to, the preview shows "No writable calendars
 available" and **Import** stays disabled.
@@ -60,17 +55,14 @@ available" and **Import** stays disabled.
 To export a whole calendar:
 
 1. Open **Settings**. Under **Backup & restore**, tap **Export calendars**.
-2. A sheet lists every calendar KashCal keeps on the phone: your iCloud and CalDAV
-   calendars, calendar feeds, birthdays and anniversaries, and offline calendars, in the
-   same groups and order as the navigation drawer. Hidden calendars are listed too. Each
-   row shows how many events the calendar holds.
-3. Tap a calendar. KashCal writes its events to an `.ics` file and opens Android's share
-   sheet, so you can save the file or send it.
+2. A sheet lists every calendar KashCal keeps on the phone, hidden ones included: your
+   iCloud and CalDAV calendars, calendar feeds, birthdays and anniversaries, and offline
+   calendars. Each row shows how many events the calendar holds.
+3. Tap a calendar. KashCal makes an `.ics` file and opens Android's share sheet, so you
+   can save or send it.
 
-The sheet stays open, so you can export one calendar after another. Swipe it
-down or press Back to close it. A calendar with no events is greyed out and shows "No
-events". While a file is being made, the other rows don't respond. If that takes more
-than a moment, the row shows "Preparing…" and the other rows dim. If the file can't be
+The sheet stays open, so you can export one calendar after another. Swipe it down or
+press Back to close it. A calendar with no events is greyed out. If the file can't be
 made, "Couldn't create the file." shows under the row, with **Try Again**.
 
 Device calendars aren't in the list. Export a device calendar from the app that owns it,
@@ -83,8 +75,8 @@ To save your offline calendars on a schedule, turn on
 [automatic calendar backup](../features/backup-restore.md#automatic-calendar-backup). It
 writes the same file **Export calendars** makes, into a folder you choose.
 
-To export one event, open it, tap the menu, and choose **Export as .ics**. This works
-for device calendar events too.
+To export one event, including a device calendar event, open it, tap the menu, and
+choose **Export as .ics**.
 
 ### What an exported file holds
 
@@ -93,6 +85,6 @@ reminders, and guests. Device calendar events export without guests.
 
 ## Import vs. subscribe
 
-Importing copies events once into a calendar you can edit. For a feed that keeps
-updating itself, such as holidays or sports, use a
+Importing copies events once into a calendar you can edit. For events that keep
+updating, such as holidays or sports, use a
 [calendar feed subscription](./ics-subscriptions.md).

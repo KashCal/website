@@ -11,8 +11,8 @@ import Screenshot from '@site/src/components/Screenshot';
 
 # Scheduling & invitations
 
-You can invite people to your events, and KashCal sends the invitations through
-your own calendar account. You can also reply to invitations other people send you.
+Invite people to your events, and reply to invitations other people send you.
+Invitations go out through your own calendar account.
 
 ## Inviting people
 
@@ -21,8 +21,7 @@ In the event form, tap **Add attendees**. In the search box you can:
 - Type a name to pick from your contacts. This needs Contacts permission. While KashCal can still ask for it, a banner reads **Suggest people from your contacts**, with **No thanks** and **Allow**.
 - Type an email address, then tap the Add row that shows it, or the keyboard's done key.
 
-Until the text in the box is a full email address, the box shows this, even while you
-type a contact's name:
+Until the box holds a full email address, it shows:
 
 > Enter a full email address
 
@@ -39,8 +38,8 @@ send guests an update. That happens when you:
 - add a guest
 - remove a guest (the removed guest gets a cancellation)
 
-If you change only the notes or the color, the label doesn't change. New events
-and device-calendar events never show **Save & notify**. Saving a new event with
+If you change only the notes or the color, the label doesn't change. New events and
+device-calendar events never show **Save & notify**, but saving a new event with
 guests still sends the invitations.
 
 ## Seeing who's coming
@@ -62,10 +61,10 @@ When someone invites you, the event asks **Going?** and you reply **Yes**,
 
 > Your reply applies to the whole series.
 
-If an occurrence was changed on its own, your reply on it applies to that occurrence only.
+On an occurrence that was changed on its own, your reply covers that occurrence only.
 
-You can reply on the event itself, or from [Invites](./invites.md), which lists
-every invitation still waiting for your reply.
+You can also reply from [Invites](./invites.md), which lists every invitation still
+waiting for your reply.
 
 ## When invitations aren't available
 
@@ -74,13 +73,13 @@ organizer. When the account has none, the guest row reads:
 
 > Inviting people isn't available on this account
 
-A device calendar with no sync account behind it keeps its data only on your
-phone. You can add guests there, but nobody is notified, and the form says so:
+On a device calendar with no sync account behind it, you can add guests, but nobody
+is notified, and the form says so:
 
 > This calendar can't send invitations. Guests are saved but won't be notified.
 
-See [Known limitations](../help/known-limitations.md) for more on which accounts
-support invitations.
+See [Known limitations](../help/known-limitations.md) for which accounts support
+invitations.
 
 ## Related
 

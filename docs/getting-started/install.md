@@ -8,16 +8,14 @@ image: /img/social/docs/getting-started-install.png
 
 # Install KashCal
 
-You can get KashCal from any of the places below. Pick the one you already use. They
-all install the same app.
+Get KashCal from any of the places below; pick the one you already use. They all install
+the same app.
 
 ## Google Play
 
 KashCal is on the
 [Google Play Store](https://play.google.com/store/apps/details?id=org.onekash.kashcal).
-Open Play, search for KashCal, and tap Install. Play then updates it like your other
-apps. It's the same free, open-source app as everywhere else, with no account, ads, or
-trackers.
+Open Play, search for KashCal, and tap Install.
 
 ## F-Droid
 
@@ -58,5 +56,4 @@ the source is on [GitHub](https://github.com/KashCal/KashCal).
 
 ## After installing
 
-KashCal opens with a local calendar you can use right away. It needs no account or
-sign-up. To bring in your other calendars, see [Sync & Accounts](../sync/index.md).
+KashCal opens with a local calendar you can use without an account or sign-up. To bring in your other calendars, see [Sync & Accounts](../sync/index.md).

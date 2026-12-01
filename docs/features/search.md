@@ -8,7 +8,7 @@ image: /img/social/docs/features-search.png
 
 # Search
 
-Search finds events by their words when you can't remember the date. Tap the search
+Search finds events by their words. Tap the search
 icon in the top bar, or long-press the KashCal app icon and choose **Search**.
 
 ## What it searches
@@ -25,16 +25,15 @@ included. Results appear as you type, once a word has two characters or you type
   "Team meeting" but not "Meeting with the team".
 
 Matched words are highlighted. When the title doesn't explain a result, it shows where
-the match is, after **Location:**, **Notes:**, or **Guest:**. A [meeting link](../events/event-form.md#meeting-links) in the location shows as the service's name. Each result also says how far
-away it is, such as "in 3 weeks" or "2 months ago".
+the match is, after **Location:**, **Notes:**, or **Guest:**. Each result also says how
+far away it is, such as "in 3 weeks" or "2 months ago".
 
 ## Search by tag
 
 Start a word with `#` to search by [tag](../events/tags.md): `#doctor` lists every event
 tagged Doctor. Add words to narrow it, as in `#doctor kids`. With two tags, an event needs
 both. Put a tag with spaces or punctuation other than `-` and `_` in quotes:
-`#"Team meeting"`. The whole tag name has to match, in any case. Each result shows up to
-three of its tags, the searched ones first, and a count of the rest.
+`#"Team meeting"`. The whole tag name has to match, in any case.
 
 You can also tap a tag in an event's quick view, or pick **Show events** for a tag in
 **Manage tags**.
@@ -62,8 +61,7 @@ between them. Tap **Upcoming** or **Past** to go back.
 
 Events in calendars you've hidden in the navigation drawer aren't listed, but search
 counts them, such as "3 more in hidden calendars". Tap **Show** to list them until you
-close search; it doesn't change which calendars are visible. Tap **Leave out** to hide
-them again.
+close search; your drawer stays as it is. Tap **Leave out** to hide them again.
 
 If nothing matches, you see "No events match", or "No events tagged" when you searched
 only for tags, followed by your search. When your

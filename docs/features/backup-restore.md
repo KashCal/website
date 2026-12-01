@@ -26,9 +26,8 @@ add your accounts again.
 <Screenshot src="/img/screenshots/automatic-backup.webp" alt="The Automatic calendar backup sheet: on, every 12 hours, 3 copies, and each offline calendar with its file name" align="right" caption="Each offline calendar gets its own file." />
 
 Automatic calendar backup copies your [offline calendars](../sync/offline-calendars.md)
-into a folder on your phone. It saves every offline calendar, the built-in **Local** one
-included, whether it's shown or hidden. Synced calendars, feeds, birthdays, and device
-calendars aren't saved. It's off until you choose a folder.
+into a folder on your phone, the built-in **Local** one included. Synced calendars,
+feeds, birthdays, and device calendars aren't saved. It's off until you choose a folder.
 
 ### Turn it on
 
@@ -39,8 +38,7 @@ calendars aren't saved. It's off until you choose a folder.
 3. Allow KashCal to use the folder.
 
 Backup turns on, and the first backup runs at once. If KashCal can't use the folder, or
-can't create files in it, the sheet says so and asks you to choose another one. You can set
-**Frequency** and **Copies to keep** before you choose a folder.
+can't create files in it, the sheet says so and asks you to choose another one.
 
 The picker also lists folders from cloud storage apps on your phone. If you pick one, that
 app stores the files, and its own sync uploads them.
@@ -57,11 +55,9 @@ from 1 hour to 30 days.
 **Done** is greyed out below 1 hour ("Choose at least 1 hour.") and above 30 days
 ("Choose 30 days or less."). Tap **Frequency** again to close the picker without a change.
 
-After the backup that runs when you turn it on, the next one waits a full interval. Backups
-run in the background about that often, as Android schedules it. Android holds back
-background work when the phone is idle or KashCal hasn't been opened for a while, so a
-backup can run late. To back up straight away, tap **Back up now**. It shows while backup
-is on.
+Backups run in the background about that often, as Android schedules it, and can run
+late when the phone is idle or you haven't opened KashCal for a while. To back up straight
+away, tap **Back up now**.
 
 ### Files and copies
 
@@ -77,19 +73,15 @@ a calendar has more copies than the count, the oldest are deleted.
 - Tap the plus button to keep more. The count changes at once.
 - Tap the minus button to keep fewer. If that would delete copies already in the folder,
   KashCal asks first in place, for example "Deletes 2 older copies. This can't be
-  undone." When it can't read the folder to count them, it asks the same way. Tap
-  **Delete** to go ahead, or **Cancel**.
+  undone." Tap **Delete** to go ahead, or **Cancel**.
 
 While backup is on, changing the count runs a backup at once, which deletes the copies
 beyond it.
 
-A calendar with no events is skipped, and its file in the folder stays as it was. The sheet
-shows "No events, nothing saved" next to its file name. When you rename or delete a
-calendar, its old files stay in the folder. A renamed calendar saves to a file with its
-new name.
+A calendar with no events is skipped, and its file in the folder stays as it was. The sheet shows "No events, nothing saved" next to
+its file name. When you rename or delete a calendar, its old files stay in the folder. A renamed calendar saves to a file with its new name.
 
-KashCal overwrites its files at each backup, so changes made to them in other apps don't
-last.
+Each backup overwrites KashCal's files, so changes made to them in other apps don't last.
 
 ### Restore a calendar from its file
 
@@ -100,8 +92,7 @@ treats events the calendar already holds.
 ### Turn it off or change the folder
 
 - Turn off the switch at the top of the sheet to stop backups. The files stay in the
-  folder, and KashCal remembers the folder, so turning the switch on again needs no picker
-  and runs a backup at once.
+  folder. Turn it on again to back up to the same folder at once.
 - Tap **Change** next to **Folder** to pick another folder. The first backup there runs at
   once. The files in the old folder stay.
 
@@ -125,25 +116,20 @@ For either folder problem, the Settings row reads "Can't reach the backup folder
 Scheduled backups also post a **Calendar backup failed** notification. A backup you start
 from the sheet shows its problem only in the sheet. When a scheduled backup finds KashCal
 lost access to the folder, or the folder doesn't take files, it notifies you at once. For
-other problems KashCal waits until two backups in a row have failed, so a cloud folder
-that's offline once doesn't notify you. You get one notification per problem. Tap it to
-open the backup sheet. A backup that succeeds removes it, and so does turning backup off.
+other problems, it notifies you after two failed backups in a row. Tap the notification
+to open the backup sheet.
 
 The notifications use their own channel, **Automatic calendar backup**. KashCal doesn't ask
 for notification permission here. While backup is on and KashCal's notifications or that
 channel are off, the sheet says it can't notify you. Tap **Open settings** to turn them on,
-or **Not now** to hide the note. It stays hidden for that reason until KashCal sees
-notifications on again when you open the sheet.
+or **Not now** to hide the note.
 
 ### Not carried to another phone
 
-The folder access KashCal holds belongs to this phone. Android backup, phone-to-phone
-transfer, and a settings backup all leave out the automatic backup settings. On a new phone,
-automatic backup starts off until you choose a folder.
+Android backup, phone-to-phone transfer, and a settings backup all leave out the automatic
+backup settings. On a new phone, choose a folder again.
 
 ## Settings backup
-
-A settings backup holds settings, not events.
 
 ### What's in a settings backup
 
@@ -166,21 +152,19 @@ time. It holds:
 
 ### What's not in a settings backup
 
-- Account passwords. Your iCloud and CalDAV credentials are encrypted for this phone
-  and never go in the file. On a new phone you sign in again. See
-  [Privacy & Security](../privacy/overview.md).
+- Account passwords. They never go in the file. On a new phone you sign in to your iCloud and CalDAV accounts
+  again. See [Privacy & Security](../privacy/overview.md).
 - Feed passwords. A feed's username comes back. On a new phone you enter its password again.
-- Which device calendars you picked. Those IDs belong to one phone.
+- Which device calendars you picked.
 - Which calendars you muted, one by one, in **Calendar notifications**.
-- Your default calendar. It points to a calendar on this phone, so you pick it
-  again after a restore.
-- The **App lock** setting. Each phone has its own lock.
-- Events. They live on your accounts, or in your offline calendars.
+- Your default calendar. Pick it again after a restore.
+- The **App lock** setting.
+- Events.
 - Your offline calendars themselves, with their names and colors. To move them and their
   events, [export each calendar to .ics](../sync/import-export.md#export-to-ics), or use
   the files [automatic calendar backup](#automatic-calendar-backup) saves.
 - Your automatic calendar backup settings.
-- Internal state, such as last-sync times, zoom levels, and which tips you've seen.
+- Last-sync times, zoom levels, and which tips you've seen.
 
 ### Back up your settings
 
@@ -210,8 +194,7 @@ your device calendars again.
 KashCal refuses a file it can't read and shows **Restore failed** with the reason, such
 as a backup made by a newer version of KashCal.
 
-After restoring on a new phone, add your calendar accounts again. Your events come
-back with the first sync.
+After restoring on a new phone, add your calendar accounts again.
 
 ## Related
 

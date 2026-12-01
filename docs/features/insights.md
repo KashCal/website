@@ -10,9 +10,8 @@ import Screenshot from '@site/src/components/Screenshot';
 
 # Insights
 
-Insights shows how much time your events take and where it goes. KashCal works it all
-out on your phone and sends nothing anywhere; see KashCal's
-[privacy approach](../privacy/overview.md). Open **Insights** from the navigation drawer.
+Insights shows how much time your events take and where it goes. KashCal works it out
+on your phone and sends nothing anywhere. Open **Insights** from the navigation drawer.
 
 ## Pick a period
 
@@ -32,17 +31,14 @@ The top of the screen shows:
 - How many all-day events it has. All-day events don't count toward the hours.
 - On **Week**, the change from last week, such as "+2h 30m", when there is one.
 - A bar split by calendar, with each calendar's hours below it.
-- A chart of hours per day. Each day's bar is split into your calendars' colors, in the
-  same order as the bar above: from the left on **Week** and **Last week**, from the
-  bottom on **Month**.
+- A chart of hours per day, each day's bar split by calendar color.
 
-Only calendars you've made visible in the drawer count, device calendars included. A
-period with no events shows "No events scheduled this week".
+Only calendars visible in the drawer count, device calendars included. A period with no
+events shows "No events scheduled this week".
 
 ## The cards
 
-Below the summary, KashCal shows up to 5 cards, the most notable first. The cards it
-can pick from:
+Below the summary, KashCal shows up to 5 cards, the most notable first, from this list:
 
 - Busiest day and lightest day, among the days that have events.
 - Longest free block: your longest gap of 30 minutes or more between 8 AM and 8 PM.

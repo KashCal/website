@@ -35,14 +35,13 @@ All-day events have no start time, so their chips fire at 9 AM:
 Tap an alert to change it. Tap the ✕ on its row to remove it. **Add Alert**
 disappears once an event has five.
 
-The alerts row sums up the alerts in days, hours, and minutes, such as 15m, 1h 30m, or
-5d 1h 10m, and a whole number of weeks as 1w. Each alert's own row spells it out, such
-as "1 hour 30 min before".
+The alerts row sums up each alert, such as 15m, 1h 30m, or 1w. Each alert's own row
+spells it out, such as "1 hour 30 min before".
 
 ## Alerts on invitations
 
-On an event you were invited to, you can't change the details, but you can set your
-own alerts. They stay on this phone and aren't sent to the organizer or your server.
+On an event you were invited to, you can set your own alerts. They stay on this phone
+and aren't sent to the organizer or your server.
 
 ## When a reminder fires
 
@@ -59,8 +58,7 @@ time. Tap it to open the event. It has these actions:
 You can't change the 15-minute snooze. If you turn on notification snoozing in
 Android's notification settings, Android adds its own snooze with other lengths.
 
-A reminder that has already fired doesn't come back after the phone restarts. To be
-reminded more than once, add more alerts to the event.
+To be reminded more than once, add more alerts to the event.
 
 ## Default reminders
 
@@ -68,8 +66,8 @@ Each event you create starts with a default alert. **Timed event alert** sets it
 with a start time (15 minutes before, unless you change it). **All-day event alert**
 sets it for all-day events (9 AM the day before, unless you change it). Both are in
 Settings under **Event preferences**; see
-[Settings](../features/settings.md#event-preferences). Each setting holds one alert. You can
-change or remove the alert on any single event, or add more.
+[Settings](../features/settings.md#event-preferences). You can change or remove the alert
+on any single event, or add more.
 
 ## Notification permission
 
@@ -96,19 +94,16 @@ Smart event add doesn't ask.
 
 If KashCal has never asked for notification permission and reminders are due in the
 next 7 days, a banner shows at the top of the calendar: **Reminders are off**, with how
-many events have them, for example "3 events this week have reminders." It counts events
-in calendars that aren't muted, and device calendars' events unless the
-**Device calendars** switch in **Calendar notifications** is off. It shows on Android 13
-and later, in the calendar views, not in Insights or search results.
+many events have them, for example "3 events this week have reminders." It shows on
+Android 13 and later, in the calendar views.
 
 - Tap **Turn on** to see Android's prompt. If you allow it, KashCal shows "Reminders on".
   If you don't allow it and Android won't ask again, KashCal opens Android's notification
   settings for KashCal.
 - Tap the ✕ to close the banner.
 
-The banner shows each time you open KashCal until you tap either button or answer
-Android's prompt anywhere in KashCal. Then it doesn't come back. Once KashCal has had
-the permission, the banner doesn't show, even if you turn notifications off later.
+Once you tap either button or answer Android's prompt anywhere in KashCal, the banner
+doesn't come back.
 
 On Android 12 and 12L, if "Alarms & reminders" is off for KashCal in Android's app
 settings, reminders can arrive a few minutes late.
@@ -127,16 +122,14 @@ every calendar KashCal shows, each with a switch:
 - the device calendars you turned on, under **Device calendars**, grouped by account,
 - KashCal's own calendars, under **Offline**, last.
 
-All switches start on. A calendar you turn off is muted: it still shows on your calendar
-and keeps syncing, but it sends no reminders, no invitation notifications, and no change
-notifications. Changes to a muted iCloud or CalDAV calendar still appear in
-[Recent changes](../sync/how-sync-works.md#recent-changes). In the
+All switches start on. A calendar you turn off still shows on your calendar, but it
+sends no reminders, invitation notifications, or change notifications. In the
 [navigation drawer](../calendar/navigation.md#the-navigation-drawer), a muted calendar has a
 bell-off icon after its name.
 
 The Settings row shows **All calendars**, or how many calendars are muted, for example
-"2 muted". Turn a calendar back on and its reminders that are still ahead come back. A
-reminder whose time passed while the calendar was muted doesn't arrive late.
+"2 muted". Turn a calendar back on and its upcoming reminders come back. Reminders whose
+time passed while it was muted don't arrive.
 
 Hiding a calendar in the drawer doesn't stop its reminders. In the sheet, a hidden
 calendar's row says **Hidden**.
@@ -154,8 +147,8 @@ their events. Turning **Show device calendars** off in Settings stops these remi
 
 In **Calendar notifications**, the **Device calendars** heading has its own switch. It
 shows once you've turned on at least one device calendar, and it's on by default. Turn it
-off to silence all device calendars, including ones you turn on later. Their rows grey out
-and keep their own switches, so turning it back on restores them.
+off to silence all device calendars, including ones you turn on later. Their own switches
+keep their setting for when you turn it back on.
 
 ## Related
 

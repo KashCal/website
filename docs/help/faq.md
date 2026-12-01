@@ -11,27 +11,26 @@ import FaqSchema from '@site/src/components/FaqSchema';
 # Frequently asked questions
 
 <FaqSchema items={[
-  {question: "Is KashCal free? Is there a catch?", answer: "Yes, it's free and open source under the Apache-2.0 license. There's no paid tier, no ads, and no account to create. If you want to chip in, a donation helps keep the releases coming. It's never required, and nothing in the app is locked behind it."},
+  {question: "Is KashCal free? Is there a catch?", answer: "Yes, it's free and open source under the Apache-2.0 license. There's no paid tier, no ads, and no account to create. A donation is optional, and nothing in the app is locked behind it."},
   {question: "Do I need to create a KashCal account?", answer: "No. KashCal has no accounts and no servers of its own. You connect your own calendar accounts, such as iCloud or Nextcloud. Or you use offline calendars without connecting anything."},
   {question: "Does KashCal track me or sell my data?", answer: "No. KashCal has no analytics, no telemetry, and no advertising. KashCal itself sends your events only to the calendar servers you connect. Android's own backup can include KashCal's database. For everything that leaves the phone, see Privacy & Security."},
   {question: "Which calendar services does it work with?", answer: "iCloud and CalDAV servers: Nextcloud, Fastmail, Radicale, Baikal, Zoho, mailbox.org, Stalwart, SOGo, and others. See Supported servers."},
-  {question: "Does it work with Google Calendar or Outlook?", answer: "Yes, through your phone. KashCal connects directly to iCloud and CalDAV servers. Google removed third-party CalDAV access, and Outlook and Microsoft 365 don't expose CalDAV at all. So both come in as device calendars: Let the Google or Outlook app sync your calendars to the phone. In KashCal, open Settings, then tap Device calendars. Turn on Show device calendars and allow calendar access. Turn on the calendars you want. Device calendars are off until you do this. See Device calendars."},
-  {question: "Is KashCal on the Google Play Store?", answer: "Yes. You can get KashCal on Google Play, and it's also on F-Droid, IzzyOnDroid, Obtainium, and GitHub Releases. It's the same free, open-source, no-account app on every channel, with no ads or trackers added anywhere."},
+  {question: "Does it work with Google Calendar or Outlook?", answer: "Yes, through your phone. Google's CalDAV works only through a Google Cloud project, and Outlook and Microsoft 365 have no CalDAV access, so both come in as device calendars (see why): Let the Google or Outlook app sync your calendars to the phone. In KashCal, open Settings, then tap Device calendars. Turn on Show device calendars and allow calendar access. Turn on the calendars you want. Device calendars are off until you do this. See Device calendars."},
+  {question: "Is KashCal on the Google Play Store?", answer: "Yes. You can get KashCal on Google Play, and it's also on F-Droid, IzzyOnDroid, Obtainium, and GitHub Releases."},
   {question: "Does KashCal support CardDAV, tasks, or attachments?", answer: "CardDAV (contacts): yes, both ways, in beta. Contact sync syncs the contacts on your iCloud or CardDAV account with your phone's address book: names, numbers, emails, and photos. Edits and deletions on the phone go back to the account. For calendars, KashCal handles events only: no tasks, journals, or attachments."},
   {question: "Why won't my iCloud password work?", answer: "iCloud requires an app-specific password, not your normal Apple password. See the iCloud setup guide."},
   {question: "Can I add more than one iCloud account?", answer: "Yes. Add your first Apple ID with Add iCloud. Add each other Apple ID with Add CalDAV, using the server address caldav.icloud.com and an app-specific password for that Apple ID. KashCal syncs its calendars, and its contacts once you turn on contact sync. See More than one iCloud account."},
-  {question: "Can I use KashCal offline?", answer: "Yes, it's offline-first. You can view and edit events with no connection. Your changes sync when the phone is back online. See How sync works."},
-  {question: "Why isn't my background sync more frequent than 15 minutes?", answer: "Android doesn't run periodic background work more often than every 15 minutes, so that's the shortest automatic interval. Pull down to refresh to sync right away."},
-  {question: "What Android version do I need?", answer: "Android 12 or newer. KashCal targets Android 17. If you self-host, reaching a CalDAV server on your own network needs the local network permission on Android 17."},
-  {question: "How do I move to a new phone?", answer: "Back up your settings and restore them on the new phone. Add your calendar accounts again. The backup doesn't hold accounts or passwords, by design. Your events come back with sync. Export each offline calendar. On the new phone, create the same offline calendars and import each file into its calendar. If you use device calendars, select them again."},
+  {question: "Can I use KashCal offline?", answer: "Yes. You can view and edit events with no connection. Your changes sync when the phone is back online. See How sync works."},
+  {question: "Why isn't my background sync more frequent than 15 minutes?", answer: "Android doesn't run background work more often than every 15 minutes. Pull down on a calendar view to sync right away."},
+  {question: "What Android version do I need?", answer: "Android 12 or newer. If you self-host, reaching a CalDAV server on your own network needs the local network permission on Android 17."},
+  {question: "How do I move to a new phone?", answer: "Back up your settings and restore them on the new phone. Add your calendar accounts again. The backup doesn't hold accounts or passwords. Your events come back with sync. Export each offline calendar. On the new phone, create the same offline calendars and import each file into its calendar. If you use device calendars, select them again."},
 ]} />
 
 ## Is KashCal free? Is there a catch?
 
 Yes, it's free and open source under the Apache-2.0 license. There's no paid tier, no
-ads, and no account to create. If you want to chip in, a [donation](/donate) helps
-keep the releases coming. It's never required, and nothing in the app is locked behind
-it.
+ads, and no account to create. A [donation](/donate) is optional, and nothing in the
+app is locked behind it.
 
 ## Do I need to create a KashCal account?
 
@@ -53,10 +52,9 @@ Stalwart, SOGo, and others. See [Supported servers](../sync/supported-servers.md
 
 ## Does it work with Google Calendar or Outlook?
 
-Yes, through your phone. KashCal connects directly to iCloud and CalDAV servers.
-Google removed third-party CalDAV access, and Outlook and Microsoft 365 don't expose
-CalDAV at all. So both come in as
-device calendars:
+Yes, through your phone. Google's CalDAV works only through a Google Cloud project, and
+Outlook and Microsoft 365 have no CalDAV access, so both come in as device calendars (see
+[why](./known-limitations.md#google-and-outlook-connect-through-your-phone-not-directly)):
 
 1. Let the Google or Outlook app sync your calendars to the phone.
 2. In KashCal, open **Settings**, then tap **Device calendars**.
@@ -91,18 +89,16 @@ and ideas in [GitHub Discussions](https://github.com/orgs/KashCal/discussions).
 Yes. You can [get KashCal on Google
 Play](https://play.google.com/store/apps/details?id=org.onekash.kashcal), and it's
 also on [F-Droid, IzzyOnDroid, Obtainium, and GitHub
-Releases](../getting-started/install.md). It's the same free, open-source, no-account
-app on every channel, with no ads or trackers added anywhere.
+Releases](../getting-started/install.md).
 
 ## Why do builds from different sources have different signatures?
 
-Each channel signs with a different key. F-Droid signs its builds with its own key,
-Google Play re-signs with a Google-managed key (Play App Signing), and GitHub Releases
-use the upstream key (the cert SHA-256 is published in the
-[README](https://github.com/KashCal/KashCal#readme)). Android won't install a build
-over one signed with another key. To switch sources, uninstall first, and uninstalling
-clears everything stored only on the phone. Back up your settings and export each
-offline calendar as .ics before you switch. To verify the GitHub APK, use
+F-Droid and Google Play sign their builds with their own keys. GitHub Releases use
+KashCal's own key, whose cert SHA-256 is in the
+[README](https://github.com/KashCal/KashCal#readme). Android won't install a build over
+one signed with another key, so to switch sources you uninstall first, which clears
+what's stored only on the phone. Back up your settings and export each offline calendar
+as .ics before you switch. To verify the GitHub APK, use
 [AppVerifier](https://github.com/soupslurpr/AppVerifier) or Obtainium with the cert
 SHA-256 from the README.
 
@@ -134,8 +130,8 @@ sync. See [More than one iCloud account](../sync/providers/icloud.md#more-than-o
 
 ## Can I use KashCal offline?
 
-Yes, it's offline-first. You can view and edit events with no connection. Your
-changes sync when the phone is back online. See [How sync works](../sync/how-sync-works.md).
+Yes. You can view and edit events with no connection. Your changes sync when the
+phone is back online. See [How sync works](../sync/how-sync-works.md).
 
 ## Where are my events stored?
 
@@ -145,26 +141,24 @@ backup includes that database too. See [Privacy & Security](../privacy/overview.
 
 ## Why isn't my background sync more frequent than 15 minutes?
 
-Android doesn't run periodic background work more often than every 15 minutes, so
-that's the shortest automatic interval. Pull down to refresh to sync right away.
+Android doesn't run background work more often than every 15 minutes. Pull down on a
+calendar view to sync right away.
 
 ## What Android version do I need?
 
-Android 12 or newer. KashCal targets Android 17. If you self-host, reaching a CalDAV
-server on your own network needs the
+Android 12 or newer. If you self-host, reaching a CalDAV server on your own network
+needs the
 [local network permission](../sync/providers/caldav.md#servers-on-your-home-network)
 on Android 17.
 
 ## How do I get reminders to work?
 
-Allow KashCal to send notifications. When you save an event with a reminder from the
-event form and the permission isn't granted, KashCal asks for it. KashCal doesn't ask
-for an alarm permission: Android grants exact alarms to it at install. See
-[Reminders](../events/reminders.md).
+Allow KashCal to send notifications. KashCal asks when you save an event with a
+reminder from the event form. See [Reminders](../events/reminders.md).
 
-Syncing a calendar doesn't ask. If you've only synced and haven't saved an event with a
-reminder yet, KashCal hasn't asked, and reminders on your synced events stay silent. To
-allow notifications, open the [account hub](../calendar/navigation.md#the-account-hub),
+If you've only synced calendars and haven't saved an event with a reminder yet, KashCal
+hasn't asked, and reminders on your synced events stay silent. To allow notifications,
+open the [account hub](../calendar/navigation.md#the-account-hub),
 then **App permissions**.
 
 ## Can I send meeting invitations?
@@ -178,8 +172,8 @@ mailbox.org among them, save your guests without notifying them. See
 
 1. [Back up your settings](../features/backup-restore.md) and restore them on the new
    phone.
-2. Add your calendar accounts again. The backup doesn't hold accounts or passwords, by
-   design. Your events come back with sync.
+2. Add your calendar accounts again. The backup doesn't hold accounts or passwords.
+   Your events come back with sync.
 3. [Export each offline calendar](../sync/import-export.md#export-to-ics). On the new
    phone, create the same offline calendars and import each file into its calendar.
 4. If you use device calendars, select them again.

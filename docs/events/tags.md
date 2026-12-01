@@ -10,13 +10,13 @@ import Screenshot from '@site/src/components/Screenshot';
 
 # Tags
 
-Calendars group your events by where they're stored. Tags label them by what they
-are: `#focus`, `#dentist`, `#standup`, `#travel`. A tag shows as a small colored chip
-on the event, so you can pick out one kind of event across your week.
+Tags label events by what they are: `#focus`, `#dentist`, `#standup`, `#travel`. A tag
+shows as a small colored chip on the event, so you can pick out one kind of event across
+your week.
 
 ## Adding tags
 
-You can add a tag three ways:
+Add a tag in one of three places:
 
 - In the [event form](./event-form.md): tap **New tag** (or the + after your
   tags), then type a name or pick one from the list. The list shows your 20 most
@@ -51,9 +51,8 @@ to see every tag you've used. Each tag has these actions:
 
 - **Change color:** pick the chip color.
 - **Rename:** change the tag's name on every event in KashCal's own calendars that
-  carries it. On iCloud and CalDAV accounts, KashCal uploads the changed events so
-  your other devices get the new name. Renaming a tag to a name that already exists
-  merges the two into one tag.
+  carries it. On iCloud and CalDAV accounts, the new name syncs to your other devices.
+  Renaming a tag to a name that already exists merges the two.
 - **Delete:** removes the tag from this list only, and its custom color goes with it.
   Your events keep the tag. An **Undo** button appears for a moment after you delete.
 - **Show events:** opens search with every event that carries the tag.
@@ -70,9 +69,8 @@ On a calendar synced by a CalDAV sync app, the tags reach your server. Other dev
 calendars, such as Google calendars, keep the tags on this phone only, and some don't
 keep them at all.
 
-A tag on a device-calendar event joins **Manage tags** only when you add it in KashCal
-and save the event. Tags that arrive from another app or your server show on their
-events but aren't listed.
+**Manage tags** lists a device-calendar tag only after you add it in KashCal and save the
+event. Tags added in another app or on your server show on their events but aren't listed.
 
 If the account offers CalDAV, connect it [directly](../sync/providers/caldav.md). Then
 the tags on its synced events are listed in **Manage tags**, and you can rename and

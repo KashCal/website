@@ -14,14 +14,13 @@ import Screenshot from '@site/src/components/Screenshot';
 
 <Screenshot src="/img/screenshots/icloud-sign-in.webp" alt="KashCal iCloud sign-in screen" align="right" caption="Sign in with your Apple ID and an app-specific password." />
 
-iCloud doesn't accept your normal Apple ID password in third-party apps. You need an
-app-specific password, which Apple creates for you. If the Apple ID or password is
-wrong, sign-in fails with this message:
+iCloud doesn't accept your Apple ID password in other apps. You need an app-specific
+password, which Apple creates for you. You can revoke it without changing your Apple ID
+password.
+
+If the Apple ID or password is wrong, sign-in fails with this message:
 
 > Invalid Apple ID or app-specific password. Please check your credentials.
-
-An app-specific password lets you sign in without sharing your main Apple ID
-password. You can revoke it at any time without changing your main password.
 
 ## Create an app-specific password
 
@@ -42,12 +41,11 @@ The sign-in screen has steps for this too, under **What's an app-specific passwo
 3. Paste the app-specific password into **App-Specific Password**.
 4. Tap **Sign In**.
 
-KashCal finds all your calendars, including calendars others share with you, and
-starts the first sync. A calendar shared with you as view-only is read-only in
-KashCal.
+KashCal adds all your calendars, including calendars others share with you, and starts
+the first sync. A calendar shared with you as view-only is read-only in KashCal.
 
-You can connect one iCloud account this way. Once it's connected, **Add iCloud** no
-longer shows. To add another Apple ID, see
+You can connect one iCloud account this way; after that, **Add iCloud** is hidden. To
+add another Apple ID, see
 [More than one iCloud account](#more-than-one-icloud-account).
 
 ## More than one iCloud account
@@ -64,10 +62,9 @@ Add each further Apple ID as a CalDAV account:
    `anna@icloud.com@iCloud`. Keep it or change it; no two accounts can share a name.
 6. Tap **Connect**.
 
-KashCal finds the Apple ID's calendars and adds all of them. To sync its contacts too,
-turn on the account's **Contacts** switch (see [Contact sync](../contacts.md)); they
-come from iCloud's contacts server. Add each Apple ID once, either with **Add iCloud**
-or with **Add CalDAV**.
+KashCal adds all the Apple ID's calendars. To sync its contacts too, turn on the
+account's **Contacts** switch (see [Contact sync](../contacts.md)). Add each Apple ID
+once, either with **Add iCloud** or with **Add CalDAV**.
 
 ## Managing or removing the account
 
@@ -81,11 +78,10 @@ account's synced calendars from this device. Your events stay in iCloud.
 
 ### Signing in again
 
-If KashCal can no longer read the saved password, for example after Android lost the key
-that encrypts it, **Calendar accounts** no longer lists the iCloud account and shows
-**Add iCloud** instead. Tap it. Your Apple ID is filled in. Enter an app-specific password
-and tap **Sign In**. With the same Apple ID, KashCal reconnects the same account, with its
-calendars and events, and turns its **Calendar** switch on.
+If KashCal can no longer read the saved password, **Calendar accounts** no longer lists
+the iCloud account and shows **Add iCloud** instead. Tap it. Your Apple ID is filled in.
+Enter an app-specific password and tap **Sign In**. With the same Apple ID, the account
+comes back with its calendars and events, and its **Calendar** switch on.
 
 ## Trouble signing in?
 

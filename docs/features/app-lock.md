@@ -22,9 +22,8 @@ Android's lock prompt appears right away. If you close the prompt, tap the butto
 the lock screen to bring it back.
 
 You confirm with your fingerprint, your face, or your screen lock (PIN, pattern, or
-password). KashCal accepts only biometrics that Android rates as strong. If your
-phone's face recognition isn't rated strong, the prompt offers your fingerprint or
-screen lock instead.
+password). If Android doesn't rate your phone's face recognition as strong, the prompt
+offers your fingerprint or screen lock instead.
 
 While KashCal is locked, its preview in the Recents screen is hidden.
 
@@ -33,9 +32,8 @@ While KashCal is locked, its preview in the Recents screen is hidden.
 - Every time KashCal starts fresh.
 - When you come back after KashCal has been in the background for 30 seconds or more.
 
-A quick switch to another app and back, or rotating the phone, doesn't lock it again.
-Neither does a trip to KashCal's **Settings** or to an Android settings page that
-KashCal opens for you.
+A quick switch to another app and back doesn't lock it, and neither does opening
+KashCal's **Settings**.
 
 ## Turn it on
 
@@ -67,16 +65,15 @@ Turn off **App lock** in the account hub. Android asks you to confirm it's you f
 so someone holding your phone while KashCal is open can't switch it off. If you
 cancel, the lock stays on.
 
-If you remove every fingerprint, face, and screen lock from your phone, KashCal stops
-asking and opens without a prompt, so you're never locked out.
+If you remove every fingerprint, face, and screen lock from your phone, KashCal opens
+without a prompt.
 
 ## Good to know
 
-- App lock controls who can open KashCal on your phone. Your account passwords are
-  stored encrypted whether App lock is on or off. See
+- Your account passwords are stored encrypted whether App lock is on or off. See
   [Privacy & Security](../privacy/overview.md).
-- The App lock setting isn't included in [settings backups](./backup-restore.md). Each
-  phone has its own lock, so you turn it on per phone.
+- The App lock setting isn't included in [settings backups](./backup-restore.md). Turn
+  it on again on each phone.
 
 ## Related
 

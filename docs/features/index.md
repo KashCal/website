@@ -22,7 +22,7 @@ Every KashCal feature, with a link to its page.
 - **[Smart event add](../events/smart-event-add.md)**: type an event in plain language.
 - **[The event form](../events/event-form.md)**: every detail of an event on one screen, including its own time zone.
 - **[Recurring events](../events/recurring.md)**: repeating events and editing scopes.
-- **[Reminders](../events/reminders.md)**: alerts that still go off after you restart your phone.
+- **[Reminders](../events/reminders.md)**: alerts for your events.
 - **[Event colors](../events/colors.md)**: color-code your schedule.
 - **[Tags](../events/tags.md)**: label events by what they are, and manage tag colors and names in one place.
 - **[Scheduling & invitations](../events/attendees.md)**: invite people, send meeting invitations, and RSVP.

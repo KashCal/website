@@ -7,29 +7,27 @@ image: /img/social/docs/sync-contacts.png
 
 # Contact sync
 
-If your calendar account also keeps your contacts, KashCal can sync them with your
-phone's address book, in both directions.
+If your calendar account also keeps your contacts, KashCal syncs them both ways with
+your phone's address book.
 
-This works with accounts that serve contacts over CardDAV, the contacts
-counterpart to CalDAV. iCloud offers it, and so do CalDAV servers such as Nextcloud.
+It works with accounts that serve contacts over CardDAV, such as iCloud and Nextcloud.
 
 ## Turning it on
 
 1. Open **Settings**, tap **Calendar accounts**, then tap the account.
 2. In the sync section, below the **Calendar** switch, find the **Contacts** row ("Sync this
    account's contacts") with its **Beta** badge. It shows on every iCloud and CalDAV
-   account, whether or not the server offers CardDAV.
-3. Switch it on. The first time, Android asks for permission to read and write your
-   contacts. Contact sync needs both. If you don't grant both, the switch stays off.
-4. KashCal starts the first sync right away and shows "Syncing contacts for
-   _account_" in the account sheet.
+   account, even when the server doesn't offer CardDAV.
+3. Turn it on. The first time, Android asks for permission to read and write your
+   contacts. If you don't grant both, the switch stays off.
+4. The first sync starts, and the account sheet shows "Syncing contacts for _account_".
 
-The contacts go into your phone's own address book. They show up in your Contacts
-app, in the dialer, and in other apps that read contacts, not only inside KashCal.
+The contacts show up in your Contacts app, in the dialer, and in other apps that read
+contacts.
 
 ## What comes across
 
-Contact sync carries these parts of a contact:
+Contact sync carries:
 
 - Names, including phonetic spellings, nicknames, prefixes, and suffixes
 - Phone numbers and email addresses, each with its label (home, work, mobile, or a
@@ -44,11 +42,10 @@ Contact sync carries these parts of a contact:
 
 ## Two-way sync (beta)
 
-Contact sync runs both ways and is marked **Beta** in the app. On your phone, edit a
-synced contact, delete one, or change its photo, and KashCal sends the change to your
-server at the next sync. Changes made on the server, or in another app signed in to
-the same account, come down to your phone at the next sync. When
-a contact changes on the server before your edit goes up, the server's copy replaces
+When you edit, delete, or change the photo of a synced contact on your phone, KashCal
+sends the change to your server at the next sync. Changes made on the server, or in
+another app signed in to the same account, reach your phone at the next sync. If a
+contact changes on the server before your edit goes up, the server's copy replaces
 your edit.
 
 If an edit lands wrong on the server, [report it](../help/report-a-bug.md).
@@ -63,23 +60,22 @@ If an edit lands wrong on the server, [report it](../help/report-a-bug.md).
 
 ## If the permission is turned off
 
-If you turn off KashCal's Contacts permission in Android settings while contact sync
-is on, contacts stop syncing. After the next contact sync, or when you tap **Sync Now**,
-the account sheet shows "Contacts permission is off. Grant access to keep contacts
-syncing." with a **Grant access** button. Tap it to grant the permission again.
+If you turn off KashCal's Contacts permission in Android settings, contacts stop
+syncing. After the next contact sync, or when you tap **Sync Now**, the account sheet
+shows "Contacts permission is off. Grant access to keep contacts syncing." Tap
+**Grant access** to grant it again.
 
 ## Turning it off
 
-Switch the **Contacts** row off and KashCal removes that account's contacts from your
-phone. The account sheet tells you what happened:
+Turn the **Contacts** row off and KashCal removes that account's contacts from your
+phone. The account sheet shows one of:
 
-- Removed: "Device contacts for _account_ removed"
-- Kept because another login shares them: if another login for the same address
-  still syncs those contacts, KashCal leaves them in place: "Contact sync off for
-  _account_. Contacts stay because another login still syncs them."
-- Permission missing: if the Contacts permission is off, KashCal can't confirm the
-  removal: "Contact sync off for _account_, but some device contacts may remain. Check
-  the Contacts permission."
+- "Device contacts for _account_ removed"
+- "Contact sync off for _account_. Contacts stay because another login still syncs
+  them." Another login for the same address still syncs those contacts.
+- "Contact sync off for _account_, but some device contacts may remain. Check the
+  Contacts permission." The Contacts permission is off, so KashCal can't confirm the
+  removal.
 
 ## Related
 

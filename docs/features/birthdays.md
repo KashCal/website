@@ -10,7 +10,7 @@ import Screenshot from '@site/src/components/Screenshot';
 
 # Contact birthdays & anniversaries
 
-KashCal can show the birthdays and anniversaries saved in your phone contacts on your
+KashCal shows the birthdays and anniversaries saved in your phone contacts on your
 calendar, each with a reminder.
 
 ## Turn it on
@@ -29,10 +29,6 @@ Both switches are off by default.
 3. If KashCal doesn't have Contacts permission yet, Android asks for it. Allow it, and
    the switch turns on.
 
-KashCal reads the dates from your device contacts:
-
-> Reads from your device contacts. Requires Contacts permission.
-
 If you turn off Contacts permission later, the screen shows
 **Contacts permission required**.
 
@@ -43,8 +39,6 @@ If you turn off Contacts permission later, the screen shows
   **Contact Anniversaries**, under **Contacts** in the navigation drawer.
 - Titles read like "Sam's Birthday". When the contact's date includes a year from 1900
   to 2100, the title adds the age or the number of years, as in "Sam's 30th Birthday".
-  A date saved under another year, such as the placeholder 1604 that some apps store for
-  a date with no year, shows every year without an age.
 - Once a switch is on, the screen shows how many events it found.
 
 ## Color and reminders
@@ -54,8 +48,6 @@ After you turn on a switch, two more rows appear under it:
 - **Calendar Color**: the color of that calendar. Tap **Change** to pick another.
 - **Default Reminder**: when you get reminded. It starts at 9 AM on the day. Tap
   **Change** to pick another time.
-
-Birthdays and anniversaries each have their own color and reminder.
 
 :::note
 These calendars come from your contacts and are read-only in KashCal. To change a

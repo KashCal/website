@@ -11,13 +11,9 @@ image: /img/social/docs/getting-started-what-is-kashcal.png
 
 Your days are scattered across a handful of calendars. Family plans on iCloud, work on
 a CalDAV server, holidays from a link you subscribed to once, birthdays in your
-contacts. KashCal puts them on one screen and stays out of your way.
+contacts. KashCal, a free, open-source calendar for Android, puts them on one screen.
 
-It's a free, open-source calendar for Android: fast to open, easy on the eyes, and
-serious about the small stuff.
-
-And it's private by default. There's no account to create, no analytics, no
-tracking, and no KashCal server. KashCal syncs your events only with the calendar
+There's no account to create, no analytics, no tracking, and no KashCal server. KashCal syncs your events only with the calendar
 accounts *you* connect. See [Privacy & Security](../privacy/overview.md) for
 everything that leaves your phone.
 
@@ -27,7 +23,7 @@ everything that leaves your phone.
 - Sync with the services you already use: iCloud, Nextcloud, Fastmail, Radicale, Baikal, Zoho, mailbox.org, Stalwart, SOGo, and any standard CalDAV server.
 - [Show your phone's other calendars](../sync/device-calendars.md), like Google or Outlook, once you turn on Device calendars.
 - Add events by typing. With Smart event add on, "Coffee with Kash tomorrow 3pm" becomes an event.
-- Get reminded. Reminders survive a phone restart, and you can snooze or dismiss them.
+- Get reminders you can snooze or dismiss.
 - Subscribe to calendar feeds: holidays, sports schedules, and school terms from ICS links.
 - Show birthdays and anniversaries from contacts as yearly all-day events.
 - [Sync contacts with your account both ways](../sync/contacts.md), including photos, from iCloud and other CardDAV servers (beta).
