@@ -86,14 +86,6 @@ for example after you sync an account, a **Reminders are off** banner shows abov
 calendar. Tap **Turn on** to ask for it. See
 [The "Reminders are off" banner](../events/reminders.md#the-reminders-are-off-banner).
 
-## What's new after an update
-
-After an update that comes with release notes, KashCal shows a sheet with a page for
-each note. Swipe, or tap **Next** and **Back**, to move between pages; on the last page
-**Next** becomes **Done**. A page about a feature can show **Find it in** with where to
-find it. Tap **Skip**, swipe the sheet down, or tap outside it to close it early. It stays
-closed until the next release with notes.
-
 ## Next steps
 
 - [Calendar views and gestures](../calendar/views.md)
