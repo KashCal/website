@@ -151,7 +151,7 @@ const config: Config = {
         blog: {
           showReadingTime: true,
           blogTitle: 'KashCal Blog',
-          blogDescription: 'Release notes, deep-dives, and roadmap for KashCal.',
+          blogDescription: 'Release notes, deep dives, and the roadmap for KashCal, the private, open-source Android calendar with no ads or tracking.',
           // Show every post in the sidebar (default caps at 5).
           blogSidebarCount: 'ALL',
           blogSidebarTitle: 'All posts',
@@ -283,7 +283,7 @@ const config: Config = {
         {to: '/blog', label: 'Blog', position: 'left'},
         {to: '/community', label: 'Community', position: 'left'},
         {to: '/work-with-us', label: 'Work with us', position: 'right'},
-        {to: '/donate', label: 'Donate', position: 'right'},
+        {to: '/donate', label: 'Support our work', position: 'right'},
       ],
     },
     footer: {
@@ -298,7 +298,7 @@ const config: Config = {
             {label: 'Blog', to: '/blog'},
             {label: 'Community', to: '/community'},
             {label: 'Privacy', to: '/docs/privacy/overview'},
-            {label: 'Donate', to: '/donate'},
+            {label: 'Support our work', to: '/donate'},
             {label: 'Work with us', to: '/work-with-us'},
             {label: 'Get KashCal', to: '/docs/getting-started/install'},
             {label: 'Source', href: 'https://github.com/KashCal/KashCal'},

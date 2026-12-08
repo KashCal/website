@@ -1,24 +1,24 @@
 features:
   label: Features
   permalink: /features
-  description: A closer look at what KashCal can do
+  description: "A closer look at what KashCal can do, the private Android calendar that keeps all your calendars in one app."
 
 announcements:
   label: Announcements
   permalink: /announcements
-  description: News and release announcements for KashCal
+  description: "News and release announcements for KashCal, the private, open-source calendar app for Android."
 
 releases:
   label: Releases
   permalink: /releases
-  description: KashCal release notes
+  description: "KashCal release notes: what changed in each version of the private, open-source Android calendar."
 
 behind-the-scenes:
   label: Behind the scenes
   permalink: /behind-the-scenes
-  description: How KashCal is built
+  description: "How KashCal is built: the design, testing, and engineering behind a private, open-source Android calendar."
 
 privacy:
   label: Privacy
   permalink: /privacy
-  description: Privacy and security in KashCal
+  description: "Posts on privacy and security in KashCal, the private, open-source calendar app for Android."

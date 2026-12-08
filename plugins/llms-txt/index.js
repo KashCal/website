@@ -13,12 +13,15 @@ const matter = require('gray-matter');
 
 const SITE_URL = 'https://kashcal.onekash.org';
 
-// The other OneKash Labs apps, closing both files so an assistant can find the sibling sites.
+// Everything else OneKash Labs makes, closing both files so an assistant can find the sibling sites.
 const OTHER_APPS = [
   ['KashPass', 'https://kashpass.onekash.org', 'your KeePass vault on Android, with no internet permission.'],
   ['KashCake', 'https://kashcake.onekash.org', 'birthday and anniversary reminders from your contacts on Android.'],
+  ['Kashmos', 'https://kashmos.com', 'Kash settles small decisions by reading the real night sky; free sky data under CC BY.'],
+  ['Kash Sightings', 'https://kash.onekash.org', 'every Kash drawing, numbered, dated, and placed in the sky of its day.'],
   ['iCloud Calendar MCP', 'https://mcp.onekash.org', 'connect AI to your iCloud Calendar.'],
-  ['OneKash Labs', 'https://onekash.org', 'the lab behind these apps.'],
+  ['devloop', 'https://devloop.onekash.org', 'a test-driven development loop for Claude Code and Codex.'],
+  ['OneKash Labs', 'https://onekash.org', 'the lab behind these projects.'],
 ];
 const DOCS_ROUTE = '/docs';
 
@@ -257,7 +260,7 @@ module.exports = function llmsTxtPlugin(context) {
         }
         indexLines.push('');
       }
-      indexLines.push('## Other OneKash Labs apps', '');
+      indexLines.push('## Other OneKash Labs projects', '');
       for (const [name, url, line] of OTHER_APPS) indexLines.push(`- [${name}](${url}): ${line}`);
       fs.writeFileSync(path.join(outDir, 'llms.txt'), indexLines.join('\n').trim() + '\n');
 
@@ -292,7 +295,7 @@ module.exports = function llmsTxtPlugin(context) {
       for (const p of posts) {
         fullParts.push(`# ${p.title}`, '', `Source: ${p.url}`, `Published: ${p.date}`, '', stripMdx(p.content), '', '---', '');
       }
-      fullParts.push('# Other OneKash Labs apps', '');
+      fullParts.push('# Other OneKash Labs projects', '');
       for (const [name, url, line] of OTHER_APPS) fullParts.push(`- ${name} (${url}): ${line}`);
       fs.writeFileSync(path.join(outDir, 'llms-full.txt'), fullParts.join('\n').trim() + '\n');
     },

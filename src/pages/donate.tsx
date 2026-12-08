@@ -55,7 +55,7 @@ const WAYS = [
 export default function Donate(): ReactNode {
   return (
     <Layout
-      title="Donate"
+      title="Support our work"
       description="KashCal is a free, open-source, private calendar for Android with no ads. Donations through GitHub Sponsors or Ko-fi keep it that way.">
       <PageMetadata image="/img/social/pages/donate.png" />
       <main className={styles.wrap}>
