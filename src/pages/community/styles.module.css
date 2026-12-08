@@ -57,3 +57,16 @@
   color: var(--ifm-color-primary);
   font-weight: 700;
 }
+
+/* On a phone the three columns fit the screen; long handles break rather than run off it. */
+@media (max-width: 600px) {
+  .providerTable th,
+  .providerTable td {
+    padding: 0.6rem 0.4rem;
+  }
+
+  .providerTable td {
+    font-size: 0.9rem;
+    overflow-wrap: anywhere;
+  }
+}
