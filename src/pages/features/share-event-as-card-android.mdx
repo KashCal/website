@@ -1,0 +1,60 @@
+---
+title: "Share an event as a card on Android"
+description: "Share a calendar event on Android as an image card for any chat, with a calendar file attached so anyone can add it in one tap, no app needed."
+image: /img/social/share-event-as-card-android.png
+---
+
+import Cards from '@site/src/components/Cards';
+import ShareCardMock from '@site/src/components/ShareCardMock';
+
+# Share an event the way you'd want to
+
+<ShareCardMock />
+
+A few taps send a designed card and a tap-to-add file together.
+
+Pick Standard for everyday plans and Celebration for birthdays, weddings, and parties. KashCal picks Celebration when the title has a word like birthday, party, or wedding, or an emoji like 🎂. You can switch before you send.
+
+## What the recipient gets
+
+The card arrives as a regular image, so any messenger shows it. It shows the event's title, date, time, and location, with a small "Made with KashCal" line. A calendar file (.ics) goes with it. Tapping the file opens the recipient's calendar app, such as iPhone Calendar, Google Calendar, or Outlook, ready to add the event. They don't need KashCal or an account.
+
+## Privacy
+
+The file holds only the occurrence you tapped, not the whole series. It leaves out the guest list and organizer, so your guests' addresses don't go with it. It keeps the notes, link, tags, and reminders.
+
+> You're not sending a meeting invite. The recipient gets their own copy and decides what goes on their calendar.
+
+## Designed details
+
+<Cards items={[
+  {title: 'Two styles', body: <>Standard for everyday plans. Celebration for the kind you tell people about.</>},
+  {title: 'Multi-day events', body: <>The dates sit in one range chip ("MAY 31 – JUN 03"), with the days of the week in the card's body.</>},
+  {title: 'Overnight events', body: <>Saturday 10 PM to Sunday 2 AM shows as one Saturday-night card.</>},
+  {title: 'All sources', body: <>Works for events from any calendar: iCloud, Nextcloud and other CalDAV servers, KashCal's offline calendars, device calendars such as Google, an ICS feed, or a contact's birthday.</>},
+]} />
+
+## How to share
+
+1. Tap an event in a calendar view, such as Day, Week, or Agenda, to open its quick view.
+2. Tap the share icon at the top right of the quick view.
+3. Keep the style KashCal picked, or pick **Standard** or **Celebration**.
+4. Tap **Send**, then choose the app to share with.
+
+## Frequently asked questions
+
+### What does Share as card send?
+
+A PNG image of the card and an iCalendar (.ics) file for one occurrence, sent together in one share. The recipient sees the card in their messenger and taps the file to add the event to their own calendar.
+
+### Does the recipient need KashCal?
+
+No. The card is a regular image, so any chat app shows it. The .ics is a standard iCalendar file that Apple Calendar, Google Calendar, Outlook, and other calendar apps open.
+
+### Are my attendees or organizer email visible to the recipient?
+
+No. The .ics holds one occurrence and carries no guest list or organizer.
+
+### Can I share events from my Google or iCloud calendar this way?
+
+Yes. Share as card works for any event KashCal shows: iCloud, Nextcloud and other CalDAV servers, KashCal's offline calendars, device calendars such as Google (once you turn them on in Settings), an ICS subscription, or a contact's birthday.

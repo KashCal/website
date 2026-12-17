@@ -1,0 +1,79 @@
+---
+title: "Android calendar insights: where your time goes"
+description: See where your time goes. KashCal looks at the past as well as the future. Time insights worked out on your phone, free, no work account, no subscription.
+image: /img/social/calendar-insights-android.png
+---
+
+import Screenshot from '@site/src/components/Screenshot';
+import Cards from '@site/src/components/Cards';
+import FaqSchema from '@site/src/components/FaqSchema';
+
+<FaqSchema items={[
+  {question: "What does KashCal show me about my time?", answer: "Your busiest and lightest days, how many events run back-to-back, how many meeting-free days you have, how much of your weekend is booked, how many days start before 8 AM or run past 7 PM, and whether one calendar takes most of your time. It also finds your longest free block, and for the days ahead, previews tomorrow and your heaviest day to come."},
+  {question: "Is my calendar data sent anywhere?", answer: "No. Insights is computed on your phone and sends nothing anywhere. See privacy for what the rest of the app sends."},
+  {question: "Do I need a work account?", answer: "No. KashCal Insights works with any calendar you have switched on in the app: iCloud, Nextcloud, your KashCal offline calendars, an ICS feed, or your personal Google account through device calendars. There is no paid tier and no Workspace requirement."},
+  {question: "Can I see insights for only my personal calendar, or only work?", answer: "Yes. Insights counts only the calendars you have made visible in the navigation drawer. Turn off your work calendar and Insights shows your personal time. Turn off personal and you get the work view. Leave everything on for the full picture."},
+]} />
+
+# See where your time goes
+
+Most calendars show you the future. KashCal also shows you the past.
+
+You already know your Tuesdays are bad. KashCal shows how bad, which days give you a break, and where your longest stretch of open time is. No tracker. Nothing to log. Your calendar is already the log.
+
+<Screenshot src="/img/screenshots/insights-week.webp" alt="KashCal Insights weekly breakdown" align="right" caption="A week of your time, worked out on the phone." />
+
+## Aim it at whatever you want
+
+Insights counts only the calendars you have switched on in the navigation drawer. Turn off your work calendar and you get a window on your personal time. Turn off personal and you see the work view. Leave everything on for the whole picture.
+
+## What you'll see
+
+At the top: your total hours of timed events, how many all-day events there are, a bar split by calendar, and a chart of hours per day. On **Week**, it also shows the change from last week, such as "+2h 30m".
+
+Below that, KashCal picks up to 5 cards, the most notable first:
+
+<Cards items={[
+  {title: 'Weekend load', body: <>How much of your Saturday and Sunday is spoken for, or that it's clear.</>},
+  {title: 'Early and late', body: <>How many days start before 8 AM, or how many run past 7 PM, whichever is more.</>},
+  {title: 'Calendar mix', body: <>When one calendar takes more than 60% of your scheduled time, which one and how much.</>},
+  {title: 'Busiest and lightest day', body: <>Of the days with timed events, which takes the biggest bite out of your schedule and which takes the smallest.</>},
+  {title: 'Back-to-back', body: <>How many events start less than 5 minutes after the last one ends.</>},
+  {title: 'Meeting-free days', body: <>Days with no timed events.</>},
+  {title: 'Longest free block', body: <>Your longest gap of 30 minutes or more between 8 AM and 8 PM, with the day and the hours it covers.</>},
+  {title: 'Looking ahead', body: <>While the period still has days to come: how much is on tomorrow and when it starts, your heaviest day still ahead, and the longest free block from today on.</>},
+]} />
+
+:::tip[Pick a period]
+
+Tap **Week**, **Last week**, or **Month** at the top. Month covers the whole calendar month.
+
+:::
+
+The [Insights guide](/docs/features/insights) has the full rules for each card.
+
+## Nothing leaves your phone
+
+Insights is worked out on your phone, offline. There's no KashCal server and no account to create.
+
+## Every calendar you have switched on
+
+iCloud, Nextcloud, Fastmail, your KashCal offline calendars, an ICS feed of your kid's school year. Your personal Google and Outlook calendars count too, once you turn on [device calendars](/docs/sync/device-calendars).
+
+## Frequently asked questions
+
+### What does KashCal show me about my time?
+
+Your busiest and lightest days, how many events run back-to-back, how many meeting-free days you have, how much of your weekend is booked, how many days start before 8 AM or run past 7 PM, and whether one calendar takes most of your time. It also finds your longest free block, and for the days ahead, previews tomorrow and your heaviest day to come.
+
+### Is my calendar data sent anywhere?
+
+No. Insights is computed on your phone and sends nothing anywhere. See [privacy](/docs/privacy/overview) for what the rest of the app sends.
+
+### Do I need a work account?
+
+No. KashCal Insights works with any calendar you have switched on in the app: iCloud, Nextcloud, your KashCal offline calendars, an ICS feed, or your personal Google account through device calendars. There is no paid tier and no Workspace requirement.
+
+### Can I see insights for only my personal calendar, or only work?
+
+Yes. Insights counts only the calendars you have made visible in the navigation drawer. Turn off your work calendar and Insights shows your personal time. Turn off personal and you get the work view. Leave everything on for the full picture.

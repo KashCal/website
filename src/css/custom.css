@@ -1,0 +1,968 @@
+/* The site's fonts, served from the site itself instead of Google Fonts, so a
+   visit makes no request to a third party and the first paint doesn't wait on
+   another host. Their family names carry a "Variable" suffix. */
+@import '@fontsource-variable/bricolage-grotesque/opsz.css';
+@import '@fontsource-variable/figtree';
+@import '@fontsource-variable/jetbrains-mono';
+
+/**
+ * KashCal site theme.
+ *
+ * Teal is the one fixed brand color (it matches the app and logo). Everything
+ * else is chosen to escape the cream/terracotta default: the body is a cool
+ * near-white, section banding is a faint teal mist, and the single accent is
+ * marigold, the color of "today" on a calendar day. The calendar grid is the
+ * recurring visual motif. Type pairs Bricolage Grotesque (display) with
+ * Figtree (body) and JetBrains Mono (labels, times, the Quick Add voice).
+ */
+
+/* Fallback fonts sized to match Figtree and Bricolage Grotesque, so the page doesn't jump when the
+   web fonts arrive: regular and bold faces of Arial, Roboto (Android) and Noto Sans (Linux). */
+@font-face { font-family: 'Figtree Arial'; src: local('Arial'), local('ArialMT'); font-weight: 100 599; size-adjust: 100.72%; ascent-override: 94.32%; descent-override: 24.82%; line-gap-override: 0%; }
+@font-face { font-family: 'Figtree Arial'; src: local('Arial Bold'), local('Arial-BoldMT'); font-weight: 600 900; size-adjust: 96.46%; ascent-override: 98.49%; descent-override: 25.92%; line-gap-override: 0%; }
+@font-face { font-family: 'Figtree Roboto'; src: local('Roboto'), local('Roboto-Regular'); font-weight: 100 599; size-adjust: 100.94%; ascent-override: 94.12%; descent-override: 24.77%; line-gap-override: 0%; }
+@font-face { font-family: 'Figtree Roboto'; src: local('Roboto Bold'), local('Roboto-Bold'); font-weight: 600 900; size-adjust: 102.40%; ascent-override: 92.77%; descent-override: 24.41%; line-gap-override: 0%; }
+@font-face { font-family: 'Figtree Noto'; src: local('Noto Sans'), local('NotoSans-Regular'); font-weight: 100 599; size-adjust: 94.73%; ascent-override: 100.29%; descent-override: 26.39%; line-gap-override: 0%; }
+@font-face { font-family: 'Figtree Noto'; src: local('Noto Sans Bold'), local('NotoSans-Bold'); font-weight: 600 900; size-adjust: 91.87%; ascent-override: 103.41%; descent-override: 27.21%; line-gap-override: 0%; }
+@font-face { font-family: 'Bricolage Arial'; src: local('Arial'), local('ArialMT'); font-weight: 100 599; size-adjust: 104.10%; ascent-override: 89.34%; descent-override: 25.94%; line-gap-override: 0%; }
+@font-face { font-family: 'Bricolage Arial'; src: local('Arial Bold'), local('Arial-BoldMT'); font-weight: 600 900; size-adjust: 99.50%; ascent-override: 93.47%; descent-override: 27.14%; line-gap-override: 0%; }
+@font-face { font-family: 'Bricolage Roboto'; src: local('Roboto'), local('Roboto-Regular'); font-weight: 100 599; size-adjust: 104.30%; ascent-override: 89.17%; descent-override: 25.89%; line-gap-override: 0%; }
+@font-face { font-family: 'Bricolage Roboto'; src: local('Roboto Bold'), local('Roboto-Bold'); font-weight: 600 900; size-adjust: 105.70%; ascent-override: 87.98%; descent-override: 25.54%; line-gap-override: 0%; }
+@font-face { font-family: 'Bricolage Noto'; src: local('Noto Sans'), local('NotoSans-Regular'); font-weight: 100 599; size-adjust: 97.90%; ascent-override: 94.99%; descent-override: 27.58%; line-gap-override: 0%; }
+@font-face { font-family: 'Bricolage Noto'; src: local('Noto Sans Bold'), local('NotoSans-Bold'); font-weight: 600 900; size-adjust: 94.80%; ascent-override: 98.10%; descent-override: 28.48%; line-gap-override: 0%; }
+
+:root {
+  /* Brand teal */
+  --ifm-color-primary: #0e6e62;
+  --ifm-color-primary-dark: #0c6358;
+  --ifm-color-primary-darker: #0b5d53;
+  --ifm-color-primary-darkest: #094c44;
+  --ifm-color-primary-light: #107a6c;
+  --ifm-color-primary-lighter: #118071;
+  --ifm-color-primary-lightest: #159a88;
+
+  /* Tokens */
+  --kc-teal: #0e6e62;
+  --kc-teal-deep: #093a34;
+  --kc-teal-ink: #06231f;
+  --kc-accent: #f4b740;
+  /* Darker marigold for small text on light backgrounds (AA: ~4.6:1 on white). */
+  --kc-accent-deep: #936410;
+  --kc-mist: #eef4f2;
+  --kc-paper: #fbfcfb;
+  --kc-ink: #14201e;
+  --kc-line: rgba(20, 32, 30, 0.1);
+
+  --ifm-background-color: var(--kc-paper);
+  --ifm-background-surface-color: #ffffff;
+  --ifm-font-color-base: #16221f;
+
+  --ifm-font-family-base: 'Figtree Variable', 'Figtree', 'Figtree Arial', 'Figtree Roboto', 'Figtree Noto', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --ifm-heading-font-family: 'Bricolage Grotesque Variable', 'Bricolage Grotesque', 'Bricolage Arial', 'Bricolage Roboto', 'Bricolage Noto', 'Figtree Variable', system-ui, sans-serif;
+  --ifm-font-family-monospace: 'JetBrains Mono Variable', 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --ifm-heading-font-weight: 700;
+  --ifm-h1-font-size: 2.4rem;
+  --ifm-code-font-size: 92%;
+
+  --ifm-navbar-background-color: rgba(251, 252, 251, 1);
+  --ifm-navbar-shadow: inset 0 -1px 0 var(--kc-line);
+  --docusaurus-highlighted-code-line-bg: rgba(14, 110, 98, 0.1);
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #45c2ad;
+  --ifm-color-primary-dark: #34b8a1;
+  --ifm-color-primary-darker: #31ae99;
+  --ifm-color-primary-darkest: #28907e;
+  --ifm-color-primary-light: #5cc9b7;
+  --ifm-color-primary-lighter: #68cdbc;
+  --ifm-color-primary-lightest: #8bdacd;
+
+  --kc-mist: #15201e;
+  --kc-paper: #101615;
+  --kc-ink: #eef3f1;
+  --kc-line: rgba(255, 255, 255, 0.1);
+
+  --ifm-background-color: #0d1413;
+  --ifm-background-surface-color: #151d1b;
+  --ifm-font-color-base: #e6ece9;
+  --ifm-navbar-background-color: rgba(13, 20, 19, 1);
+  --docusaurus-highlighted-code-line-bg: rgba(69, 194, 173, 0.14);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3 {
+  letter-spacing: -0.02em;
+  line-height: 1.08;
+}
+
+.navbar__title {
+  font-family: var(--ifm-heading-font-family);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  font-size: 1.25rem;
+}
+
+/* ----------------------------------------------------------------------- */
+/* Shared landing primitives                                               */
+/* ----------------------------------------------------------------------- */
+
+.kc-eyebrow {
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--kc-accent-deep);
+  margin: 0 0 1rem;
+}
+
+[data-theme='dark'] .kc-eyebrow {
+  color: var(--kc-accent);
+}
+
+.kc-section {
+  padding: 5.5rem 0;
+}
+
+/* Quietly separate adjacent paper sections with a hairline instead of a
+   color block, so the page reads calm: teal hero, calm body, teal close.
+   The teal privacy band brings its own contrast, so skip the rule there. */
+.kc-section + .kc-section:not(.kc-privacy) {
+  border-top: 1px solid var(--kc-line);
+}
+
+.kc-section--mist {
+  background: var(--kc-mist);
+  border-top: 1px solid var(--kc-line);
+  border-bottom: 1px solid var(--kc-line);
+}
+
+.kc-section__head {
+  max-width: 40rem;
+  margin: 0 0 3rem;
+}
+
+.kc-section__head h1,
+.kc-section__head h2 {
+  font-size: clamp(1.9rem, 4vw, 2.75rem);
+  margin: 0 0 0.75rem;
+}
+
+.kc-section__head p {
+  font-size: 1.15rem;
+  color: var(--ifm-color-emphasis-700);
+  margin: 0;
+}
+
+/* ----------------------------------------------------------------------- */
+/* Hero                                                                    */
+/* ----------------------------------------------------------------------- */
+
+.kc-hero {
+  position: relative;
+  overflow: hidden;
+  background: var(--kc-teal-deep);
+  color: #eef3f1;
+  padding: clamp(4rem, 9vw, 7rem) 0 clamp(4rem, 8vw, 6rem);
+}
+
+/* The calendar grid is the signature motif, ghosted into the hero. */
+.kc-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 64px 64px;
+  mask-image: radial-gradient(ellipse 80% 70% at 70% 30%, #000 30%, transparent 80%);
+  pointer-events: none;
+}
+
+.kc-hero__inner {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.kc-hero__title {
+  font-size: clamp(2.6rem, 6vw, 4.2rem);
+  line-height: 0.98;
+  margin: 0.5rem 0 1.25rem;
+  color: #fbfcfb;
+}
+
+.kc-hero__title em {
+  font-style: normal;
+  color: var(--kc-accent);
+}
+
+
+.kc-hero__titleLink {
+  text-decoration: none;
+  border-bottom: 3px solid transparent;
+  transition: border-color 0.15s ease;
+}
+
+.kc-hero__titleLink:hover {
+  text-decoration: none;
+  border-bottom-color: var(--kc-accent);
+}
+
+.kc-hero__titleLink em {
+  color: var(--kc-accent);
+}
+
+.kc-hero__lead {
+  font-size: 1.2rem;
+  line-height: 1.55;
+  color: rgba(238, 243, 241, 0.82);
+  max-width: 32rem;
+  margin: 0 0 2rem;
+}
+
+.kc-hero .kc-eyebrow {
+  color: var(--kc-accent);
+}
+
+.kc-hero__cta {
+  display: flex;
+  gap: 0.85rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.kc-hero__note {
+  margin-top: 1.5rem;
+  font-size: 0.95rem;
+  color: rgba(238, 243, 241, 0.78);
+}
+
+/* Buttons */
+.kc-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 0.8rem 1.4rem;
+  border-radius: 10px;
+  border: 1.5px solid transparent;
+  transition: transform 0.12s ease, background 0.15s ease, border-color 0.15s ease;
+  text-decoration: none;
+}
+
+.kc-btn:hover {
+  text-decoration: none;
+  transform: translateY(-2px);
+}
+
+.kc-btn--accent {
+  background: var(--kc-accent);
+  color: var(--kc-teal-ink);
+}
+
+.kc-btn--accent:hover {
+  background: #f7c863;
+  color: var(--kc-teal-ink);
+}
+
+.kc-btn--ghost {
+  border-color: rgba(238, 243, 241, 0.4);
+  color: #eef3f1;
+}
+
+.kc-btn--ghost:hover {
+  border-color: #eef3f1;
+  color: #fbfcfb;
+}
+
+.kc-btn--solid {
+  background: var(--ifm-color-primary);
+  color: #fff;
+}
+
+.kc-btn--solid:hover {
+  background: var(--ifm-color-primary-dark);
+  color: #fff;
+}
+
+/* Official store badges. Both source assets share a 646x250 canvas with their
+   own built-in clear space, so a single fixed height matches them exactly. */
+.kc-store-badge {
+  display: inline-flex;
+  align-items: center;
+  transition: transform 0.12s ease;
+}
+
+.kc-store-badge:hover {
+  transform: translateY(-2px);
+}
+
+.kc-store-badge img {
+  height: 56px;
+  width: auto;
+  display: block;
+}
+
+/* ----------------------------------------------------------------------- */
+/* Hero art: the Quick Add dialog beside the Planner phone                 */
+/* ----------------------------------------------------------------------- */
+
+/* The home hero: the art column takes the width its dialog and phone need, and
+   the title is sized so its second line fits beside it at the default font
+   size. It can still wrap, so a larger font in the browser wraps the line
+   instead of cutting it off. */
+.kc-hero__inner--art {
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+
+.kc-hero__inner--art .kc-hero__title {
+  font-size: clamp(2.6rem, 3.9vw, 4.2rem);
+}
+
+.kc-hero__art {
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  gap: 1.5rem;
+}
+
+.kc-hero__chat {
+  position: relative;
+  width: 320px;
+  margin-bottom: 2.5rem;
+}
+
+/* Kash sits on the dialog's top edge. */
+.kc-hero__kash {
+  position: absolute;
+  top: -88px;
+  right: 10px;
+  width: 112px;
+  height: auto;
+  pointer-events: none;
+}
+
+.kc-hero__phone {
+  flex: none;
+  width: 255px;
+  margin: 0;
+}
+
+.kc-hero__hint {
+  margin: 0.8rem 0 0;
+  font-size: 0.95rem;
+  color: rgba(238, 243, 241, 0.78);
+}
+
+/* The app's Quick Add dialog, in the app's font and light-theme colors, so it
+   reads as a phone screen beside the captures. */
+.kc-qa {
+  /* The phone's own Roboto, as in the app; no download, since Android already has it. */
+  font-family: Roboto, system-ui, sans-serif;
+  background: #f6f9f8;
+  color: #191c1b;
+  border-radius: 22px;
+  padding: 18px 18px 14px;
+  box-shadow: 0 24px 50px -20px rgba(0, 0, 0, 0.6);
+}
+
+.kc-qa__field {
+  border: 1.5px solid #6f7976;
+  border-radius: 6px;
+  padding: 13px 12px;
+  font-size: 1rem;
+  white-space: nowrap;
+  min-height: 3.1rem;
+}
+
+.kc-qa__typed::after {
+  content: '';
+  display: inline-block;
+  width: 2px;
+  height: 1.15em;
+  background: #0e6e62;
+  margin-left: 1px;
+  vertical-align: text-bottom;
+  animation: kc-blink 1s steps(1) infinite;
+}
+
+.kc-qa__typed--done::after {
+  animation: none;
+  opacity: 0;
+}
+
+@keyframes kc-blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+.kc-qa__result {
+  padding: 16px 12px 6px;
+  opacity: 0;
+  transition: opacity 0.35s ease;
+}
+
+.kc-qa__result--shown {
+  opacity: 1;
+}
+
+.kc-qa__result b {
+  display: block;
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.kc-qa__result > span {
+  font-size: 0.95rem;
+  color: #3f4946;
+}
+
+.kc-qa__time {
+  margin-left: 0.3rem;
+}
+
+.kc-qa__actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 6px 0;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #006a60;
+}
+
+.kc-qa__save {
+  background: #0e6e62;
+  color: #ffffff;
+  padding: 10px 22px;
+  border-radius: 22px;
+}
+
+/* ----------------------------------------------------------------------- */
+/* Home page sections                                                      */
+/* ----------------------------------------------------------------------- */
+
+.kc-home-heading {
+  font-size: clamp(1.9rem, 4vw, 2.6rem);
+  max-width: 40rem;
+  margin: 0 0 2.5rem;
+}
+
+.kc-home-privacy {
+  padding: 3rem 0;
+  border-bottom: 1px solid var(--kc-line);
+}
+
+.kc-home-privacy h2 {
+  font-size: clamp(1.6rem, 3vw, 2rem);
+  margin: 0 0 0.5rem;
+}
+
+.kc-home-privacy p {
+  font-size: 1.15rem;
+  color: var(--ifm-color-emphasis-700);
+  margin: 0 0 0.5rem;
+}
+
+.kc-home-privacy a {
+  font-weight: 600;
+}
+
+.kc-home-tinted {
+  background: var(--kc-mist);
+}
+
+/* Feature tiles drawn as the app's event cards: a tint of the calendar color
+   with a solid bar of it down the leading edge. */
+.kc-tiles {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.kc-tile {
+  display: block;
+  border-radius: 12px;
+  padding: 1.15rem 1.3rem 1.2rem;
+  border-inline-start: 8px solid var(--kc-tile);
+  background: color-mix(in srgb, var(--kc-tile) 14%, #ffffff);
+  color: var(--kc-ink);
+  text-decoration: none;
+}
+
+.kc-tile:hover {
+  text-decoration: none;
+  color: var(--kc-ink);
+  background: color-mix(in srgb, var(--kc-tile) 22%, #ffffff);
+}
+
+[data-theme='dark'] .kc-tile {
+  background: color-mix(in srgb, var(--kc-tile) 16%, #151d1b);
+}
+
+[data-theme='dark'] .kc-tile:hover {
+  background: color-mix(in srgb, var(--kc-tile) 24%, #151d1b);
+}
+
+.kc-tile h3 {
+  font-size: 1.3rem;
+  margin: 0 0 0.3rem;
+}
+
+.kc-tile p {
+  margin: 0;
+  font-size: 1.02rem;
+  color: var(--ifm-color-emphasis-800);
+}
+
+.kc-latest {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 1.25rem;
+  max-width: 46rem;
+}
+
+.kc-latest a {
+  display: block;
+  font-family: var(--ifm-heading-font-family);
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+.kc-latest time {
+  font-size: 0.9rem;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.kc-latest p {
+  margin: 0.2rem 0 0;
+  color: var(--ifm-color-emphasis-700);
+}
+
+/* ----------------------------------------------------------------------- */
+/* Feature cards                                                           */
+/* ----------------------------------------------------------------------- */
+
+.kc-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+
+.kc-card {
+  display: block;
+  height: 100%;
+  padding: 1.6rem;
+  border-radius: 16px;
+  border: 1px solid var(--kc-line);
+  background: var(--ifm-background-surface-color);
+  color: inherit;
+  text-decoration: none;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.kc-card:hover {
+  text-decoration: none;
+  color: inherit;
+  transform: translateY(-4px);
+  border-color: var(--ifm-color-primary);
+  box-shadow: 0 18px 40px -22px rgba(14, 110, 98, 0.6);
+}
+
+.kc-card__icon {
+  font-size: 1.7rem;
+  line-height: 1;
+  display: block;
+  margin-bottom: 0.9rem;
+}
+
+.kc-card h3 {
+  font-size: 1.2rem;
+  margin: 0 0 0.4rem;
+}
+
+.kc-card p {
+  margin: 0;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.98rem;
+  line-height: 1.5;
+}
+
+/* ----------------------------------------------------------------------- */
+/* Server chips                                                            */
+/* ----------------------------------------------------------------------- */
+
+.kc-servers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 0 0 2rem;
+}
+
+.kc-chip {
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.88rem;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  border: 1px solid var(--kc-line);
+  background: var(--ifm-background-surface-color);
+}
+
+.kc-chip--more {
+  border-style: dashed;
+  color: var(--ifm-color-emphasis-800);
+  text-decoration: none;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+a.kc-chip--more:hover {
+  border-color: var(--ifm-color-primary);
+  color: var(--ifm-color-primary);
+  text-decoration: none;
+}
+
+/* ----------------------------------------------------------------------- */
+/* Screenshots (the real app)                                              */
+/* ----------------------------------------------------------------------- */
+
+.kc-shots {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.kc-shot {
+  margin: 0;
+  text-align: center;
+}
+
+.kc-phone {
+  position: relative;
+  max-width: 252px;
+  margin: 0 auto 1rem;
+  border-radius: 30px;
+  padding: 10px;
+  background: linear-gradient(160deg, #2a2a2a, #0d0d0d);
+  box-shadow: 0 24px 50px -20px rgba(0, 0, 0, 0.55);
+}
+
+.kc-phone::before {
+  content: '';
+  position: absolute;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 70px;
+  height: 5px;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.25);
+  z-index: 2;
+}
+
+.kc-phone img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 22px;
+}
+
+.kc-shot h3 {
+  font-size: 1.1rem;
+  margin: 0 0 0.25rem;
+}
+
+.kc-shot h3 a {
+  color: inherit;
+}
+
+.kc-shot p {
+  margin: 0;
+  font-size: 0.94rem;
+  color: var(--ifm-color-emphasis-700);
+}
+
+/* ----------------------------------------------------------------------- */
+/* Privacy moment                                                          */
+/* ----------------------------------------------------------------------- */
+
+.kc-privacy {
+  background: var(--kc-teal-deep);
+  color: #eef3f1;
+  text-align: center;
+}
+
+.kc-privacy h2 {
+  font-size: clamp(1.9rem, 4.5vw, 3rem);
+  color: #fbfcfb;
+  max-width: 22ch;
+  margin: 0 auto 1rem;
+}
+
+.kc-privacy p {
+  font-size: 1.15rem;
+  color: rgba(238, 243, 241, 0.8);
+  max-width: 38rem;
+  margin: 0 auto 2rem;
+}
+
+/* ----------------------------------------------------------------------- */
+/* Responsive                                                              */
+/* ----------------------------------------------------------------------- */
+
+/* Below 1200px the hero art narrows to leave the title its room. */
+@media (max-width: 1200px) and (min-width: 997px) {
+  .kc-hero__chat {
+    width: 280px;
+  }
+  .kc-hero__phone {
+    width: 215px;
+  }
+  .kc-qa__field {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 996px) {
+  /* minmax(0, 1fr): a plain 1fr column grows to the art's width and the hero cuts off its right side. */
+  .kc-hero__inner,
+  .kc-hero__inner--art {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.5rem;
+  }
+  .kc-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .kc-shots {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+  .kc-tiles {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  /* Scales with the screen so "All your calendars." fits on one line. */
+  .kc-hero__inner--art .kc-hero__title {
+    font-size: clamp(1.9rem, 10vw, 2.6rem);
+  }
+  .kc-grid {
+    grid-template-columns: 1fr;
+  }
+  .kc-section {
+    padding: 3.5rem 0;
+  }
+}
+
+/* The dialog (320px) and phone (255px) sit side by side down to 640px; below
+   that they would run past the page, so they stack. */
+@media (max-width: 640px) {
+  .kc-hero__art {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .kc-hero__chat {
+    width: auto;
+    margin: 4.5rem 0 1rem;
+  }
+  .kc-hero__phone {
+    width: min(250px, 100%);
+    margin: 0 auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .kc-qa__typed::after {
+    animation: none;
+  }
+  .kc-qa__result {
+    transition: none;
+  }
+  .kc-btn:hover,
+  .kc-card:hover {
+    transform: none;
+  }
+}
+
+/* ----------------------------------------------------------------------- */
+/* Admonitions, recolored to the brand instead of Infima's stock green     */
+/* ----------------------------------------------------------------------- */
+
+/* tip: brand teal */
+.theme-admonition-tip {
+  --ifm-color-info: var(--ifm-color-primary);
+  --ifm-alert-background-color: var(--kc-mist);
+  --ifm-alert-background-color-highlight: rgba(14, 110, 98, 0.1);
+  --ifm-alert-foreground-color: var(--ifm-font-color-base);
+  --ifm-alert-border-color: var(--ifm-color-primary);
+}
+
+/* note: quiet neutral */
+.theme-admonition-note {
+  --ifm-alert-background-color: var(--ifm-color-emphasis-100);
+  --ifm-alert-background-color-highlight: var(--ifm-color-emphasis-200);
+  --ifm-alert-foreground-color: var(--ifm-font-color-base);
+  --ifm-alert-border-color: var(--ifm-color-emphasis-500);
+}
+
+/* warning: marigold accent */
+.theme-admonition-warning {
+  --ifm-alert-background-color: rgba(244, 183, 64, 0.14);
+  --ifm-alert-background-color-highlight: rgba(244, 183, 64, 0.22);
+  --ifm-alert-foreground-color: var(--ifm-font-color-base);
+  --ifm-alert-border-color: var(--kc-accent-deep);
+}
+
+.theme-admonition {
+  border-radius: 12px;
+}
+
+[data-theme='dark'] .theme-admonition-note {
+  --ifm-alert-background-color: var(--ifm-color-emphasis-200);
+}
+
+/* ----------------------------------------------------------------------- */
+/* Footer, in brand teal and tightened up                                  */
+/* ----------------------------------------------------------------------- */
+
+/* A quiet light shelf, so every page ends on the same calm surface as the
+   body. The one bold dark-teal moment stays the hero. */
+.footer {
+  --ifm-footer-background-color: var(--kc-mist);
+  --ifm-footer-color: var(--ifm-color-emphasis-700);
+  --ifm-footer-link-color: var(--ifm-color-emphasis-800);
+  --ifm-footer-title-color: var(--ifm-color-emphasis-700);
+  --ifm-footer-link-hover-color: var(--ifm-color-primary);
+  padding: 1.5rem 0 1.25rem;
+  border-top: 1px solid var(--kc-line);
+  font-size: 0.88rem;
+}
+
+/* Single centered row of links. */
+.footer__links {
+  margin-bottom: 0.6rem;
+  display: flex;
+  justify-content: center;
+}
+
+/* The column has no title, but Infima still renders an empty .footer__title
+   with a bottom margin, leaving a gap above the link row. Collapse it. */
+.footer__title {
+  display: none;
+}
+
+.footer__col {
+  margin-bottom: 0;
+}
+
+.footer .col {
+  --ifm-spacing-horizontal: 0;
+}
+
+.footer__items {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.4rem 1.5rem;
+}
+
+.footer__item {
+  padding: 0;
+}
+
+.footer__link-item {
+  line-height: 1.5;
+}
+
+.footer__bottom {
+  font-size: 0.82rem;
+  color: var(--ifm-color-emphasis-600);
+}
+
+.footer__bottom a {
+  color: var(--ifm-color-primary);
+}
+
+/* ----------------------------------------------------------------------- */
+/* Accessibility: visible keyboard focus on every interactive element      */
+/* ----------------------------------------------------------------------- */
+
+a:focus-visible,
+button:focus-visible,
+.kc-btn:focus-visible,
+.kc-card:focus-visible,
+.navbar__link:focus-visible,
+.menu__link:focus-visible,
+.footer__link-item:focus-visible,
+.pagination-nav__link:focus-visible {
+  outline: 3px solid var(--kc-accent);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+[data-theme='dark'] a:focus-visible,
+[data-theme='dark'] .kc-btn:focus-visible,
+[data-theme='dark'] .kc-card:focus-visible {
+  outline-color: var(--ifm-color-primary-lighter);
+}
+
+/* The home page's light-background links: the tile keeps its corners, and the
+   ring is ink, since the marigold ring is too faint against white. */
+.kc-tile:focus-visible {
+  border-radius: 12px;
+}
+
+.kc-tile:focus-visible,
+.kc-home-privacy a:focus-visible,
+.kc-latest a:focus-visible {
+  outline-color: var(--kc-ink);
+}
+
+/* On the dark hero, the focus ring needs to read against teal */
+.kc-hero a:focus-visible,
+.kc-privacy a:focus-visible {
+  outline-color: #fbfcfb;
+}
+
+/* A screenshot floated beside a section ends before the next section starts,
+   so the next heading never wraps beside it. */
+.markdown h2 {
+  clear: both;
+}
+
+:root { --ma-line: var(--kc-line); --ma-soft: var(--ifm-color-emphasis-700); --ma-hover: var(--kc-mist); }
+/* More from OneKash Labs: the other apps, above the footer on every page. */
+.more-apps { padding: 2rem 0 1.25rem; border-top: 1px solid var(--ma-line); background: var(--ifm-background-color); text-align: center; }
+.more-apps__title { margin: 0 0 0.75rem; font-family: inherit; font-size: 0.85rem; font-weight: 500; letter-spacing: normal; color: var(--ma-soft); }
+.more-apps__list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem 0.25rem; }
+.more-apps__item { display: flex; flex-direction: column; align-items: center; gap: 0.35rem; width: 5.75rem; padding: 0.4rem 0.2rem; border-radius: 12px; color: var(--ma-soft); }
+.more-apps__item:hover { text-decoration: none; color: var(--ifm-font-color-base); background: var(--ma-hover); }
+.more-apps__item img { flex: none; width: 32px; height: 32px; border-radius: 8px; }
+.more-apps__item strong { font-size: 0.78rem; font-weight: 500; line-height: 1.25; }
+/* On a phone, three to a row: two even rows of the six apps. */
+.more-apps__title a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.more-apps__title a:hover { color: var(--ifm-font-color-base); }
+@media (max-width: 480px) { .more-apps__list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); } .more-apps__item { width: auto; } }
