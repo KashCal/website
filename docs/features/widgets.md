@@ -58,9 +58,14 @@ sample day for the agenda, a grid for the month, and so on.
 
 ## Keeping widgets current
 
-Widgets update when an event in one of KashCal's calendars changes, in KashCal or by a
-sync, when you change a widget or display setting, at midnight, after a clock or time zone
-change, and about every 30 minutes, as Android schedules it.
+Widgets update:
+
+- When an event in one of KashCal's calendars changes, in KashCal or by a sync.
+- When you change a widget or display setting, or the app's theme or colors.
+- When you show or hide a calendar in the drawer, or turn device calendars or one of them
+  on or off.
+- At midnight and after a clock or time zone change.
+- About every 30 minutes, as Android schedules it.
 
 ## Colors and theme, together or apart
 

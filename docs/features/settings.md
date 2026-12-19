@@ -22,7 +22,7 @@ Tap the avatar in the top-right corner to open the [account hub](../calendar/nav
 - **Calendar accounts:** connect iCloud or a CalDAV server, and manage the accounts you have. See [Sync & Accounts](../sync/index.md).
 - **Birthdays & anniversaries:** show birthdays and anniversaries from your contacts. See [Birthdays](./birthdays.md).
 - **Calendar feeds (ICS):** subscribe to holiday, sports, or school calendars by URL, or add the feeds saved on your iCloud or CalDAV account. See [Calendar feeds](../sync/ics-subscriptions.md).
-- **Device calendars:** show calendars from other apps on your phone, with the **Show device calendars** switch on its screen. See [Device calendars](../sync/device-calendars.md).
+- **Device calendars:** show calendars from other apps on your phone, with the **Enable** switch at the top of its screen. See [Device calendars](../sync/device-calendars.md).
 - **Offline calendars:** create, rename, recolor, delete, and export KashCal's calendars that stay on your phone. See [Offline calendars](../sync/offline-calendars.md).
 - **Calendar notifications:** turn each calendar's notifications on or off. The row shows **All calendars**, or how many calendars are muted. See [Mute a calendar](../events/reminders.md#mute-a-calendar).
 
@@ -35,6 +35,7 @@ Theme, accent color, app icon, and widget colors live in the account hub, not he
 - **Widget event limit:** how many events each day shows in the home-screen widgets. Choose 3, 5, 8, 10, or 15. The default is 5 per day.
 - **Detailed widget rows:** show each event on two lines in the list widgets, the title above its start and end time, instead of one compact line. Off by default. See [Widgets](./widgets.md#two-lines-or-one).
 - **Show week numbers:** add a week-number column to the Month view and the month widget. Off by default.
+- **Full month grid lines:** draw lines between the days in Month (Full). Off by default.
 - **Multi-day events in all-day strip:** in Day, 3 Days, Week, and Planner, show a timed event that crosses midnight and lasts 20 hours or more in the all-day strip at the top (the bands at the top of a Planner box), instead of with the timed events. Off by default.
 - **Show declined events:** keep events you've declined on your calendar, dimmed with a strikethrough, instead of hiding them. Off by default.
 - **Event emojis:** put an emoji before an event's title based on its words, such as 🎂 for "Birthday" or ✈️ for "Flight", in the calendar views and in the agenda, week, and upcoming widgets (the month widget shows plain titles). On by default.

@@ -43,4 +43,5 @@ as a meeting link, a door code, or a phone number, edit them out before you shar
 ## Related
 
 - [Import & export](../sync/import-export.md): share events as .ics files
+- [Year recap](./insights.md#your-year-recap): share your year as a card
 - [Creating & editing events](../events/event-form.md): build the event first

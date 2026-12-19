@@ -143,7 +143,7 @@ settings.
 
 If you show calendars from other apps on your phone (see
 [Device calendars](../sync/device-calendars.md)), KashCal also sends reminders for
-their events. Turning **Show device calendars** off in Settings stops these reminders.
+their events. Turning off **Enable** on the **Device calendars** screen stops these reminders.
 
 In **Calendar notifications**, the **Device calendars** heading has its own switch. It
 shows once you've turned on at least one device calendar, and it's on by default. Turn it

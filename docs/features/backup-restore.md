@@ -169,8 +169,7 @@ time. It holds:
 ### Back up your settings
 
 1. Open **Settings**.
-2. Under **Backup & restore**, tap **Back up settings** ("Save KashCal configuration to
-   a JSON file").
+2. Under **Backup & restore**, tap **Back up settings**.
 3. Pick where to save the file.
 
 ### Restore your settings

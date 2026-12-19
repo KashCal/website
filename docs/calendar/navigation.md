@@ -27,6 +27,8 @@ Swipe in from the left edge, or tap the menu icon, to open the drawer. From here
 
 - Switch views: Insights, then Agenda, Day, 3 Days, Week, Planner, Month, Month (Full),
   and Year.
+- From 1 December to 31 January, open your [year recap](../features/insights.md#your-year-recap)
+  from the row below **Insights**.
 - Show or hide calendars with their checkboxes. Calendars are grouped by account. **Contacts** (birthdays and anniversaries) and
   **Device calendars** (calendars from other apps on your phone) have their own
   sections. The device section appears only after you turn on

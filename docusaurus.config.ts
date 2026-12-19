@@ -89,7 +89,7 @@ const config: Config = {
         // The app's minSdk is 31.
         softwareRequirements: 'Android 12 or later',
         // The public release the site documents; /docs-update sets it on every release.
-        softwareVersion: '2026.12.01',
+        softwareVersion: '2026.12.19',
         applicationCategory: 'BusinessApplication',
         description:
           'Free, open-source calendar for Android. Sync iCloud and CalDAV, show the Google and Outlook calendars on your phone, and add holidays and birthdays. Private by default, no account required.',

@@ -42,7 +42,7 @@ whose saved password KashCal can no longer read isn't listed; see
 sheet:
 
 - To rename the account, tap its name at the top of the sheet. The **Rename Account** sheet opens.
-- To turn calendar sync off or on, use the **Calendar** switch ("Sync this account's calendars").
+- To turn calendar sync off or on, use the **Calendar** switch.
 - To sync contacts, use the **Contacts** switch. See [Contact sync](./contacts.md).
 - To sync right away, tap **Sync Now**. While a sync runs, the sheet shows **Syncing…**.
 - To pick up calendars you added on the server, tap **Discover New Calendars**. If it

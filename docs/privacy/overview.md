@@ -74,8 +74,8 @@ Other paths are Android's, not KashCal's own connections:
   Contacts permission can read them.
 - Android's backup and phone-to-phone transfer include KashCal's events and settings,
   but not your passwords or your automatic calendar backup settings.
-- When you share or export an event or a calendar, Android hands the file to the app you
-  pick.
+- When you share or export an event or a calendar, or share your year recap card, Android
+  hands the file to the app you pick.
 - If you turn on [automatic calendar backup](../features/backup-restore.md#automatic-calendar-backup),
   KashCal writes your offline calendars as `.ics` files into the folder you pick. Other
   apps that can open that folder can read the files, and a cloud storage app uploads them
@@ -90,7 +90,7 @@ Other paths are Android's, not KashCal's own connections:
   report button on a database error go to GitHub.
   Tapping an address with no maps app installed opens openstreetmap.org.
 
-Contact birthdays, search, Insights, and reminders are computed on your device.
+Contact birthdays, search, Insights, the year recap, and reminders are computed on your device.
 
 ## Everything travels encrypted
 

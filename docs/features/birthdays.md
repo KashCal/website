@@ -21,11 +21,7 @@ Both switches are off by default.
 
 1. Open **Settings**. Under **Calendars & accounts**, tap
    **Birthdays & anniversaries**.
-2. Turn on either switch, or both:
-   - **Contact Birthdays**: "Show birthdays from your phone contacts as all-day calendar
-     events."
-   - **Contact Anniversaries**: "Show anniversaries from your phone contacts as all-day
-     calendar events."
+2. Turn on **Contact Birthdays**, **Contact Anniversaries**, or both.
 3. If KashCal doesn't have Contacts permission yet, Android asks for it. Allow it, and
    the switch turns on.
 

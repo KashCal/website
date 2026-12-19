@@ -15,8 +15,8 @@ It works with accounts that serve contacts over CardDAV, such as iCloud and Next
 ## Turning it on
 
 1. Open **Settings**, tap **Calendar accounts**, then tap the account.
-2. In the sync section, below the **Calendar** switch, find the **Contacts** row ("Sync this
-   account's contacts") with its **Beta** badge. It shows on every iCloud and CalDAV
+2. In the sync section, below the **Calendar** switch, find the **Contacts** row with
+   its **Beta** badge. It shows on every iCloud and CalDAV
    account, even when the server doesn't offer CardDAV.
 3. Turn it on. The first time, Android asks for permission to read and write your
    contacts. If you don't grant both, the switch stays off.

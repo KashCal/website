@@ -19,7 +19,7 @@ Outlook calendars into KashCal. Device calendars are off until you turn them on.
 <Screenshot src="/img/screenshots/device-calendars.webp" alt="The Device calendars screen with calendars grouped by account, each with a switch" align="right" caption="Device calendars, grouped by account." />
 
 1. Open **Settings**, then tap **Device calendars**.
-2. Turn on **Show device calendars**. Android asks for permission to read and edit your
+2. Turn on **Enable** at the top of the screen. Android asks for permission to read and edit your
    calendars.
 3. Turn on each calendar you want with the switch on its row. Calendars are grouped
    by account and all start off. Until you turn one on, the screen says "Pick calendars
@@ -30,7 +30,7 @@ Outlook calendars into KashCal. Device calendars are off until you turn them on.
 
 Without the permission, the switch stays off and the screen shows "Calendar access is
 off for KashCal." with **Allow**. Tap **Allow** or the switch, and Android asks; once
-you allow access, **Show device calendars** turns on. If Android won't ask again, either one opens KashCal's page in Android settings: allow
+you allow access, **Enable** turns on. If Android won't ask again, either one opens KashCal's page in Android settings: allow
 calendar access there and go back, and the switch turns on.
 
 To find calendars another app added since, tap the refresh icon next to the heading.

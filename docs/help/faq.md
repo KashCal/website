@@ -15,7 +15,7 @@ import FaqSchema from '@site/src/components/FaqSchema';
   {question: "Do I need to create a KashCal account?", answer: "No. KashCal has no accounts and no servers of its own. You connect your own calendar accounts, such as iCloud or Nextcloud. Or you use offline calendars without connecting anything."},
   {question: "Does KashCal track me or sell my data?", answer: "No. KashCal has no analytics, no telemetry, and no advertising. KashCal itself sends your events only to the calendar servers you connect. Android's own backup can include KashCal's database. For everything that leaves the phone, see Privacy & Security."},
   {question: "Which calendar services does it work with?", answer: "iCloud and CalDAV servers: Nextcloud, Fastmail, Radicale, Baikal, Zoho, mailbox.org, Stalwart, SOGo, and others. See Supported servers."},
-  {question: "Does it work with Google Calendar or Outlook?", answer: "Yes, through your phone. Google's CalDAV works only through a Google Cloud project, and Outlook and Microsoft 365 have no CalDAV access, so both come in as device calendars (see why): Let the Google or Outlook app sync your calendars to the phone. In KashCal, open Settings, then tap Device calendars. Turn on Show device calendars and allow calendar access. Turn on the calendars you want. Device calendars are off until you do this. See Device calendars."},
+  {question: "Does it work with Google Calendar or Outlook?", answer: "Yes, through your phone. Google's CalDAV works only through a Google Cloud project, and Outlook and Microsoft 365 have no CalDAV access, so both come in as device calendars (see why): Let the Google or Outlook app sync your calendars to the phone. In KashCal, open Settings, then tap Device calendars. Turn on Enable at the top of the screen and allow calendar access. Turn on the calendars you want. Device calendars are off until you do this. See Device calendars."},
   {question: "Is KashCal on the Google Play Store?", answer: "Yes. You can get KashCal on Google Play, and it's also on F-Droid, IzzyOnDroid, Obtainium, and GitHub Releases."},
   {question: "Does KashCal support CardDAV, tasks, or attachments?", answer: "CardDAV (contacts): yes, both ways, in beta. Contact sync syncs the contacts on your iCloud or CardDAV account with your phone's address book: names, numbers, emails, and photos. Edits and deletions on the phone go back to the account. For calendars, KashCal handles events only: no tasks, journals, or attachments."},
   {question: "Why won't my iCloud password work?", answer: "iCloud requires an app-specific password, not your normal Apple password. See the iCloud setup guide."},
@@ -58,7 +58,7 @@ Outlook and Microsoft 365 have no CalDAV access, so both come in as device calen
 
 1. Let the Google or Outlook app sync your calendars to the phone.
 2. In KashCal, open **Settings**, then tap **Device calendars**.
-3. Turn on **Show device calendars** and allow calendar access.
+3. Turn on **Enable** at the top of the screen and allow calendar access.
 4. Turn on the calendars you want.
 
 Device calendars are off until you do this. See [Device calendars](../sync/device-calendars.md).
